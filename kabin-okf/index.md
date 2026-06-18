@@ -11,7 +11,7 @@ An Open Knowledge Format (OKF) bundle describing the hotels operated under the K
 
 This bundle is designed to be consumed as a whole: clone the repository or download the release archive. When fetching individual files over HTTP, use the raw base URL `https://raw.githubusercontent.com/Wayfarer-Group/kabin-hotels-knowledge/main/` followed by the concept path (e.g. `kabin-okf/kabin/gion.md`).
 
-**Last verified:** 2026-06-17. Room types, prices, and amenities change; treat the `source_verified` field on each concept as the as-of date and confirm current details at [kabinhotel.com](https://kabinhotel.com).
+**Last verified:** 2026-06-18. Room types, prices, and amenities change; treat the `source_verified` field on each concept as the as-of date and confirm current details at [kabinhotel.com](https://kabinhotel.com).
 
 # Properties
 

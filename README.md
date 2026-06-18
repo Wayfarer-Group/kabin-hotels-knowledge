@@ -38,7 +38,7 @@ Each concept's frontmatter carries queryable fields (`type`, `title`, `descripti
 - **Browse:** open any `.md` file — it renders on GitHub and reads fine in any editor.
 - **Clone:** `git clone` this repo and point an agent, search index, or knowledge tool at the directory.
 - **Download:** grab the latest release archive (`.tar.gz` / `.zip`) if you don't want the git history.
-- **Start at [`index.md`](index.md):** it lists the brands and links into each property, which is the intended entry point for progressive disclosure.
+- **Start at [`kabin-okf/index.md`](kabin-okf/index.md):** it lists every property and links into each one, which is the intended entry point for progressive disclosure.
 
 ## Data freshness
 

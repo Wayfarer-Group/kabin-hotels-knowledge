@@ -9,16 +9,37 @@ timestamp: 2026-06-17T21:22:34Z
 
 An Open Knowledge Format (OKF) bundle describing the hotels operated under the Kabin, ORI, and Wayfarer brands across Kyoto and Osaka, Japan. Each property is one concept document. Data is sourced from the official kabinhotel.com property pages.
 
+This bundle is designed to be consumed as a whole: clone the repository or download the release archive. When fetching individual files over HTTP, use the raw base URL `https://raw.githubusercontent.com/Wayfarer-Group/kabin-hotels-knowledge/main/` followed by the concept path (e.g. `kabin-okf/kabin/gion.md`).
+
 **Last verified:** 2026-06-17. Room types, prices, and amenities change; treat the `source_verified` field on each concept as the as-of date and confirm current details at [kabinhotel.com](https://kabinhotel.com).
 
-# Brands
+# Properties
 
-* [Kabin](kabin/) - Boutique community-style hotels for live-like-a-local travelers, split across nearby properties that share facilities. (5 properties)
-* [ORI](ori/) - Residence- and suite-focused properties offering larger, design-led rooms. (2 properties)
-* [Wayfarer](wayfarer/) - Studio and tatami-style stays blending Japanese design with everyday comfort. (4 properties)
+## Kabin
+Boutique community-style hotels for live-like-a-local travelers, split across nearby properties that share facilities.
+
+* [KABIN Gion](kabin/gion.md) - Kyoto, Gion district.
+* [KABIN Kyoto](kabin/kyoto.md) - Kyoto, Kawaramachi / central downtown.
+* [KABIN Koji](kabin/koji.md) - Kyoto, Kawaramachi area.
+* [KABIN Machi](kabin/machi.md) - Kyoto, Kawaramachi area.
+* [KABIN Taka](kabin/taka.md) - Kyoto, Kawaramachi area.
+
+## ORI
+Residence- and suite-focused properties offering larger, design-led rooms.
+
+* [ORI Rokkaku](ori/rokkaku.md) - Kyoto, Horikawa area.
+* [ORI Nipponbashi](ori/nipponbashi.md) - Osaka, Nipponbashi.
+
+## Wayfarer
+Studio and tatami-style stays blending Japanese design with everyday comfort.
+
+* [WAYFARER Gojo](wayfarer/gojo.md) - Kyoto, Kawaramachi area.
+* [WAYFARER Kyoto Shijo](wayfarer/kyoto-shijo.md) - Kyoto, Shijo area.
+* [WAYFARER Matsu](wayfarer/matsu.md) - Osaka, Shinsaibashi area.
+* [WAYFARER Shinsaibashi](wayfarer/shinsaibashi.md) - Osaka, Shinsaibashi.
 
 # Notes
 
 - Prices shown are indicative nightly ranges from the public site, not live availability.
 - Room type names (e.g. `Studio 25Q`, `Residence 40D`) use Kabin's internal size/layout codes; the leading number is approximate room size in square meters.
-- This bundle excludes properties no longer in the portfolio.
+- This bundle excludes properties no longer in the portfolio (Wayfarer Shin and ORI Kyoto, both divested).

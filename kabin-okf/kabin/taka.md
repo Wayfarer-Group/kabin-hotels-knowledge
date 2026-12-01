@@ -2,13 +2,13 @@
 type: Hotel
 title: KABIN Taka
 description: Kabin Taka is in central Kyoto, right where the action is.
-resource: "https://kabinhotel.com/kabin/taka/"
+resource: "https://kabinhotel.com/hotel/kabin/taka/"
 brand: Kabin
 city: Kyoto
 tags: ["kabin", "kyoto", "kawaramachi"]
 latitude: 35.00048343192292
 longitude: 135.76549082442756
-telephone: +819012616239
+telephone: "+819012616239"
 email: taka@kabinhotel.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -63,5 +63,5 @@ The heart of downtown—shopping by day and nightlife after dark. Shinkyogoku an
 
 # Citations
 
-[1] [KABIN Taka — official page](https://kabinhotel.com/kabin/taka/)
+[1] [KABIN Taka — official page](https://kabinhotel.com/hotel/kabin/taka/)
 [2] [Google Maps location](https://maps.app.goo.gl/KFYcXAm3PfBXErP96)

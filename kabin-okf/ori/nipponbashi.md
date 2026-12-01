@@ -2,13 +2,13 @@
 type: Hotel
 title: ORI Nipponbashi
 description: ORI Nipponbashi is where you can live it up with your crew in Osaka.
-resource: "https://kabinhotel.com/ori/nipponbashi/"
+resource: "https://kabinhotel.com/hotel/ori/nipponbashi/"
 brand: ORI
 city: Osaka
 tags: ["ori", "osaka", "nipponbashi"]
 latitude: 34.6608014606782
 longitude: 135.5093930113138
-telephone: +818063888411
+telephone: "+818063888411"
 email: orinipponbashi@wayfarer-group.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -57,5 +57,5 @@ Nipponbashi, aka &quot;Den-Den Town,&quot; is Osaka’s answer to Akihabara—a 
 
 # Citations
 
-[1] [ORI Nipponbashi — official page](https://kabinhotel.com/ori/nipponbashi/)
+[1] [ORI Nipponbashi — official page](https://kabinhotel.com/hotel/ori/nipponbashi/)
 [2] [Google Maps location](https://maps.app.goo.gl/qFNn5DtpXqPc1xuH6)

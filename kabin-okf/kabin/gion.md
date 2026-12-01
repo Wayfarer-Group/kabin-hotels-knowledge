@@ -2,13 +2,13 @@
 type: Hotel
 title: KABIN Gion
 description: Kabin Gion is located in the center of the city, that's where many famous Kyoto temples are, perfect if you have a family or a large crew.
-resource: "https://kabinhotel.com/kabin/gion/"
+resource: "https://kabinhotel.com/hotel/kabin/gion/"
 brand: Kabin
 city: Kyoto
 tags: ["kabin", "kyoto", "gion"]
 latitude: 35.002995366705335
 longitude: 135.77291236064062
-telephone: +819063531877
+telephone: "+819063531877"
 email: gion@kabinhotel.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -60,5 +60,5 @@ If you imagine a classic Kyoto neighborhood, that’s Gion. Take a walk and enjo
 
 # Citations
 
-[1] [KABIN Gion — official page](https://kabinhotel.com/kabin/gion/)
+[1] [KABIN Gion — official page](https://kabinhotel.com/hotel/kabin/gion/)
 [2] [Google Maps location](https://maps.app.goo.gl/mYYXhBE85oR2TcLC8)

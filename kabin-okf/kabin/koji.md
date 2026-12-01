@@ -2,13 +2,13 @@
 type: Hotel
 title: KABIN Koji
 description: Kabin Koji is a short walk from downtown Kyoto.
-resource: "https://kabinhotel.com/kabin/koji/"
+resource: "https://kabinhotel.com/hotel/kabin/koji/"
 brand: Kabin
 city: Kyoto
 tags: ["kabin", "kyoto", "kawaramachi"]
 latitude: 35.00035969206387
 longitude: 135.7647633402488
-telephone: +819063531868
+telephone: "+819063531868"
 email: koji@kabinhotel.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -61,5 +61,5 @@ The heart of downtown—shopping by day and nightlife after dark. Shinkyogoku an
 
 # Citations
 
-[1] [KABIN Koji — official page](https://kabinhotel.com/kabin/koji/)
+[1] [KABIN Koji — official page](https://kabinhotel.com/hotel/kabin/koji/)
 [2] [Google Maps location](https://goo.gl/maps/YTjNZxVJBc6Uio15A)

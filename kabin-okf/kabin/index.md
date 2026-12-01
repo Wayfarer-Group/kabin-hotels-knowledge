@@ -8,4 +8,5 @@ Boutique community-style hotels for live-like-a-local travelers, split across ne
 * [KABIN Koji](koji.md) - Kyoto. Kabin Koji is a short walk from downtown Kyoto.
 * [KABIN Kyoto](kyoto.md) - Kyoto. Kabin Kyoto has something for everyone.
 * [KABIN Machi](machi.md) - Kyoto. Kabin Machi is the spot closest to downtown Kyoto and the station.
+* [KABIN Shiro, Regale Collection](shiro.md) - Osaka. Kabin Shiro is a central Osaka apartment hotel near Temmabashi Station and Osaka Castle Park.
 * [KABIN Taka](taka.md) - Kyoto. Kabin Taka is in central Kyoto, right where the action is.

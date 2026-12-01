@@ -2,13 +2,13 @@
 type: Hotel
 title: WAYFARER Matsu
 description: Wayfarer Matsu is nestled right near the heart of Osaka, like the hideout you never knew you needed.
-resource: "https://kabinhotel.com/wayfarer/matsu/"
+resource: "https://kabinhotel.com/hotel/wayfarer/matsu/"
 brand: Wayfarer
 city: Osaka
 tags: ["wayfarer", "osaka", "shinsaibashi"]
 latitude: 34.67594911460757
 longitude: 135.51059318073925
-telephone: +819012616240
+telephone: "+819012616240"
 email: matsu@wayfarer-group.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -59,5 +59,5 @@ The heart of Osaka. Whether you enjoy shopping for electronics, trying delicious
 
 # Citations
 
-[1] [WAYFARER Matsu — official page](https://kabinhotel.com/wayfarer/matsu/)
+[1] [WAYFARER Matsu — official page](https://kabinhotel.com/hotel/wayfarer/matsu/)
 [2] [Google Maps location](https://maps.app.goo.gl/Hr3VEBUajwKoeRbZ6)

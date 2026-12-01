@@ -2,13 +2,13 @@
 type: Hotel
 title: WAYFARER Shinsaibashi
 description: Wayfarer Shinsaibashi is real close to downtown Osaka and areas like Dotonbori you can never get tired of.
-resource: "https://kabinhotel.com/wayfarer/shinsaibashi/"
+resource: "https://kabinhotel.com/hotel/wayfarer/shinsaibashi/"
 brand: Wayfarer
 city: Osaka
 tags: ["wayfarer", "osaka", "shinsaibashi"]
 latitude: 34.67093919337452
 longitude: 135.50742282919495
-telephone: +819063719307
+telephone: "+819063719307"
 email: shinsaibashi@wayfarer-group.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -61,5 +61,5 @@ The heart of Osaka. Whether you enjoy shopping for electronics, trying delicious
 
 # Citations
 
-[1] [WAYFARER Shinsaibashi — official page](https://kabinhotel.com/wayfarer/shinsaibashi/)
+[1] [WAYFARER Shinsaibashi — official page](https://kabinhotel.com/hotel/wayfarer/shinsaibashi/)
 [2] [Google Maps location](https://maps.app.goo.gl/jWYYu6DzCc1ThMVx6)

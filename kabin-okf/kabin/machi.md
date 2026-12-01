@@ -2,13 +2,13 @@
 type: Hotel
 title: KABIN Machi
 description: Kabin Machi is the spot closest to downtown Kyoto and the station.
-resource: "https://kabinhotel.com/kabin/machi/"
+resource: "https://kabinhotel.com/hotel/kabin/machi/"
 brand: Kabin
 city: Kyoto
 tags: ["kabin", "kyoto", "kawaramachi"]
 latitude: 35.00192405095499
 longitude: 135.7655799022641
-telephone: +817024333253
+telephone: "+817024333253"
 email: machi@kabinhotel.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -59,5 +59,5 @@ The heart of downtown—shopping by day and nightlife after dark. Shinkyogoku an
 
 # Citations
 
-[1] [KABIN Machi — official page](https://kabinhotel.com/kabin/machi/)
+[1] [KABIN Machi — official page](https://kabinhotel.com/hotel/kabin/machi/)
 [2] [Google Maps location](https://maps.app.goo.gl/6JXFxTJXFdvSuQMf6)

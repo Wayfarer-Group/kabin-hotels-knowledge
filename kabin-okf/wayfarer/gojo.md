@@ -2,13 +2,13 @@
 type: Hotel
 title: WAYFARER Gojo
 description: "Located in a vibrant and historically rich district, Wayfarer Gojo is surrounded by a traditional atmosphere: roll through the narrow streets and machiya (traditional wooden townhouses), and soak up the vibes of its temples and cool spots."
-resource: "https://kabinhotel.com/wayfarer/gojo/"
+resource: "https://kabinhotel.com/hotel/wayfarer/gojo/"
 brand: Wayfarer
 city: Kyoto
 tags: ["wayfarer", "kyoto", "kawaramachi"]
 latitude: 34.9971141279152
 longitude: 135.7655339096557
-telephone: +81757446481
+telephone: "+81757446481"
 email: gojo@wayfarer-group.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -60,5 +60,5 @@ The heart of downtown—shopping by day and nightlife after dark. Shinkyogoku an
 
 # Citations
 
-[1] [WAYFARER Gojo — official page](https://kabinhotel.com/wayfarer/gojo/)
+[1] [WAYFARER Gojo — official page](https://kabinhotel.com/hotel/wayfarer/gojo/)
 [2] [Google Maps location](https://maps.app.goo.gl/XVXVtXJREZ6K9R6b7)

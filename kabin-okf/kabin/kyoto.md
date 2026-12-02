@@ -2,13 +2,13 @@
 type: Hotel
 title: KABIN Kyoto
 description: Kabin Kyoto has something for everyone.
-resource: "https://kabinhotel.com/kabin/kyoto/"
+resource: "https://kabinhotel.com/hotel/kabin/kyoto/"
 brand: Kabin
 city: Kyoto
 tags: ["kabin", "kyoto", "kawaramachi"]
 latitude: 34.999677916368704
 longitude: 135.76466031534127
-telephone: +819063719304
+telephone: "+819063719304"
 email: kyoto@kabinhotel.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -64,5 +64,5 @@ The heart of downtown—shopping by day and nightlife after dark. Shinkyogoku an
 
 # Citations
 
-[1] [KABIN Kyoto — official page](https://kabinhotel.com/kabin/kyoto/)
+[1] [KABIN Kyoto — official page](https://kabinhotel.com/hotel/kabin/kyoto/)
 [2] [Google Maps location](https://goo.gl/maps/TQNRwQTRoCZLxQUm7)

@@ -2,13 +2,13 @@
 type: Hotel
 title: WAYFARER Kyoto Shijo
 description: Surround yourself with local eateries, crafts, and culture in Shijo.
-resource: "https://kabinhotel.com/wayfarer/kyoto-shijo/"
+resource: "https://kabinhotel.com/hotel/wayfarer/kyoto-shijo/"
 brand: Wayfarer
 city: Kyoto
 tags: ["wayfarer", "kyoto", "shijo"]
 latitude: 35.001061
 longitude: 135.755041
-telephone: +81757418651
+telephone: "+81757418651"
 email: wayfarerkyotoshijo@wayfarer-group.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -65,5 +65,5 @@ Shijo Station (Kyoto City Subway) and Karasuma Station (Hankyu Kyoto line) make 
 
 # Citations
 
-[1] [WAYFARER Kyoto Shijo — official page](https://kabinhotel.com/wayfarer/kyoto-shijo/)
+[1] [WAYFARER Kyoto Shijo — official page](https://kabinhotel.com/hotel/wayfarer/kyoto-shijo/)
 [2] [Google Maps location](https://maps.app.goo.gl/3nH3yrzMsuzauiEdA)

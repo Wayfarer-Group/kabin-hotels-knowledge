@@ -1,17 +1,17 @@
 ---
 okf_version: "0.1"
 title: Kabin Hotels Knowledge Bundle
-description: Structured knowledge bundle for the Kabin, ORI, and Wayfarer hotel portfolio in Kyoto and Osaka.
-timestamp: 2026-06-17T21:22:34Z
+description: Structured knowledge bundle for the Kabin, ORI, and Wayfarer hotel portfolio in Kyoto, Osaka and Tokyo.
+timestamp: 2026-12-01T03:00:00Z
 ---
 
 # Kabin Hotels Knowledge Bundle
 
-An Open Knowledge Format (OKF) bundle describing the hotels operated under the Kabin, ORI, and Wayfarer brands across Kyoto and Osaka, Japan. Each property is one concept document. Data is sourced from the official kabinhotel.com property pages.
+An Open Knowledge Format (OKF) bundle describing the hotels operated under the Kabin, ORI, and Wayfarer brands across Kyoto, Osaka and Tokyo, Japan. Each property is one concept document. Data is sourced from the official kabinhotel.com property pages.
 
 This bundle is designed to be consumed as a whole: clone the repository or download the release archive. When fetching individual files over HTTP, use the raw base URL `https://raw.githubusercontent.com/Wayfarer-Group/kabin-hotels-knowledge/main/` followed by the concept path (e.g. `kabin-okf/kabin/gion.md`).
 
-**Last verified:** 2026-06-18. Room types, prices, and amenities change; treat the `source_verified` field on each concept as the as-of date and confirm current details at [kabinhotel.com](https://kabinhotel.com).
+**Last verified:** 2026-12-01. Room types, prices, and amenities change; treat the `source_verified` field on each concept as the as-of date and confirm current details at [kabinhotel.com](https://kabinhotel.com).
 
 # Properties
 
@@ -22,11 +22,13 @@ Boutique community-style hotels for live-like-a-local travelers, split across ne
 * [KABIN Kyoto](kabin/kyoto.md) - Kyoto, Kawaramachi / central downtown.
 * [KABIN Koji](kabin/koji.md) - Kyoto, Kawaramachi area.
 * [KABIN Machi](kabin/machi.md) - Kyoto, Kawaramachi area.
+* [KABIN Shiro, Regale Collection](kabin/shiro.md) - Osaka, Temmabashi / Osaka Castle.
 * [KABIN Taka](kabin/taka.md) - Kyoto, Kawaramachi area.
 
 ## ORI
 Residence- and suite-focused properties offering larger, design-led rooms.
 
+* [ORI Ikebukuro](ori/ikebukuro.md) - Tokyo, Minami Ikebukuro.
 * [ORI Rokkaku](ori/rokkaku.md) - Kyoto, Horikawa area.
 * [ORI Nipponbashi](ori/nipponbashi.md) - Osaka, Nipponbashi.
 

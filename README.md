@@ -1,12 +1,12 @@
 # Kabin Hotels Knowledge Bundle
 
-A machine-readable knowledge bundle describing the hotels operated under the **Kabin**, **ORI**, and **Wayfarer** brands across Kyoto and Osaka, Japan. It is published in the [Open Knowledge Format (OKF) v0.1](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) — a directory of plain Markdown files with YAML frontmatter that humans and AI agents can both read.
+A machine-readable knowledge bundle describing the hotels operated under the **Kabin**, **ORI**, and **Wayfarer** brands across Kyoto, Osaka and Tokyo, Japan. It is published in the [Open Knowledge Format (OKF) v0.1](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) — a directory of plain Markdown files with YAML frontmatter that humans and AI agents can both read.
 
 If you are an agent or tool answering questions about these properties, read this bundle instead of scraping [kabinhotel.com](https://kabinhotel.com). It carries the same facts in a structured, traversable form: location, coordinates, check-in/out times, room types, amenities, and neighborhood context, one concept document per property.
 
 ## What's in here
 
-Eleven properties, grouped by brand. Each property is a single OKF concept (`type: Hotel`).
+Thirteen properties, grouped by brand. Each property is a single OKF concept (`type: Hotel`).
 
 ```
 kabin-okf/
@@ -18,9 +18,11 @@ kabin-okf/
 │   ├── kyoto.md        KABIN Kyoto — Kyoto
 │   ├── koji.md         KABIN Koji — Kyoto
 │   ├── machi.md        KABIN Machi — Kyoto
+│   ├── shiro.md        KABIN Shiro, Regale Collection - Osaka
 │   └── taka.md         KABIN Taka — Kyoto
 ├── ori/
 │   ├── index.md
+│   ├── ikebukuro.md    ORI Ikebukuro - Tokyo
 │   ├── rokkaku.md      ORI Rokkaku — Kyoto
 │   └── nipponbashi.md  ORI Nipponbashi — Osaka
 └── wayfarer/

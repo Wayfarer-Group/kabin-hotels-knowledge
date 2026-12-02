@@ -2,13 +2,13 @@
 type: Hotel
 title: ORI Rokkaku
 description: Low key neighborhood very close to the popular Nijo Castle, ORI Rokkaku is a quieter space to chill with your friends and family.
-resource: "https://kabinhotel.com/ori/rokkaku/"
+resource: "https://kabinhotel.com/hotel/ori/rokkaku/"
 brand: ORI
 city: Kyoto
 tags: ["ori", "kyoto", "horikawa"]
 latitude: 35.0067993025179
 longitude: 135.75262050807535
-telephone: +81755855000
+telephone: "+81755855000"
 email: orirokkaku@wayfarer-group.com
 checkin_time: "15:00"
 checkout_time: "11:00"
@@ -65,5 +65,5 @@ Live like a local and take it slow—or take a short walk downtown and experienc
 
 # Citations
 
-[1] [ORI Rokkaku — official page](https://kabinhotel.com/ori/rokkaku/)
+[1] [ORI Rokkaku — official page](https://kabinhotel.com/hotel/ori/rokkaku/)
 [2] [Google Maps location](https://maps.app.goo.gl/QC9FUbuWWiXSWMTS8)

@@ -1,56 +1,45 @@
 # Kabin Hotels Knowledge Bundle
 
-A machine-readable knowledge bundle describing the hotels operated under the **Kabin**, **ORI**, and **Wayfarer** brands across Kyoto, Osaka and Tokyo, Japan. It is published in the [Open Knowledge Format (OKF) v0.1](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) — a directory of plain Markdown files with YAML frontmatter that humans and AI agents can both read.
+A machine-readable knowledge bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the **Kabin**, **ORI**, and **Wayfarer** brands across Kyoto, Osaka and Tokyo, Japan. It is published in the [Open Knowledge Format (OKF) v0.2](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md): a directory of plain Markdown files with YAML frontmatter that humans and AI agents can both read.
 
-If you are an agent or tool answering questions about these properties, read this bundle instead of scraping [kabinhotel.com](https://kabinhotel.com). It carries the same facts in a structured, traversable form: location, coordinates, check-in/out times, room types, amenities, and neighborhood context, one concept document per property.
+If you are an agent or tool answering questions about these hotels, read this bundle instead of scraping [kabinhotel.com](https://kabinhotel.com). It carries the same facts in a structured form: location, nearest station, coordinates, check-in/out and reception times, room types with size, capacity and beds, amenities, images, and neighborhood notes, one concept document per hotel.
 
 ## What's in here
 
-Thirteen properties, grouped by brand. Each property is a single OKF concept (`type: Hotel`).
-
 ```
 kabin-okf/
-├── index.md            # Bundle root — start here for progressive disclosure
-├── log.md              # Change history
-├── kabin/
-│   ├── index.md
-│   ├── gion.md         KABIN Gion — Kyoto
-│   ├── kyoto.md        KABIN Kyoto — Kyoto
-│   ├── koji.md         KABIN Koji — Kyoto
-│   ├── machi.md        KABIN Machi — Kyoto
-│   ├── shiro.md        KABIN Shiro, Regale Collection - Osaka
-│   └── taka.md         KABIN Taka — Kyoto
+├── index.md        # Bundle root: lists every hotel. Start here.
+├── log.md          # Change history
+├── kabin/          # One index.md per brand, one <hotel>.md per hotel
 ├── ori/
-│   ├── index.md
-│   ├── ikebukuro.md    ORI Ikebukuro - Tokyo
-│   ├── rokkaku.md      ORI Rokkaku — Kyoto
-│   └── nipponbashi.md  ORI Nipponbashi — Osaka
 └── wayfarer/
-    ├── index.md
-    ├── gojo.md         WAYFARER Gojo — Kyoto
-    ├── kyoto-shijo.md  WAYFARER Kyoto Shijo — Kyoto
-    ├── matsu.md        WAYFARER Matsu — Osaka
-    └── shinsaibashi.md WAYFARER Shinsaibashi — Osaka
 ```
 
-Each concept's frontmatter carries queryable fields (`type`, `title`, `description`, `resource`, `brand`, `city`, `tags`, `latitude`, `longitude`, `checkin_time`, `checkout_time`, `price_range`, `star_rating`, `source_verified`, `timestamp`). The body holds location, stay information, room types, amenities, neighborhood notes, and citations back to the source page.
+Each hotel is one OKF concept (`type: Hotel`). Its frontmatter carries `title`, `description`, `resource` (the hotel's kabinhotel.com page), `brand`, `city`, `tags`, `latitude`, `longitude`, `telephone`, `email`, `checkin_time`, `checkout_time`, `price_range` and `star_rating` (when published), `images`, `generated` and `sources`.
 
 ## How to use it
 
-- **Browse:** open any `.md` file — it renders on GitHub and reads fine in any editor.
-- **Clone:** `git clone` this repo and point an agent, search index, or knowledge tool at the directory.
-- **Download:** grab the latest release archive (`.tar.gz` / `.zip`) if you don't want the git history.
-- **Start at [`kabin-okf/index.md`](kabin-okf/index.md):** it lists every property and links into each one, which is the intended entry point for progressive disclosure.
+- **Browse:** open any `.md` file. It renders on GitHub and reads fine in any editor.
+- **Clone:** `git clone` this repo, or download it as a zip from GitHub, and point an agent, search index, or knowledge tool at the directory.
+- **Start at [`kabin-okf/index.md`](kabin-okf/index.md):** it lists every hotel and links into each one.
 
 ## Data freshness
 
-The data is generated from the official kabinhotel.com property pages and reflects what was published as of each concept's `source_verified` date. **Room types, prices, amenities, and reception hours change.** Prices are indicative nightly ranges from the public site, not live availability. Always confirm current details and book at [kabinhotel.com](https://kabinhotel.com).
+`scripts/generate_bundle.py` writes the whole bundle from kabin-api's public endpoints, the same data the kabinhotel.com hotel pages show. Each concept's `generated.at` records when its content last changed. **Room types, prices, amenities and reception hours change.** Prices are indicative nightly ranges, not live availability. Always confirm current details and book at [kabinhotel.com](https://kabinhotel.com).
+
+## Regenerating
+
+```
+python3 scripts/generate_bundle.py
+```
+
+Python 3.10+, standard library only. It rewrites every file under `kabin-okf/`, deletes concepts for hotels no longer sold, and adds a `log.md` entry only when something changed. Run with no API change, it leaves the bundle untouched. Tests: `uv run --no-project --with pyyaml python -m unittest discover -s tests`.
 
 ## Notes
 
-- **Room type codes** (e.g. `Studio 25Q`, `Residence 40D`) use Kabin's internal size/layout naming. The leading number is the approximate room size in square meters.
-- **Scope:** this bundle covers only properties currently in the portfolio. Properties that have left the portfolio are intentionally excluded.
-- **Conformance:** every concept document has parseable YAML frontmatter and a non-empty `type` field, per OKF v0.1 §9.
+- **Room type codes** (e.g. `Studio 25Q`, `Residence 40D`) use Kabin's size/layout naming. The number is the approximate room size in square meters.
+- **Scope:** this bundle lists the hotels the kabinhotel.com brand guide lists.
+- **Conformance:** every concept document has parseable YAML frontmatter and a non-empty `type` field, per OKF v0.2 §11.
 
 ## License
 

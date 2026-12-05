@@ -56,6 +56,17 @@ def slug(text):
     return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')
 
 
+def phone(number):
+    """E.164, so it can be dialled from abroad. kabin-api holds most as +81..., but also 090-7505-5099
+    and +8107035355013 (the domestic trunk 0 kept after the country code)."""
+    digits = re.sub(r'[^0-9]', '', number)
+    if number.strip().startswith('+'):
+        if not digits.startswith('81'):
+            return '+' + digits
+        digits = digits[2:]
+    return '+81' + digits.removeprefix('0')
+
+
 def address(details):
     parts = [details['address']] if details.get('address') else []
     for extra in (details['city'], details['postal_code']):
@@ -68,6 +79,7 @@ def concept(hotel_id, details, web, generated_at):
     page = SITE + hotel_page_path(details['brand'], details['name'])
     web_path = hotel_page_path(details['brand'], details['name']).replace('/hotel/', '/hotels/', 1)
     areas = [area['area'] for area in web['areas']]
+    telephone = phone(details['phone'])
     on_request = [a['name'] for a in web['reservation_amenities']['on_request']]
     amenities = [a['name'] for a in web['amenities'] if a['name'] not in on_request]
     nearby = [a['name'] for a in web['reservation_amenities']['other']]
@@ -82,7 +94,7 @@ def concept(hotel_id, details, web, generated_at):
         f'tags: {q([slug(details["brand"]), slug(details["city"])] + [slug(a) for a in areas])}',
         f'latitude: {details["latitude"]}',
         f'longitude: {details["longitude"]}',
-        f'telephone: {q(details["phone"])}',
+        f'telephone: {q(telephone)}',
         f'email: {q(details["email"])}',
         f'checkin_time: {q(details["checkin_time"])}',
         f'checkout_time: {q(details["checkout_time"])}',
@@ -108,16 +120,16 @@ def concept(hotel_id, details, web, generated_at):
 
     stay = [f'- **Check-in:** from {details["checkin_time"]}', f'- **Check-out:** by {details["checkout_time"]}']
     if web.get('reception_schedule'):
-        stay.append(f'- **Reception hours:** {web["reception_schedule"].strip()}')
+        stay.append(f'- **Reception:** {web["reception_schedule"].strip()}')
     if details.get('price_range'):
         stay.append(f'- **Price range:** {details["price_range"]} per night (indicative)')
-    stay += [f'- **Phone:** {details["phone"]}', f'- **Email:** {details["email"]}']
+    stay += [f'- **Phone:** {telephone}', f'- **Email:** {details["email"]}']
 
     rooms = []
     for room in details['rooms']:
         facts = [f'{room["size_sqm"]} m²' if room.get('size_sqm') else None,
                  f'up to {room["capacity"]} guests' if room.get('capacity') else None,
-                 f'{room["bed_type"]} bed' if room.get('bed_type') else None]
+                 f'beds: {room["bed_type"]}' if room.get('bed_type') else None]
         line = f'- **{room["name"]}**'
         if any(facts):
             line += ' - ' + ', '.join(f for f in facts if f) + '.'

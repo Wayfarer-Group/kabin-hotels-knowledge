@@ -44,6 +44,16 @@ class TestHotelPagePath(unittest.TestCase):
         self.assertEqual(gb.hotel_page_path('Kabin', 'KABIN Shiro, Regale Collection'), '/hotel/kabin/shiro/')
 
 
+class TestPhone(unittest.TestCase):
+    def test_forms_kabin_api_holds(self):
+        self.assertEqual(gb.phone('+819063531868'), '+819063531868')
+        self.assertEqual(gb.phone('090-7505-5099'), '+819075055099')
+        self.assertEqual(gb.phone('+8107035355013'), '+817035355013')
+
+    def test_foreign_number_left_alone(self):
+        self.assertEqual(gb.phone('+1 415-555-0100'), '+14155550100')
+
+
 class TestBuild(unittest.TestCase):
     def setUp(self):
         self.files = gb.build(fixture_get, {}, NOW)
@@ -87,11 +97,20 @@ class TestBuild(unittest.TestCase):
         self.assertNotIn('Price range', body)
         self.assertEqual(front['resource'], 'https://kabinhotel.com/hotel/kabin/shiro/')
 
+    def test_domestic_phone_becomes_international(self):
+        front, body = split(self.files['kabin/shiro.md'])  # kabin-api holds Shiro's as 090-7505-5099
+        self.assertEqual(front['telephone'], '+819075055099')
+        self.assertIn('- **Phone:** +819075055099\n', body)
+
+    def test_trunk_zero_after_country_code_is_dropped(self):
+        front, _ = split(self.files['ori/ikebukuro.md'])  # kabin-api holds +8107035355013
+        self.assertEqual(front['telephone'], '+817035355013')
+
     def test_location_and_stay_body(self):
         _, body = split(self.files['kabin/koji.md'])
         self.assertIn('- **Address:** 152 Sujiyacho, Shimogyo Ward, Kyoto, 600-8061, Japan\n', body)
         self.assertIn('- **Nearest station:** 6 min. from Kawaramachi Station\n', body)
-        self.assertIn('- **Reception hours:** 1 PM to 10 PM\n', body)
+        self.assertIn('- **Reception:** 1 PM to 10 PM\n', body)
         self.assertIn('- **Price range:** ¥8,000 - ¥40,000 per night (indicative)\n', body)
         self.assertIn('# Neighborhood - Kawaramachi\n', body)
 
@@ -103,7 +122,7 @@ class TestBuild(unittest.TestCase):
 
     def test_rooms_carry_size_guests_and_beds(self):
         _, body = split(self.files['kabin/koji.md'])
-        self.assertIn('- **Essential 20Q** - 20 m², up to 2 guests, Queen bed. A room for two travelers', body)
+        self.assertIn('- **Essential 20Q** - 20 m², up to 2 guests, beds: Queen. A room for two travelers', body)
 
     def test_amenities_split_by_kind_and_on_request_not_listed_as_standard(self):
         _, koji = split(self.files['kabin/koji.md'])

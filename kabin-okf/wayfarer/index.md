@@ -1,6 +1,6 @@
 # Wayfarer Properties
 
-Studio and tatami-style stays blending Japanese design with everyday comfort.
+For everyday travelers who need a clean, central, no-fuss base. Simple rooms, essential amenities, prime locations near stations, shopping, and nightlife. All the essentials with none of the fuss.
 
 # Hotels
 

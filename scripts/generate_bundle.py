@@ -203,9 +203,7 @@ def build(get, existing, now):
             web = get(page_path.replace('/hotel/', '/hotels/', 1))
             if web.get('id') != hotel['id']:
                 sys.exit(f'{page_path} serves hotel {web.get("id")}, not {hotel["id"]}.')
-            path = f'{segments[0]}/{segments[1]}.md'
-            if path in files:
-                sys.exit(f'Two hotels map to {path}.')
+            path = f'{segments[0]}/{segments[1]}.md'  # unique: one slug serves one hotel id, checked above
             files[path] = concept(hotel['id'], details, web, now)
             old = existing.get(path, '')
             kept = re.search(r'^generated: \{by: .*, at: "(.+)"\}$', old, re.M)

@@ -75,7 +75,7 @@ class TestText(unittest.TestCase):
         self.assertEqual(gb.first_sentence('  Lead. Tail.'), 'Lead.')
 
     def test_paragraphs(self):
-        self.assertEqual(gb.paragraphs('a\r\n\r\nb\nc'), 'a\n\nb\nc')
+        self.assertEqual(gb.paragraphs('a\r\n\r\nb\r\nc'), 'a\n\nb\nc')
 
 
 class TestBuild(unittest.TestCase):
@@ -215,6 +215,7 @@ class TestBuild(unittest.TestCase):
                 existing['log.md'] = start
             first = gb.build(fixture_get, dict(existing, **{'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'}), LATER)
             second = gb.build(fixture_get, dict(first, **{'ori/kyoto.md': '---\ntype: Hotel\ntitle: ORI Kyoto\n---\n'}), LATER)
+            self.assertNotIn('\n\n\n', first['log.md'], start)
             log = second['log.md']
             self.assertEqual(log.count('## 2026-12-06'), 1, start)
             self.assertTrue(log.startswith('# Bundle Update Log\n\n## 2026-12-06\n* **Removed**: ORI Kyoto (`ori/kyoto.md`)\n'
@@ -271,8 +272,12 @@ class TestBuild(unittest.TestCase):
             gb.build(patched(**{'/hotels/26/details/': {'brand': 'ORI', 'name': 'ORI Koji'}}), {}, NOW)
 
     def test_two_hotels_on_one_file_stops_the_run(self):
-        with self.assertRaises(SystemExit):
+        with self.assertRaises(SystemExit):  # Taka renamed to Koji: Koji's record answers with Koji's id
             gb.build(patched(**{'/hotels/28/details/': {'name': 'KABIN Koji'}}), {}, NOW)
+
+    def test_no_rooms_no_room_section(self):
+        _, body = split(gb.build(patched(**{'/hotels/26/details/': {'rooms': []}}), {}, NOW)['kabin/koji.md'])
+        self.assertNotIn('# Room Types', body)
 
     def test_unsafe_or_empty_hotel_name_stops_the_run(self):
         for name in ('KABIN ../x', 'KABIN', 'KABIN Ko.ji'):

@@ -1,6 +1,6 @@
 """Regenerates the kabin-okf/ bundle (OKF v0.2) from kabin-api's public endpoints.
 
-Run from anywhere: python3 scripts/generate_bundle.py
+Run from anywhere: python3 scripts/generate_bundle.py [--allow-removals]
 Stdlib only. Re-running with no API change leaves the bundle byte-identical: a concept's
 generated.at moves only when its content does, and log.md gains an entry only when a file changes.
 """
@@ -45,8 +45,18 @@ def hotel_page_path(brand, long_name):
 
 
 def q(value):
-    """A YAML scalar. JSON is valid YAML, and quoting keeps '+81...' a string."""
-    return json.dumps(value, ensure_ascii=False)
+    """A YAML scalar. JSON is valid YAML, and quoting keeps '+81...' a string. C1 controls and Unicode
+    line separators are escaped: YAML rejects or rewrites them raw."""
+    return re.sub('[\x80-\x9f\u2028\u2029]', lambda m: f'\\u{ord(m[0]):04x}', json.dumps(value, ensure_ascii=False))
+
+
+def lf(text):
+    """Line endings as read_text gives them back, so a re-run compares equal."""
+    return text.replace('\r\n', '\n').replace('\r', '\n')
+
+
+def one_line(text):
+    return ' '.join((text or '').split())
 
 
 def first_sentence(text):
@@ -117,7 +127,7 @@ def concept(hotel_id, details, web, generated_at):
         f'  - {{id: hotel-api, resource: {q(API + web_path)}}}',
     ]
 
-    landmark = html.unescape(web.get('landmark') or '').replace('\U0001F689', '').strip()
+    landmark = one_line(html.unescape(web.get('landmark') or '').replace('\U0001F689', ''))
     location = [f'- **Address:** {address(details)}']
     if landmark:
         location.append(f'- **Nearest station:** {landmark}')
@@ -125,7 +135,7 @@ def concept(hotel_id, details, web, generated_at):
 
     stay = [f'- **Check-in:** from {details["checkin_time"]}', f'- **Check-out:** by {details["checkout_time"]}']
     if web.get('reception_schedule'):
-        stay.append(f'- **Reception:** {web["reception_schedule"].strip()}')
+        stay.append(f'- **Reception:** {one_line(web["reception_schedule"])}')
     if details.get('price_range'):
         stay.append(f'- **Price range:** {details["price_range"]} per night (indicative)')
     stay += [f'- **Phone:** {telephone}', f'- **Email:** {details["email"]}']
@@ -139,7 +149,7 @@ def concept(hotel_id, details, web, generated_at):
         if any(facts):
             line += ' - ' + ', '.join(f for f in facts if f) + '.'
         if room.get('description'):
-            line += ' ' + ' '.join(room['description'].split())
+            line += ' ' + one_line(room['description'])
         rooms.append(line)
 
     sections = [
@@ -155,7 +165,7 @@ def concept(hotel_id, details, web, generated_at):
             sections.append(f'# {heading}\n\n' + '\n'.join(f'- {n}' for n in names))
     for area in web['areas']:
         sections.append(f'# Neighborhood - {area["area"]}\n\n{paragraphs(area["description"])}')
-    return '---\n' + '\n'.join(front) + '\n---\n\n' + '\n\n'.join(sections) + '\n'
+    return lf('---\n' + '\n'.join(front) + '\n---\n\n' + '\n\n'.join(sections) + '\n')
 
 
 def entry(title, link, city, description):
@@ -211,13 +221,13 @@ def build(get, existing, now):
                 files[path] = old
             summary = first_sentence(details['description'])
             lines.append((details['name'], path, details['city'], summary))
-        files[f'{brand["slug"]}/index.md'] = (
+        files[f'{brand["slug"]}/index.md'] = lf(
             f'# {brand["name"]} Properties\n\n{brand["description"]}\n\n# Hotels\n\n'
             + '\n'.join(entry(name, path.split('/')[1], city, s) for name, path, city, s in lines) + '\n')
         root_sections.append(f'## {brand["name"]}\n\n{brand["description"]}\n\n'
                              + '\n'.join(entry(name, path, city, s) for name, path, city, s in lines))
 
-    files['index.md'] = ('---\nokf_version: "0.2"\n---\n\n' + ROOT_INTRO + '\n\n# Properties\n\n'
+    files['index.md'] = lf('---\nokf_version: "0.2"\n---\n\n' + ROOT_INTRO + '\n\n# Properties\n\n'
                          + '\n\n'.join(root_sections) + '\n\n' + ROOT_NOTES + '\n')
     files['log.md'] = log(existing, files, now[:10])
     return files
@@ -238,8 +248,9 @@ def log(existing, files, day):
     old = existing.get('log.md', '')
     if not bullets:
         return old
-    header, _, history = old.partition('\n\n')
-    header, history = header.strip() or '# Bundle Update Log', history.strip('\n')
+    first_day = re.search(r'^## ', old, re.M)
+    cut = first_day.start() if first_day else len(old)
+    header, history = old[:cut].strip() or '# Bundle Update Log', old[cut:].strip('\n')
     today = f'## {day}\n'
     if history.startswith(today):
         entry = today + '\n'.join(bullets) + '\n' + history[len(today):]
@@ -252,8 +263,11 @@ def read(root):
     return {p.relative_to(root).as_posix(): p.read_text(encoding='utf-8') for p in sorted(root.rglob('*.md'))}
 
 
-def write(root, files):
+def write(root, files, allow_removals=False):
     stale = [path for path in read(root) if path not in files]
+    if stale and not allow_removals:
+        sys.exit('This run would remove ' + ', '.join(stale) + '. If the hotels really left the brand guide, '
+                 're-run with --allow-removals; otherwise the API answered short, so try again later.')
     for path, text in files.items():
         (root / path).parent.mkdir(parents=True, exist_ok=True)
         (root / path).write_text(text, encoding='utf-8')
@@ -265,7 +279,7 @@ def main():
     now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     existing = read(BUNDLE)
     files = build(get_json, existing, now)
-    write(BUNDLE, files)
+    write(BUNDLE, files, allow_removals='--allow-removals' in sys.argv[1:])
     changed = sorted(p for p in files.keys() | existing.keys() if files.get(p) != existing.get(p))
     print('\n'.join(f'changed: kabin-okf/{p}' for p in changed) if changed else 'No change.')
 

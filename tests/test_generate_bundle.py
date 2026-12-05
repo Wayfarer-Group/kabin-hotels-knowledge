@@ -284,18 +284,53 @@ class TestBuild(unittest.TestCase):
             with self.assertRaises(SystemExit, msg=name):
                 gb.build(patched(**{'/hotels/26/details/': {'name': name}}), {}, NOW)
 
+    def test_hand_written_log_without_blank_line_after_title(self):
+        existing = dict(self.files, **{'log.md': '# Bundle Update Log\n## 2026-12-06\n* Hand-written entry.\n',
+                                       'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'})
+        self.assertEqual(gb.build(fixture_get, existing, LATER)['log.md'],
+                         '# Bundle Update Log\n\n## 2026-12-06\n* **Removed**: WAYFARER Shin (`wayfarer/shin.md`)\n'
+                         '* Hand-written entry.\n')
+
+    def test_carriage_returns_and_control_characters(self):
+        files = gb.build(patched(**{
+            '/hotels/26/details/': {'description': 'It\x92s central.\rSecond line.'},
+            '/hotels/kabin/koji/': {'reception_schedule': '1 PM to 10 PM\r\nClosed overnight.'},
+        }), {}, NOW)
+        text = files['kabin/koji.md']
+        self.assertNotIn('\r', text)
+        self.assertIn('- **Reception:** 1 PM to 10 PM Closed overnight.\n', text)
+        self.assertEqual(split(text)[0]['description'], 'It\x92s central.')
+
     def test_empty_brand_guide_refuses_to_wipe_the_bundle(self):
         with self.assertRaises(SystemExit):
             gb.build(lambda path: {'brands': []}, self.files, LATER)
 
 
 class TestWrite(unittest.TestCase):
+    def test_refuses_to_remove_files_unless_allowed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'wayfarer').mkdir()
+            (root / 'wayfarer' / 'shin.md').write_text('stale')
+            with self.assertRaises(SystemExit):
+                gb.write(root, {'index.md': 'i\n'})
+            self.assertEqual(gb.read(root), {'wayfarer/shin.md': 'stale'})
+
+    def test_round_trip_through_disk_is_stable(self):
+        get = patched(**{'/hotels/kabin/koji/': {'reception_schedule': '1 PM\r\nto 10 PM'}})
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            gb.write(root, gb.build(get, {}, NOW))
+            before = gb.read(root)
+            gb.write(root, gb.build(get, gb.read(root), LATER))
+            self.assertEqual(gb.read(root), before)
+
     def test_writes_files_and_deletes_stale_ones(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'wayfarer').mkdir()
             (root / 'wayfarer' / 'shin.md').write_text('stale')
-            gb.write(root, {'index.md': 'i\n', 'kabin/koji.md': 'k\n'})
+            gb.write(root, {'index.md': 'i\n', 'kabin/koji.md': 'k\n'}, allow_removals=True)
             self.assertEqual((root / 'kabin' / 'koji.md').read_text(), 'k\n')
             self.assertFalse((root / 'wayfarer' / 'shin.md').exists())
             self.assertEqual(gb.read(root), {'index.md': 'i\n', 'kabin/koji.md': 'k\n'})

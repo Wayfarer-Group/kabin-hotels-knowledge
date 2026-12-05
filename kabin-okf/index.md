@@ -4,7 +4,7 @@ okf_version: "0.2"
 
 # Kabin Hotels Knowledge Bundle
 
-An Open Knowledge Format (OKF) v0.2 bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the Kabin, ORI and Wayfarer brands. Each hotel is one concept document. It is generated from kabin-api's public endpoints, the same data the kabinhotel.com hotel pages render, by `scripts/generate_bundle.py`.
+An Open Knowledge Format (OKF) v0.2 bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the Kabin, ORI and Wayfarer brands. Each hotel is one concept document. `scripts/generate_bundle.py` generates it from kabin-api's public endpoints, including the hotel record the kabinhotel.com hotel pages render.
 
 This bundle is designed to be consumed as a whole: clone the repository or download it as a zip. When fetching individual files over HTTP, use the raw base URL `https://raw.githubusercontent.com/Wayfarer-Group/kabin-hotels-knowledge/main/` followed by the concept path (e.g. `kabin-okf/kabin/koji.md`).
 

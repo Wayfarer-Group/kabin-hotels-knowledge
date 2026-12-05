@@ -1,0 +1,44 @@
+name: Update bundle
+
+# Regenerates kabin-okf/ from kabin-api once a day and pushes to main when anything in it changed.
+# Any failure fails the job, and GitHub emails whoever last changed the cron line: the API is down,
+# a hotel is missing a required field or disagrees with the brand guide, or a hotel would be removed.
+# A removal needs a person: check the brand guide, then run the script locally with --allow-removals.
+# GitHub disables this schedule after 60 days with no repository activity (public repos).
+
+on:
+  schedule:
+    - cron: '17 21 * * *' # 06:17 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-bundle
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+      - name: Test the generator
+        run: uv run --no-project --with pyyaml python -m unittest discover -s tests
+      - name: Regenerate the bundle
+        run: python3 scripts/generate_bundle.py
+      - name: Push the bundle if it changed
+        run: |
+          if [ -z "$(git status --porcelain -- kabin-okf)" ]; then
+            echo 'No change.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- kabin-okf
+          git commit -m 'Regenerate the bundle from kabin-api'
+          git push

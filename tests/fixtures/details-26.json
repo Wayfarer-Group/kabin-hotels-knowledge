@@ -1,0 +1,125 @@
+{
+ "name": "KABIN Koji",
+ "brand": "Kabin",
+ "city": "Kyoto",
+ "description": "Kabin Koji is a short walk from downtown Kyoto.  You can book out Koji Studio for an event or vibe in our lounge before heading out to explore.",
+ "address": "152 Sujiyacho, Shimogyo Ward",
+ "postal_code": "600-8061",
+ "country_code": "JP",
+ "phone": "+819063531868",
+ "email": "koji@kabinhotel.com",
+ "latitude": 35.00035969206387,
+ "longitude": 135.7647633402488,
+ "maps_url": "https://goo.gl/maps/YTjNZxVJBc6Uio15A",
+ "star_rating": 3,
+ "price_range": "¥8,000 - ¥40,000",
+ "checkin_time": "15:00",
+ "checkout_time": "11:00",
+ "images": [
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4226.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-3687.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4287-min.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-3685.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4208-min.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4192.jpeg"
+ ],
+ "amenities": [
+  {
+   "name": "Workspace"
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Essential 20Q",
+   "description": "A room for two travelers with a queen bed.  Everything you need, maybe even more.",
+   "bed_type": "Queen",
+   "capacity": 2,
+   "size_sqm": "20",
+   "num_beds": 1,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-1.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-3.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-4.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-5.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-6.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-7.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-8.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20q-9.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ko-et20q_version-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ko-et20q_version-1.jpeg"
+   ]
+  },
+  {
+   "name": "Essential 20QB",
+   "description": "A room for up to two, with lots of drawer space.  Wake up to natural light from behind the bed... or pull down the blinds and doze away.",
+   "bed_type": "Queen",
+   "capacity": 2,
+   "size_sqm": "20",
+   "num_beds": 1,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-1.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-3.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-4.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-5.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-6.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20qb-7.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9b7b73cebea511f0a3782700851fa234.jpeg"
+   ]
+  },
+  {
+   "name": "Essential 20K",
+   "description": "A room for two with a king bed.  A kettle and mini fridge are ready for your use, placed in their own alcove, like a kitchenette-ette.",
+   "bed_type": "King",
+   "capacity": 2,
+   "size_sqm": "20",
+   "num_beds": 1,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-1.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-3.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-4.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-5.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-6.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-7.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-8.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-es20k-9.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9b4531f0ccdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/a25ffc86ccdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/a8cd0154ccdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/af658faeccdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ee664af4ccdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/f56d2c1eccdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/fd8b934accdf11efb649b1580242c56b.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/layout-koji-2.png",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3ea01916bed711f0831cc76194393566.png"
+   ]
+  },
+  {
+   "name": "Studio 25K",
+   "description": "A spacious room with a king-sized bed just for you or to share with your +1.  This space includes a ton of room for your stuff and an open-format shower.",
+   "bed_type": "King",
+   "capacity": 2,
+   "size_sqm": "25",
+   "num_beds": 1,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-1.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-3.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-4.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-5.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-6.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-7.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-8.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-9.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/koji-st25k-10.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3bf4021cbea611f0a3782700851fa234.jpeg"
+   ]
+  }
+ ]
+}

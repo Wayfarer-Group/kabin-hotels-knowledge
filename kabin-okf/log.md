@@ -1,5 +1,11 @@
 # Bundle Update Log
 
+## 2026-12-05
+* **Generator**: Every file in the bundle is now written by `scripts/generate_bundle.py` from kabin-api's public endpoints: the brand guide for the hotel list, `/hotels/<id>/details/`, and `/hotels/<brand>/<hotel>/`, the record the kabinhotel.com hotel page renders. Re-running it with no API change leaves the bundle unchanged.
+* **Format**: Moved to OKF v0.2. `timestamp` and `source_verified` become `generated: {by, at}`, which changes only when a hotel's content does, and the `# Citations` section becomes `sources` frontmatter. The root `index.md` keeps only `okf_version` in its frontmatter.
+* **Content**: Each hotel now lists its images, room sizes, guest capacity and beds. Amenities are split into the hotel's own, shared facilities nearby, and what is available on request; the old lists were the first five shown on the hotel page.
+* **Telephone**: Written in international form (`+81...`). kabin-api holds KABIN Shiro's as `090-7505-5099` and ORI Ikebukuro's as `+81 070 3535 5013`; both now read as dialable from abroad.
+
 ## 2026-12-01
 * **Added**: KABIN Shiro, Regale Collection (Osaka) and ORI Ikebukuro (Tokyo), both live on kabinhotel.com but missing from the bundle. Generated from the kabin-api hotel records behind their official pages.
 * **Links**: Every `resource` and citation now uses the canonical `https://kabinhotel.com/hotel/<brand>/<hotel>/` URL. The old `/<brand>/<hotel>/` form still redirects with a 301.

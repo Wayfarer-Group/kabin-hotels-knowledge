@@ -1,0 +1,46 @@
+{
+ "id": 26,
+ "landmark": "&#128649; 6 min. from Kawaramachi Station",
+ "reception_schedule": "1 PM to 10 PM",
+ "areas": [
+  {
+   "area": "Kawaramachi",
+   "description": "The heart of downtown—shopping by day and nightlife after dark.\r\n\r\nShinkyogoku and Teramachi shopping streets are packed with souvenir shops, cafes, used-clothing stores (Western style, kimono, or both), arcades, and all kinds of snacks. Need a break from the crowds? Step into a nearby temple to recharge.\r\n\r\nAt night, explore the great nightclubs and bars around Kawaramachi-dori. You’ll find high-end Japanese restaurants, cafes, and bars all in one area—the hardest part is choosing where to go.\r\n\r\nWhen you're ready to slow down, relaxing on the Kamo River bank is a favorite pastime for both locals and travelers."
+  }
+ ],
+ "amenities": [
+  {
+   "name": "Workspace"
+  }
+ ],
+ "reservation_amenities": {
+  "other": [
+   {
+    "name": "Self-service Luggage Storage"
+   },
+   {
+    "name": "KRFT Bar & Coffee"
+   },
+   {
+    "name": "Gym"
+   },
+   {
+    "name": "Koji Studio"
+   }
+  ],
+  "on_request": [
+   {
+    "name": "Humidifier"
+   },
+   {
+    "name": "Baby Bed"
+   },
+   {
+    "name": "Ironing Set"
+   },
+   {
+    "name": "Safe"
+   }
+  ]
+ }
+}

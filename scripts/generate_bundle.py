@@ -201,7 +201,7 @@ def build(get, existing, now):
         lines = []
         for hotel in hotels:
             details = get(f'/hotels/{hotel["id"]}/details/')
-            missing = [field for field in REQUIRED if details.get(field) in (None, '', [])]
+            missing = [field for field in REQUIRED if details.get(field) is None or details.get(field) in ('', [], {})]
             if missing:
                 sys.exit(f'Hotel {hotel["id"]}: kabin-api returned no {", ".join(missing)}.')
             if slug(details['brand']) != brand['slug']:

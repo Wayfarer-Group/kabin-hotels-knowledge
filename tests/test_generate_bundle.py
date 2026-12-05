@@ -279,6 +279,8 @@ class TestBuild(unittest.TestCase):
         # The daily Action pushes without review, so an API answer that lost a hotel's rooms must not be published.
         with self.assertRaises(SystemExit):
             gb.build(patched(**{'/hotels/26/details/': {'rooms': []}}), {}, NOW)
+        with self.assertRaises(SystemExit):
+            gb.build(patched(**{'/hotels/26/details/': {'rooms': {}}}), {}, NOW)
 
     def test_unsafe_or_empty_hotel_name_stops_the_run(self):
         for name in ('KABIN ../x', 'KABIN', 'KABIN Ko.ji'):

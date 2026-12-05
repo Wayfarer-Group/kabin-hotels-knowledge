@@ -30,10 +30,13 @@ jobs:
       - name: Test the generator
         run: uv run --no-project --with pyyaml python -m unittest discover -s tests
       - name: Regenerate the bundle
-        run: python3 scripts/generate_bundle.py
+        run: uv run --no-project python scripts/generate_bundle.py
       - name: Push the bundle if it changed
+        # Only from main: a manual run on another branch is a dry run (tests and generator, no push).
+        if: github.ref == 'refs/heads/main'
         run: |
-          if [ -z "$(git status --porcelain -- kabin-okf)" ]; then
+          changes=$(git status --porcelain -- kabin-okf)
+          if [ -z "$changes" ]; then
             echo 'No change.'
             exit 0
           fi
@@ -41,4 +44,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A -- kabin-okf
           git commit -m 'Regenerate the bundle from kabin-api'
-          git push
+          git push origin HEAD:main

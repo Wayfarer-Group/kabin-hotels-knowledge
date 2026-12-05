@@ -275,9 +275,10 @@ class TestBuild(unittest.TestCase):
         with self.assertRaises(SystemExit):  # Taka renamed to Koji: Koji's record answers with Koji's id
             gb.build(patched(**{'/hotels/28/details/': {'name': 'KABIN Koji'}}), {}, NOW)
 
-    def test_no_rooms_no_room_section(self):
-        _, body = split(gb.build(patched(**{'/hotels/26/details/': {'rooms': []}}), {}, NOW)['kabin/koji.md'])
-        self.assertNotIn('# Room Types', body)
+    def test_hotel_without_rooms_stops_the_run(self):
+        # The daily Action pushes without review, so an API answer that lost a hotel's rooms must not be published.
+        with self.assertRaises(SystemExit):
+            gb.build(patched(**{'/hotels/26/details/': {'rooms': []}}), {}, NOW)
 
     def test_unsafe_or_empty_hotel_name_stops_the_run(self):
         for name in ('KABIN ../x', 'KABIN', 'KABIN Ko.ji'):

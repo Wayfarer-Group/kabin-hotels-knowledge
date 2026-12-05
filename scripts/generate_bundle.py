@@ -22,9 +22,10 @@ BUNDLE = Path(__file__).resolve().parent.parent / 'kabin-okf'
 # 2026-12-03) drops them from the brand guide itself; once the live guide stops listing them, delete this.
 NOT_WEB_SOLD = {2, 39}
 
-# A hotel document is not worth publishing without these, so an empty one stops the run.
+# A hotel document is not worth publishing without these, so an empty one stops the run. rooms is here
+# because the daily Action pushes without review: an API answer that lost a hotel's rooms must not go out.
 REQUIRED = ('name', 'brand', 'city', 'description', 'latitude', 'longitude', 'phone', 'email', 'maps_url',
-            'checkin_time', 'checkout_time')
+            'checkin_time', 'checkout_time', 'rooms')
 
 
 def get_json(path):
@@ -156,10 +157,9 @@ def concept(hotel_id, details, web, generated_at):
         f'# {details["name"]}\n\n{paragraphs(details["description"])}',
         '# Location\n\n' + '\n'.join(location),
         '# Stay Information\n\n' + '\n'.join(stay),
+        "# Room Types\n\nNames follow Kabin's size/layout coding: the number is the approximate size in square meters.\n\n"
+        + '\n'.join(rooms),
     ]
-    if rooms:
-        sections.append("# Room Types\n\nNames follow Kabin's size/layout coding: the number is the approximate size "
-                        'in square meters.\n\n' + '\n'.join(rooms))
     for heading, names in (('Amenities', amenities), ('Shared facilities nearby', nearby), ('On request', on_request)):
         if names:
             sections.append(f'# {heading}\n\n' + '\n'.join(f'- {n}' for n in names))
@@ -201,7 +201,7 @@ def build(get, existing, now):
         lines = []
         for hotel in hotels:
             details = get(f'/hotels/{hotel["id"]}/details/')
-            missing = [field for field in REQUIRED if details.get(field) in (None, '')]
+            missing = [field for field in REQUIRED if details.get(field) in (None, '', [])]
             if missing:
                 sys.exit(f'Hotel {hotel["id"]}: kabin-api returned no {", ".join(missing)}.')
             if slug(details['brand']) != brand['slug']:

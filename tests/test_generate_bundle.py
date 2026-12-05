@@ -1,4 +1,4 @@
-"""Tests for scripts/generate_bundle.py. Run: uv run --with pyyaml python -m unittest discover -s tests"""
+"""Tests for scripts/generate_bundle.py. How to run them: README.md, "Regenerating"."""
 
 import json
 import sys
@@ -31,6 +31,15 @@ def fixture_get(path):
     return json.loads((FIXTURES / f'{name}.json').read_text())
 
 
+def patched(**changes):
+    """fixture_get with some response fields replaced: changes maps an API path to {field: value}."""
+    def get(path):
+        data = fixture_get(path)
+        data.update(changes.get(path, {}))
+        return data
+    return get
+
+
 def split(text):
     _, front, body = text.split('---\n', 2)
     return yaml.safe_load(front), body
@@ -52,6 +61,21 @@ class TestPhone(unittest.TestCase):
 
     def test_foreign_number_left_alone(self):
         self.assertEqual(gb.phone('+1 415-555-0100'), '+14155550100')
+        self.assertEqual(gb.phone('+82 2-123-4567'), '+8221234567')
+
+    def test_raw_ikebukuro_value(self):
+        self.assertEqual(gb.phone('+81 070 3535 5013'), '+817035355013')
+        self.assertEqual(gb.phone(' +819063531868'), '+819063531868')
+
+
+class TestText(unittest.TestCase):
+    def test_first_sentence(self):
+        self.assertEqual(gb.first_sentence('Wow! Next.'), 'Wow!')
+        self.assertEqual(gb.first_sentence('Is it 3.5 km away? Yes.'), 'Is it 3.5 km away?')
+        self.assertEqual(gb.first_sentence('  Lead. Tail.'), 'Lead.')
+
+    def test_paragraphs(self):
+        self.assertEqual(gb.paragraphs('a\r\n\r\nb\nc'), 'a\n\nb\nc')
 
 
 class TestBuild(unittest.TestCase):
@@ -175,6 +199,85 @@ class TestBuild(unittest.TestCase):
             front, _ = split(text)
             self.assertTrue(front['type'], path)
             self.assertIsInstance(front['telephone'], str, path)
+
+    def test_first_run_log_lists_added_concepts_in_order(self):
+        self.assertTrue(self.files['log.md'].startswith(
+            '# Bundle Update Log\n\n## 2026-12-05\n* **Added**: [KABIN Koji](/kabin/koji.md)\n'
+            '* **Added**: [KABIN Shiro, Regale Collection](/kabin/shiro.md)\n'))
+        self.assertTrue(self.files['log.md'].endswith('/ori/ikebukuro.md)\n'))
+
+    def test_second_run_same_day_merges_under_one_heading(self):
+        for start in (None, '', '# Bundle Update Log\n', '# Bundle Update Log\n\n## 2026-06-17\n* **Initialization**: old.\n'):
+            existing = {p: t for p, t in self.files.items() if p != 'kabin/taka.md'}
+            if start is None:
+                del existing['log.md']
+            else:
+                existing['log.md'] = start
+            first = gb.build(fixture_get, dict(existing, **{'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'}), LATER)
+            second = gb.build(fixture_get, dict(first, **{'ori/kyoto.md': '---\ntype: Hotel\ntitle: ORI Kyoto\n---\n'}), LATER)
+            log = second['log.md']
+            self.assertEqual(log.count('## 2026-12-06'), 1, start)
+            self.assertTrue(log.startswith('# Bundle Update Log\n\n## 2026-12-06\n* **Removed**: ORI Kyoto (`ori/kyoto.md`)\n'
+                                           '* **Added**: [KABIN Taka](/kabin/taka.md)\n'
+                                           '* **Removed**: WAYFARER Shin (`wayfarer/shin.md`)\n'), start)
+            self.assertNotIn('\n\n\n', log, start)
+            self.assertTrue(log.endswith('\n') and not log.endswith('\n\n'), start)
+            if start and '2026-06-17' in start:
+                self.assertTrue(log.endswith('\n\n## 2026-06-17\n* **Initialization**: old.\n'))
+
+    def test_index_only_change_is_not_logged(self):
+        guide = fixture_get('/checkout/brand-guide/')
+        guide['brands'][1]['description'] = 'Changed.'
+        again = gb.build(patched(**{'/checkout/brand-guide/': guide}), self.files, LATER)
+        self.assertNotEqual(again['kabin/index.md'], self.files['kabin/index.md'])
+        self.assertEqual(again['log.md'], self.files['log.md'])
+
+    def test_optional_fields_absent(self):
+        details = fixture_get('/hotels/26/details/')
+        details['rooms'][0].update(size_sqm=None, capacity=None, bed_type=None)
+        details['images'] = []
+        files = gb.build(patched(**{
+            '/hotels/26/details/': details,
+            '/hotels/kabin/koji/': {'landmark': '', 'reception_schedule': None, 'areas': [], 'amenities': [],
+                                    'reservation_amenities': {'other': [], 'on_request': []}},
+        }), {}, NOW)
+        front, body = split(files['kabin/koji.md'])
+        self.assertNotIn('images', front)
+        for absent in ('Nearest station', 'Reception', '# On request', '# Amenities', '# Shared', '# Neighborhood'):
+            self.assertNotIn(absent, body)
+        self.assertIn('- **Essential 20Q** A room for two', body)
+
+    def test_room_description_on_one_line(self):
+        details = fixture_get('/hotels/26/details/')
+        details['rooms'][0]['description'] = 'Two  lines\nhere.'
+        _, body = split(gb.build(patched(**{'/hotels/26/details/': details}), {}, NOW)['kabin/koji.md'])
+        self.assertIn('beds: Queen. Two lines here.\n', body)
+
+    def test_address_skips_empty_postal_code(self):
+        _, body = split(gb.build(patched(**{'/hotels/26/details/': {'postal_code': None}}), {}, NOW)['kabin/koji.md'])
+        self.assertIn('- **Address:** 152 Sujiyacho, Shimogyo Ward, Kyoto, Japan\n', body)
+
+    def test_missing_required_field_stops_the_run(self):
+        for field, value in (('latitude', None), ('phone', ''), ('email', None), ('maps_url', '')):
+            with self.assertRaises(SystemExit, msg=field):
+                gb.build(patched(**{'/hotels/26/details/': {field: value}}), {}, NOW)
+
+    def test_hotel_record_for_another_hotel_stops_the_run(self):
+        with self.assertRaises(SystemExit):
+            gb.build(patched(**{'/hotels/kabin/koji/': {'id': 28}}), {}, NOW)
+
+    def test_details_brand_not_matching_guide_brand_stops_the_run(self):
+        with self.assertRaises(SystemExit):
+            gb.build(patched(**{'/hotels/26/details/': {'brand': 'ORI', 'name': 'ORI Koji'}}), {}, NOW)
+
+    def test_two_hotels_on_one_file_stops_the_run(self):
+        with self.assertRaises(SystemExit):
+            gb.build(patched(**{'/hotels/28/details/': {'name': 'KABIN Koji'}}), {}, NOW)
+
+    def test_unsafe_or_empty_hotel_name_stops_the_run(self):
+        for name in ('KABIN ../x', 'KABIN', 'KABIN Ko.ji'):
+            with self.assertRaises(SystemExit, msg=name):
+                gb.build(patched(**{'/hotels/26/details/': {'name': name}}), {}, NOW)
 
     def test_empty_brand_guide_refuses_to_wipe_the_bundle(self):
         with self.assertRaises(SystemExit):

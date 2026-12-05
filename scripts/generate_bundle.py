@@ -18,9 +18,13 @@ SITE = 'https://kabinhotel.com'
 GENERATOR = 'process:generate-bundle'
 BUNDLE = Path(__file__).resolve().parent.parent / 'kabin-okf'
 
-# ORI Kyoto (2) and WAYFARER Shin (39) are not sold on kabinhotel.com. kabin-api PR #513 drops them
-# from the brand guide itself; once that is on prod this set filters nothing and can be deleted.
+# ORI Kyoto (2) and WAYFARER Shin (39) are not sold on kabinhotel.com. kabin-api PR #513 (merged to qa
+# 2026-12-03) drops them from the brand guide itself; once the live guide stops listing them, delete this.
 NOT_WEB_SOLD = {2, 39}
+
+# A hotel document is not worth publishing without these, so an empty one stops the run.
+REQUIRED = ('name', 'brand', 'city', 'description', 'latitude', 'longitude', 'phone', 'email', 'maps_url',
+            'checkin_time', 'checkout_time')
 
 
 def get_json(path):
@@ -30,8 +34,9 @@ def get_json(path):
 
 
 def hotel_page_path(brand, long_name):
-    """The hotel page path on kabinhotel.com. Copied from mcp_varco tools/checkout.py, which copies
-    kabin-web's rule: long name minus the brand, spaces hyphenated, any name containing "shiro" is shiro."""
+    """The hotel page path on kabinhotel.com: long name minus the brand, spaces hyphenated, any name
+    containing "shiro" is shiro. kabin-web owns the rule (getHotelUrl and getHotelPath); this is the copy
+    in mcp_varco's tools/checkout.py."""
     brand = brand.lower()
     name = long_name.lower().replace(brand, '', 1).strip().replace(' ', '-')
     if 'shiro' in name:
@@ -58,7 +63,7 @@ def slug(text):
 
 def phone(number):
     """E.164, so it can be dialled from abroad. kabin-api holds most as +81..., but also 090-7505-5099
-    and +8107035355013 (the domestic trunk 0 kept after the country code)."""
+    and +81 070 3535 5013 (the domestic trunk 0 kept after the country code)."""
     digits = re.sub(r'[^0-9]', '', number)
     if number.strip().startswith('+'):
         if not digits.startswith('81'):
@@ -104,7 +109,7 @@ def concept(hotel_id, details, web, generated_at):
     if details.get('star_rating'):
         front.append(f'star_rating: {details["star_rating"]}')
     front += [
-        'images:', *[f'  - {q(url)}' for url in details['images']],
+        *(['images:', *[f'  - {q(url)}' for url in details['images']]] if details['images'] else []),
         f'generated: {{by: {q(GENERATOR)}, at: {q(generated_at)}}}',
         'sources:',
         f'  - {{id: page, resource: {q(page)}, title: {q(details["name"] + " official page")}}}',
@@ -141,9 +146,10 @@ def concept(hotel_id, details, web, generated_at):
         f'# {details["name"]}\n\n{paragraphs(details["description"])}',
         '# Location\n\n' + '\n'.join(location),
         '# Stay Information\n\n' + '\n'.join(stay),
-        "# Room Types\n\nNames follow Kabin's size/layout coding: the number is the approximate size in square meters.\n\n"
-        + '\n'.join(rooms),
     ]
+    if rooms:
+        sections.append("# Room Types\n\nNames follow Kabin's size/layout coding: the number is the approximate size "
+                        'in square meters.\n\n' + '\n'.join(rooms))
     for heading, names in (('Amenities', amenities), ('Shared facilities nearby', nearby), ('On request', on_request)):
         if names:
             sections.append(f'# {heading}\n\n' + '\n'.join(f'- {n}' for n in names))
@@ -158,7 +164,7 @@ def entry(title, link, city, description):
 
 ROOT_INTRO = """# Kabin Hotels Knowledge Bundle
 
-An Open Knowledge Format (OKF) v0.2 bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the Kabin, ORI and Wayfarer brands. Each hotel is one concept document. It is generated from kabin-api's public endpoints, the same data the kabinhotel.com hotel pages render, by `scripts/generate_bundle.py`.
+An Open Knowledge Format (OKF) v0.2 bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the Kabin, ORI and Wayfarer brands. Each hotel is one concept document. `scripts/generate_bundle.py` generates it from kabin-api's public endpoints, including the hotel record the kabinhotel.com hotel pages render.
 
 This bundle is designed to be consumed as a whole: clone the repository or download it as a zip. When fetching individual files over HTTP, use the raw base URL `https://raw.githubusercontent.com/Wayfarer-Group/kabin-hotels-knowledge/main/` followed by the concept path (e.g. `kabin-okf/kabin/koji.md`).
 
@@ -185,9 +191,19 @@ def build(get, existing, now):
         lines = []
         for hotel in hotels:
             details = get(f'/hotels/{hotel["id"]}/details/')
+            missing = [field for field in REQUIRED if details.get(field) in (None, '')]
+            if missing:
+                sys.exit(f'Hotel {hotel["id"]}: kabin-api returned no {", ".join(missing)}.')
+            if slug(details['brand']) != brand['slug']:
+                sys.exit(f'Hotel {hotel["id"]} is {details["brand"]} in its details but under {brand["slug"]} in the guide.')
             page_path = hotel_page_path(details['brand'], details['name'])
+            segments = page_path.strip('/').split('/')[1:]
+            if len(segments) != 2 or not all(re.fullmatch(r'[a-z0-9-]+', s) for s in segments):
+                sys.exit(f'Hotel {hotel["id"]}: {page_path} is not a safe path.')
             web = get(page_path.replace('/hotel/', '/hotels/', 1))
-            path = f'{brand["slug"]}/{page_path.rstrip("/").rsplit("/", 1)[1]}.md'
+            if web.get('id') != hotel['id']:
+                sys.exit(f'{page_path} serves hotel {web.get("id")}, not {hotel["id"]}.')
+            path = f'{segments[0]}/{segments[1]}.md'
             if path in files:
                 sys.exit(f'Two hotels map to {path}.')
             files[path] = concept(hotel['id'], details, web, now)
@@ -221,33 +237,39 @@ def log(existing, files, day):
     bullets = ([f'* **Added**: [{title(files[p], p)}](/{p})' for p in added]
                + [f'* **Updated**: [{title(files[p], p)}](/{p})' for p in updated]
                + [f'* **Removed**: {title(existing[p], p)} (`{p}`)' for p in removed])
-    old = existing.get('log.md', '# Bundle Update Log\n')
+    old = existing.get('log.md', '')
     if not bullets:
         return old
     header, _, history = old.partition('\n\n')
+    header, history = header.strip() or '# Bundle Update Log', history.strip('\n')
     today = f'## {day}\n'
     if history.startswith(today):
-        history = history[len(today):]
-        return f'{header}\n\n{today}' + '\n'.join(bullets) + '\n' + history
-    return f'{header}\n\n{today}' + '\n'.join(bullets) + '\n' + ('\n' + history if history else '')
+        entry = today + '\n'.join(bullets) + '\n' + history[len(today):]
+    else:
+        entry = today + '\n'.join(bullets) + ('\n\n' + history if history else '')
+    return f'{header}\n\n{entry}\n'
 
 
 def read(root):
-    return {p.relative_to(root).as_posix(): p.read_text() for p in sorted(root.rglob('*.md'))}
+    return {p.relative_to(root).as_posix(): p.read_text(encoding='utf-8') for p in sorted(root.rglob('*.md'))}
 
 
 def write(root, files):
-    for path in read(root):
-        if path not in files:
-            (root / path).unlink()
+    stale = [path for path in read(root) if path not in files]
     for path, text in files.items():
         (root / path).parent.mkdir(parents=True, exist_ok=True)
-        (root / path).write_text(text)
+        (root / path).write_text(text, encoding='utf-8')
+    for path in stale:
+        (root / path).unlink()
 
 
 def main():
     now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    write(BUNDLE, build(get_json, read(BUNDLE), now))
+    existing = read(BUNDLE)
+    files = build(get_json, existing, now)
+    write(BUNDLE, files)
+    changed = sorted(p for p in files.keys() | existing.keys() if files.get(p) != existing.get(p))
+    print('\n'.join(f'changed: kabin-okf/{p}' for p in changed) if changed else 'No change.')
 
 
 if __name__ == '__main__':

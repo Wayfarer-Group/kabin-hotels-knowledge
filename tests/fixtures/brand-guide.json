@@ -1,0 +1,95 @@
+{
+ "brands": [
+  {
+   "slug": "wayfarer",
+   "name": "Wayfarer",
+   "tier": "Essential Stay",
+   "stars": "2-3 star",
+   "price_range": "¥6,000-60,000/night",
+   "description": "For everyday travelers who need a clean, central, no-fuss base. Simple rooms, essential amenities, prime locations near stations, shopping, and nightlife. All the essentials with none of the fuss.",
+   "guest_mindset": "I just need a good place to sleep, well located, clean, and easy.",
+   "best_for": [
+    "Business travelers",
+    "Short stays",
+    "Budget-conscious solo travelers",
+    "Guests who are out exploring most of the day"
+   ],
+   "icon_url": "https://du9oqmc7krhwc.cloudfront.net/brands/wf-logo-cms.png",
+   "hotels": [
+    {
+     "id": 39,
+     "name": "WAYFARER Shin ",
+     "short_name": "WSHIN",
+     "city": "Kyoto"
+    }
+   ]
+  },
+  {
+   "slug": "kabin",
+   "name": "Kabin",
+   "tier": "Lifestyle Flagship",
+   "stars": "3-4 star",
+   "price_range": "¥8,000-90,000/night",
+   "description": "Our flagship brand for experience-driven travelers. Boutique hotels with real personality — bars, cafés, gyms, workspaces, and local partnerships. Community clusters where guests can access facilities across nearby properties. Live like a local, explore IRL.",
+   "guest_mindset": "I want to enjoy my stay, meet people, connect with the city, and feel something more than just a room.",
+   "best_for": [
+    "Couples",
+    "Lifestyle travelers",
+    "Digital nomads",
+    "Younger travelers (20s-40s)",
+    "Anyone who wants a social atmosphere and curated local experiences"
+   ],
+   "icon_url": "https://du9oqmc7krhwc.cloudfront.net/brands/kabin-logo-bw.png",
+   "hotels": [
+    {
+     "id": 26,
+     "name": "KABIN Koji",
+     "short_name": "KOJI",
+     "city": "Kyoto"
+    },
+    {
+     "id": 42,
+     "name": "KABIN Shiro, Regale Collection",
+     "short_name": "SHIRO",
+     "city": "Osaka"
+    },
+    {
+     "id": 28,
+     "name": "KABIN Taka",
+     "short_name": "TAKA",
+     "city": "Kyoto"
+    }
+   ]
+  },
+  {
+   "slug": "ori",
+   "name": "ORI",
+   "tier": "Extended Stay / Apartment-Style",
+   "stars": "3-4 star",
+   "price_range": "¥9,000-90,000/night",
+   "description": "Apartment-style hospitality for families, groups, and longer stays. Some of the largest rooms in the area — with kitchens, laundry, and real space to spread out. The sweet spot between a hotel and an Airbnb, with none of the drawbacks of either.",
+   "guest_mindset": "I want to live, not just stay. I want the freedom of an apartment with the reliability of a hotel.",
+   "best_for": [
+    "Families with kids",
+    "Groups of friends",
+    "Long-stay travelers",
+    "Remote workers who need space and autonomy"
+   ],
+   "icon_url": "https://du9oqmc7krhwc.cloudfront.net/brands/4ori-web-icon-01.png",
+   "hotels": [
+    {
+     "id": 41,
+     "name": "ORI Ikebukuro",
+     "short_name": "ORI-I",
+     "city": "Tokyo"
+    },
+    {
+     "id": 2,
+     "name": "ORI Kyoto",
+     "short_name": "ORI-K",
+     "city": "Kyoto"
+    }
+   ]
+  }
+ ]
+}

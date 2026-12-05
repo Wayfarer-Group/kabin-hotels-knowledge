@@ -1,0 +1,135 @@
+{
+ "name": "ORI Ikebukuro",
+ "brand": "ORI",
+ "city": "Tokyo",
+ "description": "ORI Ikebukuro is made for travelers who need space. Apartment-scale rooms, one per floor, with floor-to-ceiling windows. Fully equipped for living: kitchenette, microwave, fridge, in-unit washer/dryer, 43\" TV, rainfall shower, and smart toilet. English-speaking front desk. Oh, and Ikebukuro Station is 4 min away, so you can be anywhere in less than 30 min: Shinjuku (6 min), Shibuya (9 min), Ueno (16 min), or Asakusa (26 min).",
+ "address": "1 Chome-12-7 Minamiikebukuro, Toshima City, Tokyo",
+ "postal_code": "171-0022",
+ "country_code": "JP",
+ "phone": "+81 070 3535 5013",
+ "email": "oriikebukuro@wayfarer-group.com",
+ "latitude": 35.72550898104379,
+ "longitude": 139.71126984031608,
+ "maps_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+ "star_rating": null,
+ "price_range": "",
+ "checkin_time": "15:00",
+ "checkout_time": "11:00",
+ "images": [
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/1-ori-i-all-rooms-living-room-and-curtains-open.png",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/2-ori-i-all-rooms-sofa-bed-open.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/3-ori-i-r45q-rack-and-bed.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/4-ori-i-r45q-long-shot-of-bed-kitchen-and-dining.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/5-ori-i-r45q-rack-and-bed.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/6-ori-i-r45q-long-shot-of-beds-kitchen-and-dining.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/7-ori-i-all-rooms-long-shot-with-washer-dryer.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/8-ori-i-all-rooms-cookware.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/9-ori-i-all-rooms-microwave-and-electric-kettle.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/10-ori-i-all-rooms-6-details-tv.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/11-ori-i-all-rooms-5-details-automatic-blackout-curtains.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/11-ori-i-building-ori-entrance-sign.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-i-building-entrance-sign-and-elevator.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-i-building-ori-building-landscape.jpeg"
+ ],
+ "amenities": [
+  {
+   "name": "Luggage Storage"
+  },
+  {
+   "name": "Apartment-Style Rooms"
+  },
+  {
+   "name": "One Room per Floor"
+  },
+  {
+   "name": "In-Unit Washer-Dryer"
+  },
+  {
+   "name": "Kitchenette"
+  },
+  {
+   "name": "Table & Seating"
+  },
+  {
+   "name": "City View"
+  },
+  {
+   "name": "Front Desk Service"
+  },
+  {
+   "name": "Free Wi-Fi"
+  },
+  {
+   "name": "Online Check-In"
+  },
+  {
+   "name": "Long-Term Stay Rates"
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Residence 45Q",
+   "description": "Apartment-scale room for up to four, with floor-to-ceiling views. Queen bed and a sofa bed to choose from. In-unit washer/dryer, kitchenette, 43” TV, and enough space to actually settle in.",
+   "bed_type": "Queen (1) + Sofa Bed (1)",
+   "capacity": 4,
+   "size_sqm": "45",
+   "num_beds": 2,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-1-room-long-shot-fo-the-room-from-the-tv.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/321c842675df11f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-2-bedding-queen-bed-long-shot.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-2-bedding-sofa-bed.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-4-kitchen-deets-microwave-and-electric-kettle.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-4-kitchen-deets-cookware.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-4-kitchen-a-long-shot-with-waher-dryer.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-3-dining-4-dining-set-western.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-bathroom-1-shower.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-bathroom-2-smart-toilet.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-bathroom-3-sink.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-bathroom-4-vanity-sink-long-shot.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-5-details-automatic-blackout-curtains.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-6-details-tv.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-residence-45q-5-details-slippers.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-3-dining-6-windows-open.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-5-details-decoration.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-1-room-long-shot-fo-the-room-from-the-room-door.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-1-room-long-shot-fo-the-room-from-the-bed.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/77afa0b0873a11f1b8d925fc2be4d99a.png"
+   ]
+  },
+  {
+   "name": "Residence 45Q+",
+   "description": "Apartment-scale room for up to five, with floor-to-ceiling views. Double bunk bed and a sofa bed to choose from. In-unit washer/dryer, kitchenette, 43” TV, and enough space to actually settle in.",
+   "bed_type": "Queen (1) + Semi Double Bunk (1) + Sofa Bed (1)",
+   "capacity": 5,
+   "size_sqm": "45",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5e85fcf275e111f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-2-bedding-3-bunk-bed-queen-bed-below.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-2-bedding-2-bunk-bed.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-2-bedding-4-bunk-bed-semi-double-bed-above.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2497751175e211f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2497751275e211f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2497751075e211f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-residence-45q-3-dining-dining-set-with-kitchen-and-bed-view.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-3-dining-2-sofa.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ori-i-all-rooms-3-dining-3-sofa-bed.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2497751375e211f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9747e32775e211f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9747e32575e211f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9747e32675e211f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9747e32475e211f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2cbdbfa175e311f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2cbdbfa275e311f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2cbdbfa075e311f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2dbac0d875e311f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/09c3322275e411f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/09c3322375e411f1b8d925fc2be4d99a.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2f618fa8873a11f188861ff7ac172755.png"
+   ]
+  }
+ ]
+}

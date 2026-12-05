@@ -1,0 +1,86 @@
+{
+ "landmark": "&#128649; 4 min. walk from Temmabashi Station",
+ "reception_schedule": "8 AM to 11 PM",
+ "areas": [
+  {
+   "area": "Temmabashi",
+   "description": "Temmabashi is the quieter side of central Osaka: Calm enough to relax, close enough to reach everything. You're a few minutes' walk from Osaka Castle Park, a short train ride from the rest of the city, and must-visit cities like Kyoto, Nara, and Kobe just under an hour away. If you're still undecided between Kyoto and Osaka for your stay, Temmabashi area in Osaka is a good base to explore both.\r\n\r\nBy day, it's a business district by the Okawa river, busy with offices, coffee shops, and city life. At night and on weekends, it slows down. But calm is not asleep: As the sun goes down, lanterns turn on outside the small izakaya, and the smell of grilled yakitori and yakiniku fills the streets.  For a few days, you can join the after-office local scene.\r\n\r\nMornings are full of coffee shops. Order one to-go and walk to Osaka Castle Park before the crowds arrive. See the spring cherry blossoms floating around the castle, or follow the Okawa riverbank. And when it’s time for Osaka’s iconic crowds and neon lights, the whole city is easy to reach."
+  }
+ ],
+ "amenities": [
+  {
+   "name": "Kitchenette"
+  },
+  {
+   "name": "Table & Seating"
+  },
+  {
+   "name": "Luggage Storage"
+  },
+  {
+   "name": "Western Beds"
+  },
+  {
+   "name": "Air Conditioning"
+  },
+  {
+   "name": "Front Desk Service"
+  },
+  {
+   "name": "Free Wi-Fi"
+  },
+  {
+   "name": "Online Check-In"
+  },
+  {
+   "name": "Long-Term Stay Rates"
+  },
+  {
+   "name": "Iron & Ironing Board"
+  },
+  {
+   "name": "Baby Bed"
+  },
+  {
+   "name": "Baby Bathtub"
+  },
+  {
+   "name": "Baby Chair"
+  },
+  {
+   "name": "Baby Dinnerware"
+  },
+  {
+   "name": "Humidifier"
+  },
+  {
+   "name": "Safe"
+  },
+  {
+   "name": "Smart Toilet"
+  },
+  {
+   "name": "Smart TV"
+  }
+ ],
+ "reservation_amenities": {
+  "other": [],
+  "on_request": [
+   {
+    "name": "Iron & Ironing Board"
+   },
+   {
+    "name": "Baby Bed"
+   },
+   {
+    "name": "Baby Bathtub"
+   },
+   {
+    "name": "Baby Chair"
+   },
+   {
+    "name": "Baby Dinnerware"
+   }
+  ]
+ }
+}

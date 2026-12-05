@@ -1,0 +1,242 @@
+"""Regenerates the kabin-okf/ bundle (OKF v0.2) from kabin-api's public endpoints.
+
+Run from anywhere: python3 scripts/generate_bundle.py
+Stdlib only. Re-running with no API change leaves the bundle byte-identical: a concept's
+generated.at moves only when its content does, and log.md gains an entry only when a file changes.
+"""
+
+import html
+import json
+import re
+import sys
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+API = 'https://api.kabinhotel.xyz'
+SITE = 'https://kabinhotel.com'
+GENERATOR = 'process:generate-bundle'
+BUNDLE = Path(__file__).resolve().parent.parent / 'kabin-okf'
+
+# ORI Kyoto (2) and WAYFARER Shin (39) are not sold on kabinhotel.com. kabin-api PR #513 drops them
+# from the brand guide itself; once that is on prod this set filters nothing and can be deleted.
+NOT_WEB_SOLD = {2, 39}
+
+
+def get_json(path):
+    request = urllib.request.Request(API + path, headers={'Accept': 'application/json', 'Accept-Language': 'en'})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+
+def hotel_page_path(brand, long_name):
+    """The hotel page path on kabinhotel.com. Copied from mcp_varco tools/checkout.py, which copies
+    kabin-web's rule: long name minus the brand, spaces hyphenated, any name containing "shiro" is shiro."""
+    brand = brand.lower()
+    name = long_name.lower().replace(brand, '', 1).strip().replace(' ', '-')
+    if 'shiro' in name:
+        name = 'shiro'
+    return f'/hotel/{brand}/{name}/'
+
+
+def q(value):
+    """A YAML scalar. JSON is valid YAML, and quoting keeps '+81...' a string."""
+    return json.dumps(value, ensure_ascii=False)
+
+
+def first_sentence(text):
+    return re.split(r'(?<=[.!?])\s+', text.strip(), maxsplit=1)[0]
+
+
+def paragraphs(text):
+    return '\n\n'.join(p.strip() for p in re.split(r'(?:\r?\n){2,}', text.replace('\r\n', '\n')) if p.strip())
+
+
+def slug(text):
+    return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')
+
+
+def address(details):
+    parts = [details['address']] if details.get('address') else []
+    for extra in (details['city'], details['postal_code']):
+        if extra and not any(extra in part for part in parts):
+            parts.append(extra)
+    return ', '.join(parts + ['Japan'])
+
+
+def concept(hotel_id, details, web, generated_at):
+    page = SITE + hotel_page_path(details['brand'], details['name'])
+    web_path = hotel_page_path(details['brand'], details['name']).replace('/hotel/', '/hotels/', 1)
+    areas = [area['area'] for area in web['areas']]
+    on_request = [a['name'] for a in web['reservation_amenities']['on_request']]
+    amenities = [a['name'] for a in web['amenities'] if a['name'] not in on_request]
+    nearby = [a['name'] for a in web['reservation_amenities']['other']]
+
+    front = [
+        'type: Hotel',
+        f'title: {q(details["name"])}',
+        f'description: {q(first_sentence(details["description"]))}',
+        f'resource: {q(page)}',
+        f'brand: {q(details["brand"])}',
+        f'city: {q(details["city"])}',
+        f'tags: {q([slug(details["brand"]), slug(details["city"])] + [slug(a) for a in areas])}',
+        f'latitude: {details["latitude"]}',
+        f'longitude: {details["longitude"]}',
+        f'telephone: {q(details["phone"])}',
+        f'email: {q(details["email"])}',
+        f'checkin_time: {q(details["checkin_time"])}',
+        f'checkout_time: {q(details["checkout_time"])}',
+    ]
+    if details.get('price_range'):
+        front.append(f'price_range: {q(details["price_range"])}')
+    if details.get('star_rating'):
+        front.append(f'star_rating: {details["star_rating"]}')
+    front += [
+        'images:', *[f'  - {q(url)}' for url in details['images']],
+        f'generated: {{by: {q(GENERATOR)}, at: {q(generated_at)}}}',
+        'sources:',
+        f'  - {{id: page, resource: {q(page)}, title: {q(details["name"] + " official page")}}}',
+        f'  - {{id: details-api, resource: {q(f"{API}/hotels/{hotel_id}/details/")}}}',
+        f'  - {{id: hotel-api, resource: {q(API + web_path)}}}',
+    ]
+
+    landmark = html.unescape(web.get('landmark') or '').replace('\U0001F689', '').strip()
+    location = [f'- **Address:** {address(details)}']
+    if landmark:
+        location.append(f'- **Nearest station:** {landmark}')
+    location += [f'- **Coordinates:** {details["latitude"]}, {details["longitude"]}', f'- **Map:** {details["maps_url"]}']
+
+    stay = [f'- **Check-in:** from {details["checkin_time"]}', f'- **Check-out:** by {details["checkout_time"]}']
+    if web.get('reception_schedule'):
+        stay.append(f'- **Reception hours:** {web["reception_schedule"].strip()}')
+    if details.get('price_range'):
+        stay.append(f'- **Price range:** {details["price_range"]} per night (indicative)')
+    stay += [f'- **Phone:** {details["phone"]}', f'- **Email:** {details["email"]}']
+
+    rooms = []
+    for room in details['rooms']:
+        facts = [f'{room["size_sqm"]} m²' if room.get('size_sqm') else None,
+                 f'up to {room["capacity"]} guests' if room.get('capacity') else None,
+                 f'{room["bed_type"]} bed' if room.get('bed_type') else None]
+        line = f'- **{room["name"]}**'
+        if any(facts):
+            line += ' - ' + ', '.join(f for f in facts if f) + '.'
+        if room.get('description'):
+            line += ' ' + ' '.join(room['description'].split())
+        rooms.append(line)
+
+    sections = [
+        f'# {details["name"]}\n\n{paragraphs(details["description"])}',
+        '# Location\n\n' + '\n'.join(location),
+        '# Stay Information\n\n' + '\n'.join(stay),
+        "# Room Types\n\nNames follow Kabin's size/layout coding: the number is the approximate size in square meters.\n\n"
+        + '\n'.join(rooms),
+    ]
+    for heading, names in (('Amenities', amenities), ('Shared facilities nearby', nearby), ('On request', on_request)):
+        if names:
+            sections.append(f'# {heading}\n\n' + '\n'.join(f'- {n}' for n in names))
+    for area in web['areas']:
+        sections.append(f'# Neighborhood - {area["area"]}\n\n{paragraphs(area["description"])}')
+    return '---\n' + '\n'.join(front) + '\n---\n\n' + '\n\n'.join(sections) + '\n'
+
+
+def entry(title, link, city, description):
+    return f'* [{title}]({link}) - {city}. {description}'
+
+
+ROOT_INTRO = """# Kabin Hotels Knowledge Bundle
+
+An Open Knowledge Format (OKF) v0.2 bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the Kabin, ORI and Wayfarer brands. Each hotel is one concept document. It is generated from kabin-api's public endpoints, the same data the kabinhotel.com hotel pages render, by `scripts/generate_bundle.py`.
+
+This bundle is designed to be consumed as a whole: clone the repository or download it as a zip. When fetching individual files over HTTP, use the raw base URL `https://raw.githubusercontent.com/Wayfarer-Group/kabin-hotels-knowledge/main/` followed by the concept path (e.g. `kabin-okf/kabin/koji.md`).
+
+Each concept's `generated.at` is when its content last changed. Room types, prices and amenities change; confirm current details and book at [kabinhotel.com](https://kabinhotel.com)."""
+
+ROOT_NOTES = """# Notes
+
+- Prices are indicative nightly ranges from the public site, not live availability.
+- Room type names (e.g. `Studio 25Q`, `Residence 40D`) use Kabin's size/layout codes; the number is the approximate room size in square meters."""
+
+
+def build(get, existing, now):
+    """The whole bundle as {path relative to kabin-okf/: text}. `existing` is the bundle on disk."""
+    brands = []
+    for brand in get('/checkout/brand-guide/')['brands']:
+        hotels = [h for h in brand['hotels'] if h['id'] not in NOT_WEB_SOLD]
+        if hotels:
+            brands.append((brand, hotels))
+    if not brands:
+        sys.exit('The brand guide lists no hotels; refusing to empty the bundle.')
+
+    files, root_sections = {}, []
+    for brand, hotels in brands:
+        lines = []
+        for hotel in hotels:
+            details = get(f'/hotels/{hotel["id"]}/details/')
+            page_path = hotel_page_path(details['brand'], details['name'])
+            web = get(page_path.replace('/hotel/', '/hotels/', 1))
+            path = f'{brand["slug"]}/{page_path.rstrip("/").rsplit("/", 1)[1]}.md'
+            if path in files:
+                sys.exit(f'Two hotels map to {path}.')
+            files[path] = concept(hotel['id'], details, web, now)
+            old = existing.get(path, '')
+            kept = re.search(r'^generated: \{by: .*, at: "(.+)"\}$', old, re.M)
+            if kept and concept(hotel['id'], details, web, kept[1]) == old:
+                files[path] = old
+            summary = first_sentence(details['description'])
+            lines.append((details['name'], path, details['city'], summary))
+        files[f'{brand["slug"]}/index.md'] = (
+            f'# {brand["name"]} Properties\n\n{brand["description"]}\n\n# Hotels\n\n'
+            + '\n'.join(entry(name, path.split('/')[1], city, s) for name, path, city, s in lines) + '\n')
+        root_sections.append(f'## {brand["name"]}\n\n{brand["description"]}\n\n'
+                             + '\n'.join(entry(name, path, city, s) for name, path, city, s in lines))
+
+    files['index.md'] = ('---\nokf_version: "0.2"\n---\n\n' + ROOT_INTRO + '\n\n# Properties\n\n'
+                         + '\n\n'.join(root_sections) + '\n\n' + ROOT_NOTES + '\n')
+    files['log.md'] = log(existing, files, now[:10])
+    return files
+
+
+def log(existing, files, day):
+    def title(text, path):
+        found = re.search(r'^title: (.+)$', text, re.M)
+        return json.loads(found[1]) if found and found[1].startswith('"') else found[1] if found else path
+
+    concepts = lambda paths: sorted(p for p in paths if '/' in p and not p.endswith('/index.md'))
+    added = [p for p in concepts(files) if p not in existing]
+    updated = [p for p in concepts(files) if p in existing and existing[p] != files[p]]
+    removed = [p for p in concepts(existing) if p not in files]
+    bullets = ([f'* **Added**: [{title(files[p], p)}](/{p})' for p in added]
+               + [f'* **Updated**: [{title(files[p], p)}](/{p})' for p in updated]
+               + [f'* **Removed**: {title(existing[p], p)} (`{p}`)' for p in removed])
+    old = existing.get('log.md', '# Bundle Update Log\n')
+    if not bullets:
+        return old
+    header, _, history = old.partition('\n\n')
+    today = f'## {day}\n'
+    if history.startswith(today):
+        history = history[len(today):]
+        return f'{header}\n\n{today}' + '\n'.join(bullets) + '\n' + history
+    return f'{header}\n\n{today}' + '\n'.join(bullets) + '\n' + ('\n' + history if history else '')
+
+
+def read(root):
+    return {p.relative_to(root).as_posix(): p.read_text() for p in sorted(root.rglob('*.md'))}
+
+
+def write(root, files):
+    for path in read(root):
+        if path not in files:
+            (root / path).unlink()
+    for path, text in files.items():
+        (root / path).parent.mkdir(parents=True, exist_ok=True)
+        (root / path).write_text(text)
+
+
+def main():
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    write(BUNDLE, build(get_json, read(BUNDLE), now))
+
+
+if __name__ == '__main__':
+    main()

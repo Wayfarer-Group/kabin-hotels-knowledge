@@ -1,0 +1,181 @@
+{
+ "name": "KABIN Taka",
+ "brand": "Kabin",
+ "city": "Kyoto",
+ "description": "Kabin Taka is in central Kyoto, right where the action is.  It's also where we put all the other good stuff.  Gym?  Check.  Nearby parking?  Check.  Don't stay too long though, get out and check out Kyoto IRL.",
+ "address": null,
+ "postal_code": "600-8055",
+ "country_code": "JP",
+ "phone": "+819012616239",
+ "email": "taka@kabinhotel.com",
+ "latitude": 35.00048343192292,
+ "longitude": 135.76549082442756,
+ "maps_url": "https://maps.app.goo.gl/KFYcXAm3PfBXErP96",
+ "star_rating": 4,
+ "price_range": "¥10,000 - ¥90,000",
+ "checkin_time": "15:00",
+ "checkout_time": "11:00",
+ "images": [
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-10.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-03.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-05.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-02.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/dsc00323.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-01.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-08.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/kabin-taka-external-img_6863-30-ambre.jpeg"
+ ],
+ "amenities": [
+  {
+   "name": "Coin Laundry"
+  },
+  {
+   "name": "Gym"
+  },
+  {
+   "name": "Workspace"
+  },
+  {
+   "name": "Luggage Storage"
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Studio 20T",
+   "description": "Your standard two twin-bed room. We can't call ourselves a hotel without these.",
+   "bed_type": "Twin (2)",
+   "capacity": 2,
+   "size_sqm": "20",
+   "num_beds": 2,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-01.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-02.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-03.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-04.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-05.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-06.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-07.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-08.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st20t-09.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6c0d9e72bec411f0a3782700851fa234.jpeg"
+   ]
+  },
+  {
+   "name": "Studio 25T",
+   "description": "A spacious room with two twin beds.  Lots of room and natural light.",
+   "bed_type": "Twin (2)",
+   "capacity": 2,
+   "size_sqm": "25",
+   "num_beds": 2,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-01.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-02.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-03.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-04.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-05.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-06.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25t-07.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8f7ad3cabec411f0831cc76194393566.jpeg"
+   ]
+  },
+  {
+   "name": "Studio 25K",
+   "description": "A spacious room with an even larger bed - ideal for those who appreciate plenty of open space.",
+   "bed_type": "King",
+   "capacity": 2,
+   "size_sqm": "25",
+   "num_beds": 1,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/70db8ee0d2ee11efa4fe33148768143f.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-3.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-5.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-6.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-7.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-8.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-9.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25k-10.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/a53f2d32bec411f0a3782700851fa234.jpeg"
+   ]
+  },
+  {
+   "name": "Studio 25TR",
+   "description": "A wide room with two configs - you can have two or three twin beds.  Prepared just for you.",
+   "bed_type": "Twin (2) + Extra Twin (1)",
+   "capacity": 3,
+   "size_sqm": "25",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-01.png",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-02.png",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-03.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-04.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-05.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-06.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-07.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-08.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-09.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-10.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-11.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st25tr-12.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/b3ba1246bec411f0831cc76194393566.jpeg"
+   ]
+  },
+  {
+   "name": "Studio 30TR",
+   "description": "A large room with two to three twin beds.  Perfect for staying a while and taking advantage of the local restaurants.  Tons of storage space, including a suitcase shelf.",
+   "bed_type": "Twin (2) + Extra Twin (1)",
+   "capacity": 3,
+   "size_sqm": "30",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-01.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-02.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-03.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-04.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-05.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-06.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-07.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-08.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-09.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-10.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-11.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr-12.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr_version-1.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr_version-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-st30tr_version-3.jpeg"
+   ]
+  },
+  {
+   "name": "Residence 30TR",
+   "description": "Super-spacious room with up to three twin beds, a quaint kitchenette and a luxurious glass-walled tub and shower space.",
+   "bed_type": "Twin (2) + Extra Twin (1)",
+   "capacity": 3,
+   "size_sqm": "30",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-01.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-02.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-03.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-04.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-05.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-06.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-07.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-08.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-09.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-10.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-11.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-12.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr-13.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr_version-1.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/ta-rs30tr_version-2.jpeg"
+   ]
+  }
+ ]
+}

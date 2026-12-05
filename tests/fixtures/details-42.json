@@ -1,0 +1,262 @@
+{
+ "name": "KABIN Shiro, Regale Collection",
+ "brand": "Kabin",
+ "city": "Osaka",
+ "description": "Kabin Shiro is a central Osaka stay, minus the crowds: as connected as Dotonbori, but quieter. Osaka Castle Park is a 5-minute walk away, and two train stations 4 minutes away make it an easy base for day trips to Kyoto and Nara.\r\n\r\nEvery room is apartment-style: a fully equipped kitchenette, a dining set, and western-style beds. Sizes run from 30 to 70 square meters, fitting crews of 2 to 8, so everyone stays together, in space that's hard to find this close to one of Japan's most iconic castles.",
+ "address": "2 Chome-2-15 Tanimachi Chuo Ward",
+ "postal_code": "540-0012",
+ "country_code": "JP",
+ "phone": "090-7505-5099",
+ "email": "shiro@wayfarer-group.com",
+ "latitude": 34.68597424364111,
+ "longitude": 135.51762624620255,
+ "maps_url": "https://maps.app.goo.gl/rA5AHP13pMD4EzuQA",
+ "star_rating": null,
+ "price_range": "",
+ "checkin_time": "15:00",
+ "checkout_time": "11:00",
+ "images": [
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/1-shiro-tatami-35d-beds-and-dining.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/2-shiro-studio-30d-all.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/3-shiro-studio-35d-dining-and-beds.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/4-shiro-residence-40d-beds-and-dining.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/5-shiro-residence-70d-dining-living-and-beds.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/6-shiro-residence-40d-dining-and-kitchen.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/7-shiro-residence-70d-washing-and-sink.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/8-shiro-residence-40d-washing-machine-and-tub.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/9-shiro-residence-universal-35d-bathroom.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/10-shiro-lobby-front-desk.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/11-shiro-lobby-seating-area.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/12-shiro-hotel-exterior-daytime.jpeg",
+  "https://du9oqmc7krhwc.cloudfront.net/hotels/13-shiro-long-shot-of-hotel-exterior.jpeg"
+ ],
+ "amenities": [
+  {
+   "name": "Kitchenette"
+  },
+  {
+   "name": "Table & Seating"
+  },
+  {
+   "name": "Luggage Storage"
+  },
+  {
+   "name": "Western Beds"
+  },
+  {
+   "name": "Air Conditioning"
+  },
+  {
+   "name": "Front Desk Service"
+  },
+  {
+   "name": "Free Wi-Fi"
+  },
+  {
+   "name": "Online Check-In"
+  },
+  {
+   "name": "Long-Term Stay Rates"
+  },
+  {
+   "name": "Iron & Ironing Board"
+  },
+  {
+   "name": "Baby Bed"
+  },
+  {
+   "name": "Baby Bathtub"
+  },
+  {
+   "name": "Baby Chair"
+  },
+  {
+   "name": "Baby Dinnerware"
+  },
+  {
+   "name": "Humidifier"
+  },
+  {
+   "name": "Safe"
+  },
+  {
+   "name": "Smart Toilet"
+  },
+  {
+   "name": "Smart TV"
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Residence 30D",
+   "description": "A compact apartment-style stay. It fits four travelers on two double beds, and features a fully equipped kitchenette and dining set. Everything you need, nothing you don’t.",
+   "bed_type": "Double (2)",
+   "capacity": 4,
+   "size_sqm": "30",
+   "num_beds": 2,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-dsc09084.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-dsc09157.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3-dsc09192.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/4-dsc09074.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-dsc09109.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-dsc09112.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-dsc09148.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8-dsc09139.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-dsc09144.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/floorplan-adjusted-residence-30d.png"
+   ]
+  },
+  {
+   "name": "Residence 35D",
+   "description": "Built for five who like each other. Residence 35D has two double beds, a sofa bed, a fully equipped kitchenette, and a dining set. So families and small groups, this one is for you.",
+   "bed_type": "Double (2) + Sofa Bed (1)",
+   "capacity": 5,
+   "size_sqm": "35",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-dsc08830.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-dsc08833.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3-dsc08794.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/4-dsc08782.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-dsc09192.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-dsc08841-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-dsc09059.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8-dsc08843.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-dsc08872.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/10-dsc08871.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/11-dsc08878.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/floorplan-adjusted-residence-35d-layout-1-of-3.png"
+   ]
+  },
+  {
+   "name": "Residence Universal 35D",
+   "description": "Built for five, with an easier bathroom. Residence Universal 35D has an open layout with fewer obstacles between beds and bathroom, plus grab bars and an open-floor shower with both a door and curtain.",
+   "bed_type": "Double (2) + Sofa Bed (1)",
+   "capacity": 5,
+   "size_sqm": "35",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-ub-dsc09531.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-ub-dsc09505.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3-ub-dsc09498.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-ub-dsc09549.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/4-ub-dsc09541.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-ub-dsc09637.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-ub-dsc09518.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-ub-dsc09557.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8-ub-dsc09525.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/residence-universal-35d-layout-1-of-2.png",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/11-uc-dsc09609.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/12-uc-dsc09567-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/13-uc-dsc09575.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/14-uc-dsc09597.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/15-uc-dsc09593.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/16-uc-dsc09615.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/floorplan-adjusted-residence-universal-35d-layout-c.png"
+   ]
+  },
+  {
+   "name": "Residence 40D",
+   "description": "Did someone say desk? Residence 40D sleeps 4 in an open, 40 sqm space, with a TV, a fully equipped kitchenette, a dining set, and a desk for work or getting ready. It's flexible like that.",
+   "bed_type": "Double (2)",
+   "capacity": 4,
+   "size_sqm": "40",
+   "num_beds": 2,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/dsc08939.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-dsc08914.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/26e404dc9b8511f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/4-dsc08962.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-dsc08968.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-dsc08963-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-dsc08979.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-dsc08936.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-dsc08994.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/10-dsc08982.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/11-dsc08996.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/floorplan-adjusted-residence-40d.png"
+   ]
+  },
+  {
+   "name": "Residence Comfort 40D",
+   "description": "A glass partition splits Residence Comfort 40D in two: rest on one side, cook, dine, and watch TV on the other. Made for 4, it includes a comfy tub and a washing machine, making longer stays easy.",
+   "bed_type": "Double (2)",
+   "capacity": 4,
+   "size_sqm": "40",
+   "num_beds": 2,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-dsc08479.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-dsc08507.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3-dsc08905.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8f0718509ba911f188861ff7ac172755.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-dsc08550.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-dsc08539.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-dsc08581.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8-dsc08892.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-dsc08895.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/10-dsc08887.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/11-dsc08898.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/shiro-floorplans-adjusted-residence-comfort-40d.png"
+   ]
+  },
+  {
+   "name": "Tatami 35D",
+   "description": "A little tradition, all the comfort. Tatami 35D pairs tatami floors and a futon with western beds, a nice tub, and a fully equipped kitchenette. A comfy Japanese room, for five.",
+   "bed_type": "Double (2) + Extra Futon (1)",
+   "capacity": 5,
+   "size_sqm": "35",
+   "num_beds": 3,
+   "num_bathrooms": 1,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-dsc08661.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-dsc08654.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3-dsc08745.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/4-dsc09192.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-dsc08708-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-dsc08771-2.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-dsc09014.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8-dsc08739.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-dsc09032.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/10-dsc09025.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/11-dsc09178.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/floorplan-adjusted-tatami-35d.png"
+   ]
+  },
+  {
+   "name": "Residence 70D",
+   "description": "Eight travelers, no negotiating over beds. Residence 70D has separate kitchen, living, and sleeping areas. Two TVs, a second bathroom, a full kitchen with microwave, and in-unit washing machine.",
+   "bed_type": "Double (4)",
+   "capacity": 8,
+   "size_sqm": "70",
+   "num_beds": 4,
+   "num_bathrooms": 2,
+   "images": [
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/1-dsc09258.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/2-dsc09248.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/3-dsc09282.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/31-dsc09289.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/4-dsc09293.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/5-dsc09192-copy.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/6-dsc09212.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/7-dsc09202.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/8-dsc09268.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/9-dsc09344.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/10-dsc09381.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/11-dsc09362.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/12-dsc09321.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/13-dsc09307.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/14-dsc09316.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/15-dsc09310.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/16-dsc09324.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/17-dsc09302.jpeg",
+    "https://du9oqmc7krhwc.cloudfront.net/rooms/residence-70d-with-washing-machine.png"
+   ]
+  }
+ ]
+}

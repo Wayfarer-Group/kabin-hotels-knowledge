@@ -1,5 +1,9 @@
 # Bundle Update Log
 
+## 2026-12-08
+* **Updated**: [ORI Nipponbashi](/ori/nipponbashi.md)
+* **Updated**: [WAYFARER Shinsaibashi](/wayfarer/shinsaibashi.md)
+
 ## 2026-12-05
 * **Generator**: Every file in the bundle is now written by `scripts/generate_bundle.py` from kabin-api's public endpoints: the brand guide for the hotel list, `/hotels/<id>/details/`, and `/hotels/<brand>/<hotel>/`, the record the kabinhotel.com hotel page renders. Re-running it with no API change leaves the bundle unchanged.
 * **Format**: Moved to OKF v0.2. `timestamp` and `source_verified` become `generated: {by, at}`, which changes only when a hotel's content does, and the `# Citations` section becomes `sources` frontmatter. The root `index.md` keeps only `okf_version` in its frontmatter.

@@ -15,13 +15,19 @@ checkout_time: "11:00"
 price_range: "¥9,000 - ¥90,000"
 star_rating: 3
 images:
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/residence-40d-2.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-exterior-5.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-2.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/ninja-suite-95d-13.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-exterior-6.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-3.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-05T02:09:49Z"}
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/01-ori-n-ninja-suite-95d-2-beds.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/02-ori-n-ninja-suite-95d-bed-and-dining-area.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/03-ori-n-residence-40d-beds-clothing-rack-and-a-bit-of-dining-area.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/05-ori-n-residence-50d-beds-rack-and-mirror.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/07-ori-n-residence-wall-40d-beds-and-sofa-bed-closed.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/08-ori-n-residence-wall-40d-beds-from-the-sliding-door.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/09-ori-n-residence-wall-40d-dining-and-kitchenette.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-ori-n-residence-40d-rice-cooker-and-others.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-ori-n-residence-40d-washing-machine.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-n-exterior-and-sign.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-n-entrance.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-ori-n-lobby.jpeg"
+generated: {by: "process:generate-bundle", at: "2026-12-08T21:21:58Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/nipponbashi/", title: "ORI Nipponbashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/40/details/"}

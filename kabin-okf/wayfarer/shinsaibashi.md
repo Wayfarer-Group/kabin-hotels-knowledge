@@ -15,13 +15,20 @@ checkout_time: "11:00"
 price_range: "¥6,000 - ¥60,000"
 star_rating: 3
 images:
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-15.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-05.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-01.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/w-shin-commons-ambre-3.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/w-shin-commons-ambre-1.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/w-shin-commons-ambre-5.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-05T02:09:49Z"}
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/1-wssb-studio-35f.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/2-wssb-studio-35f-dining-set.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/3-wssb-studio-35f-kitchenette.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/4-wssb-essential-15d.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/5-wssb-essential-15sd.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/6-wssb-essential-15t.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/7b-wssb-studio-25g-4-beds.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/8-wssb-studio-25g-2-beds.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/9-wssb-essential-15d-desk.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-wssb-essential-15d-bathroom.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-wssb-front-desk.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-wssb-common-area.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-wssb-exterior-sign.jpeg"
+generated: {by: "process:generate-bundle", at: "2026-12-08T21:21:58Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/shinsaibashi/", title: "WAYFARER Shinsaibashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/36/details/"}

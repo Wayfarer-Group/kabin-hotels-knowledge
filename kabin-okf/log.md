@@ -1,5 +1,9 @@
 # Bundle Update Log
 
+## 2026-12-09
+* **Updated**: [KABIN Kyoto](/kabin/kyoto.md)
+* **Updated**: [WAYFARER Shinsaibashi](/wayfarer/shinsaibashi.md)
+
 ## 2026-12-08
 * **Updated**: [ORI Nipponbashi](/ori/nipponbashi.md)
 * **Updated**: [WAYFARER Shinsaibashi](/wayfarer/shinsaibashi.md)

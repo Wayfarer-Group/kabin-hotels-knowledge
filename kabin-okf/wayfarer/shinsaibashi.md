@@ -15,7 +15,7 @@ checkout_time: "11:00"
 price_range: "¥6,000 - ¥60,000"
 star_rating: 3
 images:
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/1-wssb-studio-35f.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/1b-wssb-studio-35f.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/2-wssb-studio-35f-dining-set.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/3-wssb-studio-35f-kitchenette.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/4-wssb-essential-15d.jpeg"
@@ -28,7 +28,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-wssb-front-desk.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-wssb-common-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-wssb-exterior-sign.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-08T21:21:58Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-09T21:23:28Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/shinsaibashi/", title: "WAYFARER Shinsaibashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/36/details/"}

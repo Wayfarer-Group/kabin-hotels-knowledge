@@ -15,13 +15,19 @@ checkout_time: "11:00"
 price_range: "¥10,000 - ¥90,000"
 star_rating: 4
 images:
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_3711.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/krft-ambre-11.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/winston-common-3.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/krft-ambre-05.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_4127.jpeg"
-  - "https://du9oqmc7krhwc.cloudfront.net/hotels/winston-common-2.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-05T02:09:49Z"}
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/1-kkyo-residence-30tr-three-beds-and-kitchenette.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/2-kkyo-residence-30tr-kitchenette.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/3-kkyo-studio-20k-1-bed-staged.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/4-kkyo-studio-20t-2-beds-and-tv.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/5-kkyo-studio-30tr-3-beds.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/6-kkyo-studio-20t-table-and-chairs.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/7-kkyo-studio-20t-sink.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/8-kkyo-residence-30-shower.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/9-kkyo-common-areas-bar.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
+  - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
+generated: {by: "process:generate-bundle", at: "2026-12-09T21:23:28Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}

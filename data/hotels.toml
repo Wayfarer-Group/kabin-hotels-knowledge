@@ -118,7 +118,7 @@ walk_minutes = {27 = 2, 26 = 2, 29 = 2, 38 = 5}
 amenity = "Breakfast"
 label = "Breakfast (GRZE)"
 at = "KABIN Kyoto"
-walk_minutes = {26 = 1, 29 = 4, 28 = 2}
+walk_minutes = {26 = 1, 29 = 4, 28 = 2, 38 = 4}
 
 [[shared]]
 amenity = "KRFT Bar & Coffee"

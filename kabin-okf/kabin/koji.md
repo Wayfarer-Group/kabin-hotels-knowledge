@@ -30,7 +30,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-3685.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4208-min.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4192.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/koji/", title: "KABIN Koji official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/26/details/"}

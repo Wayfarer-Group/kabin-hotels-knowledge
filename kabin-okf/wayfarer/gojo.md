@@ -22,14 +22,14 @@ price_range: "¥6,000 - ¥60,000"
 prices: {"sampled": "2026-12-14", "from_public": 13100, "from_member": 8100, "member_saving_percent": 39}
 star_rating: 3
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.5, "out_of": 5, "count": 120}, "booking_com": {"score": 8.7, "out_of": 10, "count": 1168}}
-amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Workspace", "Gym at KABIN Taka, a 5-minute walk", "KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
+amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Workspace", "Gym at KABIN Taka, a 5-minute walk", "Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk", "KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
 images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/dscf0859.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-ext-ambre-6.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/448a52882a3111ef8260d50d13fad757.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-ext-ambre-5.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/dscf0876.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/gojo/", title: "WAYFARER Gojo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/38/details/"}
@@ -131,6 +131,7 @@ Names follow Kabin's size/layout coding: the number is the approximate size in s
 ## Shared facilities at nearby sister hotels
 
 - Gym at KABIN Taka, a 5-minute walk
+- Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk
 - KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk
 
 ## On request

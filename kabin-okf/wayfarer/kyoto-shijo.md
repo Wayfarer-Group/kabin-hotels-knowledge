@@ -28,7 +28,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-07.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-11.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/exterior-ambre-5.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/kyoto-shijo/", title: "WAYFARER Kyoto Shijo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/1/details/"}

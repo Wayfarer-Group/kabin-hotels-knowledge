@@ -6,7 +6,7 @@ resource: "https://kabinhotel.com/hotel/kabin/machi/"
 brand: "Kabin"
 city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
-keywords: ["Kawaramachi Station", "3 minutes from the station", "local food market", "garden lounge", "queen bed"]
+keywords: ["Kawaramachi Station", "3 minutes from the station", "Shijo shopping street", "local food market", "garden lounge", "queen bed"]
 best_for: ["solo", "couples", "budget", "remote-work", "fitness"]
 station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 3}
 hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 14, "km": 2.7}
@@ -33,7 +33,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6845-15-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6852-20-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6854-22-a.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T12:38:57Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T12:41:15Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/machi/", title: "KABIN Machi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/29/details/"}
@@ -52,7 +52,7 @@ Kabin Machi is the spot closest to downtown Kyoto and the station.  It's right i
 - Working while traveling
 - Gym in the hotel or a short walk away
 
-**Keywords:** Kawaramachi Station, 3 minutes from the station, local food market, garden lounge, queen bed
+**Keywords:** Kawaramachi Station, 3 minutes from the station, Shijo shopping street, local food market, garden lounge, queen bed
 
 # Location
 

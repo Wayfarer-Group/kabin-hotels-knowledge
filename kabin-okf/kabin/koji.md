@@ -6,7 +6,7 @@ resource: "https://kabinhotel.com/hotel/kabin/koji/"
 brand: "Kabin"
 city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
-keywords: ["Kawaramachi", "downtown Kyoto", "near Gion", "lounge", "Koji Studio", "shared kitchen", "event space", "queen bed", "king bed"]
+keywords: ["Kawaramachi", "downtown Kyoto", "Shijo shopping street", "lounge", "Koji Studio", "shared kitchen", "event space", "queen bed", "king bed"]
 best_for: ["solo", "couples", "remote-work", "budget", "fitness"]
 station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
 hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 10, "km": 2.1}
@@ -30,7 +30,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-3685.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4208-min.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4192.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T12:38:57Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T12:41:15Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/koji/", title: "KABIN Koji official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/26/details/"}
@@ -49,7 +49,7 @@ Kabin Koji is a short walk from downtown Kyoto.  You can book out Koji Studio fo
 - Budget-conscious stays
 - Gym in the hotel or a short walk away
 
-**Keywords:** Kawaramachi, downtown Kyoto, near Gion, lounge, Koji Studio, shared kitchen, event space, queen bed, king bed
+**Keywords:** Kawaramachi, downtown Kyoto, Shijo shopping street, lounge, Koji Studio, shared kitchen, event space, queen bed, king bed
 
 # Location
 

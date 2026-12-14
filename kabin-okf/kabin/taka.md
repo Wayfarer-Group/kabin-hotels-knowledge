@@ -6,7 +6,7 @@ resource: "https://kabinhotel.com/hotel/kabin/taka/"
 brand: "Kabin"
 city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
-keywords: ["Kawaramachi", "downtown Kyoto", "near Gion", "gym", "workspace", "coin laundry", "king bed", "kitchenette room"]
+keywords: ["Kawaramachi", "downtown Kyoto", "gym", "workspace", "coin laundry", "king bed", "kitchenette room"]
 best_for: ["couples", "remote-work", "fitness", "nightlife"]
 station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
 hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 12, "km": 2.5}
@@ -32,7 +32,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-01.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-08.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/kabin-taka-external-img_6863-30-ambre.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T12:38:57Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/taka/", title: "KABIN Taka official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/28/details/"}
@@ -50,7 +50,7 @@ Kabin Taka is in central Kyoto, right where the action is.  It's also where we p
 - Gym in the hotel or a short walk away
 - Nightlife, bars and food
 
-**Keywords:** Kawaramachi, downtown Kyoto, near Gion, gym, workspace, coin laundry, king bed, kitchenette room
+**Keywords:** Kawaramachi, downtown Kyoto, gym, workspace, coin laundry, king bed, kitchenette room
 
 # Location
 

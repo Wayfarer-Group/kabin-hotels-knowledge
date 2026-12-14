@@ -6,7 +6,7 @@ resource: "https://kabinhotel.com/hotel/kabin/kyoto/"
 brand: "Kabin"
 city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
-keywords: ["Kawaramachi", "downtown Kyoto", "near Gion", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
+keywords: ["Kawaramachi", "downtown Kyoto", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
 best_for: ["couples", "remote-work", "nightlife", "on-site-bar", "fitness"]
 station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
 hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 9, "km": 2.0}
@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T12:38:57Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}
@@ -55,7 +55,7 @@ Kabin Kyoto has something for everyone.  Right between the two main downtown sta
 - Bar or café in the building
 - Gym in the hotel or a short walk away
 
-**Keywords:** Kawaramachi, downtown Kyoto, near Gion, Shinkyogoku, Teramachi, Kamo River, KRFT bar, breakfast, 24-hour reception, king bed
+**Keywords:** Kawaramachi, downtown Kyoto, Shinkyogoku, Teramachi, Kamo River, KRFT bar, breakfast, 24-hour reception, king bed
 
 # Location
 

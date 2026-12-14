@@ -29,7 +29,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/448a52882a3111ef8260d50d13fad757.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-ext-ambre-5.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/dscf0876.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T12:38:57Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/gojo/", title: "WAYFARER Gojo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/38/details/"}

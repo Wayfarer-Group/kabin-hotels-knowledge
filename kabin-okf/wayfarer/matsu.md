@@ -33,7 +33,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/4-wmatsu-essential-15d-bed-and-mirror.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/5-wmatsu-studio-25d-coffee-table-and-sofa.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/6-wmatsu-all-rooms-bathroom.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:32:03Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/matsu/", title: "WAYFARER Matsu official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/35/details/"}

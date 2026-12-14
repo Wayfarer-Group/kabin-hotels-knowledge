@@ -35,7 +35,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:32:32Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}

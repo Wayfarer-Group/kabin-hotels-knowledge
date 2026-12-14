@@ -31,7 +31,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-01.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-08.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/kabin-taka-external-img_6863-30-ambre.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:32:32Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/taka/", title: "KABIN Taka official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/28/details/"}

@@ -35,7 +35,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-n-exterior-and-sign.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-n-entrance.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-ori-n-lobby.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:32:03Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/nipponbashi/", title: "ORI Nipponbashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/40/details/"}

@@ -1,23 +1,6 @@
 # Bundle Update Log
 
 ## 2026-12-14
-* **Updated**: [KABIN Koji](/kabin/koji.md)
-* **Updated**: [KABIN Kyoto](/kabin/kyoto.md)
-* **Updated**: [KABIN Machi](/kabin/machi.md)
-* **Updated**: [KABIN Taka](/kabin/taka.md)
-* **Updated**: [KABIN Gion](/kabin/gion.md)
-* **Updated**: [KABIN Koji](/kabin/koji.md)
-* **Updated**: [KABIN Kyoto](/kabin/kyoto.md)
-* **Updated**: [KABIN Machi](/kabin/machi.md)
-* **Updated**: [KABIN Shiro, Regale Collection](/kabin/shiro.md)
-* **Updated**: [KABIN Taka](/kabin/taka.md)
-* **Updated**: [ORI Ikebukuro](/ori/ikebukuro.md)
-* **Updated**: [ORI Nipponbashi](/ori/nipponbashi.md)
-* **Updated**: [ORI Rokkaku](/ori/rokkaku.md)
-* **Updated**: [WAYFARER Gojo](/wayfarer/gojo.md)
-* **Updated**: [WAYFARER Kyoto Shijo](/wayfarer/kyoto-shijo.md)
-* **Updated**: [WAYFARER Matsu](/wayfarer/matsu.md)
-* **Updated**: [WAYFARER Shinsaibashi](/wayfarer/shinsaibashi.md)
 * **Updated**: [KABIN Gion](/kabin/gion.md)
 * **Updated**: [KABIN Koji](/kabin/koji.md)
 * **Updated**: [KABIN Kyoto](/kabin/kyoto.md)

@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-wssb-front-desk.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-wssb-common-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-wssb-exterior-sign.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:32:03Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/shinsaibashi/", title: "WAYFARER Shinsaibashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/36/details/"}

@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["wayfarer", "kyoto", "shijo"]
 keywords: ["Shijo", "Karasuma", "downtown Kyoto", "tatami room", "suite for 5", "family room", "flower arrangement"]
 best_for: ["couples", "families", "groups", "tatami", "budget"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 25, "km": 2.0}
+station: {"name": "Shijo / Karasuma Station (subway, Hankyu)", "walk_minutes": 9}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 10, "km": 2.1}
 latitude: 35.001061
 longitude: 135.755041
 telephone: "+81757418651"
@@ -27,7 +28,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-07.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-11.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/exterior-ambre-5.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/kyoto-shijo/", title: "WAYFARER Kyoto Shijo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/1/details/"}
@@ -51,8 +52,8 @@ Surround yourself with local eateries, crafts, and culture in Shijo. From Wayfar
 # Location
 
 - **Address:** 768 Honryusuicho, Shimogyo Ward Nishinotoin-dori Bukkoji, Kyoto, 600-8462, Japan
-- **Nearest station:** 9 min. from Karasuma Station
-- **Major station:** Kyoto Station, a 25-minute walk (2.0 km)
+- **Nearest station:** Shijo / Karasuma Station (subway, Hankyu), 9 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 10 minutes (2.1 km)
 - **Coordinates:** 35.001061, 135.755041
 - **Map:** https://maps.app.goo.gl/3nH3yrzMsuzauiEdA
 

@@ -8,7 +8,8 @@ city: "Osaka"
 tags: ["kabin", "osaka", "temmabashi"]
 keywords: ["Osaka Castle", "Temmabashi", "Tanimachi", "apartment hotel", "kitchenette", "washing machine", "rooms for up to 8", "Kyoto and Nara day trips", "Okawa River"]
 best_for: ["families", "groups", "long-stay", "accessible", "tatami", "quiet", "day-trips"]
-major_station: {"name": "Osaka Station (Umeda)", "walk_minutes": 42, "km": 3.3}
+station: {"name": "Temmabashi Station (Keihan, subway)", "walk_minutes": 4}
+hub: {"name": "Shin-Osaka Station (Shinkansen)", "taxi_minutes": 18, "km": 6.7}
 latitude: 34.68597424364111
 longitude: 135.51762624620255
 telephone: "+819075055099"
@@ -34,7 +35,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-shiro-lobby-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-shiro-hotel-exterior-daytime.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-shiro-long-shot-of-hotel-exterior.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/shiro/", title: "KABIN Shiro, Regale Collection official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/42/details/"}
@@ -62,8 +63,8 @@ Every room is apartment-style: a fully equipped kitchenette, a dining set, and w
 # Location
 
 - **Address:** 2 Chome-2-15 Tanimachi Chuo Ward, Osaka, 540-0012, Japan
-- **Nearest station:** 4 min. walk from Temmabashi Station
-- **Major station:** Osaka Station (Umeda), a 42-minute walk (3.3 km)
+- **Nearest station:** Temmabashi Station (Keihan, subway), 4 minutes on foot
+- **By taxi:** Shin-Osaka Station (Shinkansen), about 18 minutes (6.7 km)
 - **Coordinates:** 34.68597424364111, 135.51762624620255
 - **Map:** https://maps.app.goo.gl/rA5AHP13pMD4EzuQA
 

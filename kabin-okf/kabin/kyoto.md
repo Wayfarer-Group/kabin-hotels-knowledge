@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
 keywords: ["Kawaramachi", "downtown Kyoto", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
 best_for: ["couples", "remote-work", "nightlife", "on-site-bar", "fitness"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 24, "km": 1.9}
+station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 9, "km": 2.0}
 latitude: 34.999677916368704
 longitude: 135.76466031534127
 telephone: "+819063719304"
@@ -35,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}
@@ -59,8 +60,8 @@ Kabin Kyoto has something for everyone.  Right between the two main downtown sta
 # Location
 
 - **Address:** 187 Ebisuyachō, Shimogyo Ward, Kyoto, 600-8062, Japan
-- **Nearest station:** 6 min. from Kawaramachi Station
-- **Major station:** Kyoto Station, a 24-minute walk (1.9 km)
+- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 6 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 9 minutes (2.0 km)
 - **Coordinates:** 34.999677916368704, 135.76466031534127
 - **Map:** https://goo.gl/maps/TQNRwQTRoCZLxQUm7
 

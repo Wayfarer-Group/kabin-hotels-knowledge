@@ -8,7 +8,8 @@ city: "Osaka"
 tags: ["wayfarer", "osaka", "shinsaibashi"]
 keywords: ["Shinsaibashi", "Dotonbori", "Namba", "Den Den Town", "Nagahoribashi", "room with four single beds", "balcony", "tatami"]
 best_for: ["solo", "couples", "groups", "budget", "nightlife", "remote-work"]
-major_station: {"name": "Namba Station (Nankai, trains to Kansai Airport)", "walk_minutes": 19, "km": 1.5}
+station: {"name": "Nippombashi Station (Kintetsu, subway)", "walk_minutes": 7}
+hub: {"name": "Shin-Osaka Station (Shinkansen)", "taxi_minutes": 22, "km": 8.0}
 latitude: 34.67093919337452
 longitude: 135.50742282919495
 telephone: "+819063719307"
@@ -36,7 +37,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-wssb-front-desk.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-wssb-common-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-wssb-exterior-sign.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/shinsaibashi/", title: "WAYFARER Shinsaibashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/36/details/"}
@@ -61,8 +62,8 @@ Wayfarer Shinsaibashi is real close to downtown Osaka and areas like Dotonbori y
 # Location
 
 - **Address:** 2-chōme-11-27 Shimanouchi, Chuo Ward, Osaka, 542-0082, Japan
-- **Nearest station:** 5 min. from Nagahoribashi Station, 7 min. from Kintetsu-Nippombashi Station
-- **Major station:** Namba Station (Nankai, trains to Kansai Airport), a 19-minute walk (1.5 km)
+- **Nearest station:** Nippombashi Station (Kintetsu, subway), 7 minutes on foot
+- **By taxi:** Shin-Osaka Station (Shinkansen), about 22 minutes (8.0 km)
 - **Coordinates:** 34.67093919337452, 135.50742282919495
 - **Map:** https://maps.app.goo.gl/jWYYu6DzCc1ThMVx6
 

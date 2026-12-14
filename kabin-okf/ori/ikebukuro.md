@@ -8,7 +8,8 @@ city: "Tokyo"
 tags: ["ori", "tokyo", "minami-ikebukuro"]
 keywords: ["Ikebukuro", "Ikebukuro Station", "Sunshine City", "Otome Road", "Shinjuku", "apartment-style hotel", "washer-dryer", "kitchenette", "one room per floor", "floor-to-ceiling windows"]
 best_for: ["families", "long-stay", "remote-work", "pop-culture"]
-major_station: {"name": "Ikebukuro Station", "walk_minutes": 4, "km": 0.7}
+station: {"name": "Ikebukuro Station (JR, subway, Seibu, Tobu)", "walk_minutes": 4}
+hub: {"name": "Tokyo Station (Shinkansen)", "taxi_minutes": 28, "km": 8.2}
 latitude: 35.72550898104379
 longitude: 139.71126984031608
 telephone: "+817035355013"
@@ -35,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-ori-i-building-ori-entrance-sign.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-i-building-entrance-sign-and-elevator.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-i-building-ori-building-landscape.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/ikebukuro/", title: "ORI Ikebukuro official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/41/details/"}
@@ -58,8 +59,8 @@ ORI Ikebukuro is made for travelers who need space. Apartment-scale rooms, one p
 # Location
 
 - **Address:** 1 Chome-12-7 Minamiikebukuro, Toshima City, Tokyo, 171-0022, Japan
-- **Nearest station:** 4 min. from Ikebukuro Station
-- **Major station:** Ikebukuro Station, a 4-minute walk (0.7 km)
+- **Nearest station:** Ikebukuro Station (JR, subway, Seibu, Tobu), 4 minutes on foot
+- **By taxi:** Tokyo Station (Shinkansen), about 28 minutes (8.2 km)
 - **Coordinates:** 35.72550898104379, 139.71126984031608
 - **Map:** https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A
 

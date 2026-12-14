@@ -8,7 +8,8 @@ city: "Osaka"
 tags: ["wayfarer", "osaka", "shinsaibashi"]
 keywords: ["Matsuyamachi", "Nagahoribashi", "Shinsaibashi", "Dotonbori", "single room", "budget hotel Osaka"]
 best_for: ["solo", "couples", "budget", "nightlife"]
-major_station: {"name": "Namba Station (Nankai, trains to Kansai Airport)", "walk_minutes": 29, "km": 2.3}
+station: {"name": "Nagahoribashi Station (subway)", "walk_minutes": 8}
+hub: {"name": "Shin-Osaka Station (Shinkansen)", "taxi_minutes": 20, "km": 7.5}
 latitude: 34.67594911460757
 longitude: 135.51059318073925
 telephone: "+819012616240"
@@ -33,7 +34,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/4-wmatsu-essential-15d-bed-and-mirror.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/5-wmatsu-studio-25d-coffee-table-and-sofa.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/6-wmatsu-all-rooms-bathroom.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/matsu/", title: "WAYFARER Matsu official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/35/details/"}
@@ -57,7 +58,8 @@ Wayfarer Matsu is nestled right near the heart of Osaka, like the hideout you ne
 
 - **Address:** 1-chōme-2-7 Minamisenba, Chuo Ward, Osaka, 542-0081, Japan
 - **Nearest station:** 6 min. from Matsuyamachi Station, 8 min. from Nagahoribashi Station
-- **Major station:** Namba Station (Nankai, trains to Kansai Airport), a 29-minute walk (2.3 km)
+- **Busiest nearby station:** Nagahoribashi Station (subway), 8 minutes on foot
+- **By taxi:** Shin-Osaka Station (Shinkansen), about 20 minutes (7.5 km)
 - **Coordinates:** 34.67594911460757, 135.51059318073925
 - **Map:** https://maps.app.goo.gl/Hr3VEBUajwKoeRbZ6
 

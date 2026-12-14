@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
 keywords: ["Kawaramachi", "downtown Kyoto", "gym", "workspace", "coin laundry", "king bed", "kitchenette room"]
 best_for: ["couples", "remote-work", "fitness", "nightlife"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 26, "km": 2.1}
+station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 12, "km": 2.5}
 latitude: 35.00048343192292
 longitude: 135.76549082442756
 telephone: "+819012616239"
@@ -31,7 +32,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-01.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-08.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/kabin-taka-external-img_6863-30-ambre.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/taka/", title: "KABIN Taka official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/28/details/"}
@@ -54,8 +55,8 @@ Kabin Taka is in central Kyoto, right where the action is.  It's also where we p
 # Location
 
 - **Address:** Kyoto, 600-8055, Japan
-- **Nearest station:** 6 min. from Kawaramachi Station
-- **Major station:** Kyoto Station, a 26-minute walk (2.1 km)
+- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 6 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 12 minutes (2.5 km)
 - **Coordinates:** 35.00048343192292, 135.76549082442756
 - **Map:** https://maps.app.goo.gl/KFYcXAm3PfBXErP96
 

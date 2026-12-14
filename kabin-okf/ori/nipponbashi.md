@@ -8,7 +8,8 @@ city: "Osaka"
 tags: ["ori", "osaka", "nipponbashi"]
 keywords: ["Nipponbashi", "Den Den Town", "Namba", "Dotonbori", "Ninja Suite", "room for 7", "apartment-style hotel Osaka", "kitchen", "washing machine"]
 best_for: ["families", "groups", "long-stay", "pop-culture", "nightlife"]
-major_station: {"name": "Namba Station (Nankai, trains to Kansai Airport)", "walk_minutes": 11, "km": 1.1}
+station: {"name": "Namba Station (Nankai, subway)", "walk_minutes": 11}
+hub: {"name": "Shin-Osaka Station (Shinkansen)", "taxi_minutes": 28, "km": 9.2}
 latitude: 34.6608014606782
 longitude: 135.5093930113138
 telephone: "+818063888411"
@@ -35,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-n-exterior-and-sign.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-n-entrance.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/14-ori-n-lobby.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/nipponbashi/", title: "ORI Nipponbashi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/40/details/"}
@@ -59,8 +60,8 @@ ORI Nipponbashi is where you can live it up with your crew in Osaka.  Located st
 # Location
 
 - **Address:** Nipponbashihigashi 1-chōme 12 - 2, Osaka, 556-0006, Japan
-- **Nearest station:** 11 min. from Nankai Namba Station
-- **Major station:** Namba Station (Nankai, trains to Kansai Airport), a 11-minute walk (1.1 km)
+- **Nearest station:** Namba Station (Nankai, subway), 11 minutes on foot
+- **By taxi:** Shin-Osaka Station (Shinkansen), about 28 minutes (9.2 km)
 - **Coordinates:** 34.6608014606782, 135.5093930113138
 - **Map:** https://maps.app.goo.gl/qFNn5DtpXqPc1xuH6
 

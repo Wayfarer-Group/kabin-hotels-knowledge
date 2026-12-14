@@ -282,8 +282,9 @@ def concept(hotel_id, details, web, generated_at, curated):
         front.append(f'keywords: {q(mine["keywords"])}')
     if mine.get('best_for'):
         front.append(f'best_for: {q(mine["best_for"])}')
-    if mine.get('major_station'):
-        front.append(f'major_station: {q(mine["major_station"])}')
+    for key in ('station', 'hub'):
+        if mine.get(key):
+            front.append(f'{key}: {q({k: v for k, v in mine[key].items() if k != "replaces_nearest"})}')
     front += [
         f'latitude: {details["latitude"]}',
         f'longitude: {details["longitude"]}',
@@ -320,11 +321,14 @@ def concept(hotel_id, details, web, generated_at, curated):
 
     landmark = one_line(html.unescape(web.get('landmark') or '').replace('\U0001F689', ''))
     location = [f'- **Address:** {address(details)}']
-    if landmark:
+    station, hub = mine.get('station'), mine.get('hub')
+    if landmark and not (station and station.get('replaces_nearest')):
         location.append(f'- **Nearest station:** {landmark}')
-    major = mine.get('major_station')
-    if major:
-        location.append(f'- **Major station:** {major["name"]}, a {major["walk_minutes"]}-minute walk ({major["km"]} km)')
+    if station:
+        location.append(f'- **{"Nearest station" if station.get("replaces_nearest") else "Busiest nearby station"}:** '
+                        f'{station["name"]}, {station["walk_minutes"]} minutes on foot')
+    if hub:
+        location.append(f'- **By taxi:** {hub["name"]}, about {hub["taxi_minutes"]} minutes ({hub["km"]} km)')
     location += [f'- **Coordinates:** {details["latitude"]}, {details["longitude"]}', f'- **Map:** {details["maps_url"]}']
 
     stay = [f'- **Check-in:** from {details["checkin_time"]}, online with {services["check_in"]["name"]}',

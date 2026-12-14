@@ -130,6 +130,7 @@ Each concept's `generated.at` is when its content last changed. Room types, pric
 
 ## Gym in the hotel or a short walk away
 
+* [WAYFARER Gojo](wayfarer/gojo.md) - Kyoto
 * [KABIN Kyoto](kabin/kyoto.md) - Kyoto
 * [KABIN Koji](kabin/koji.md) - Kyoto
 * [KABIN Machi](kabin/machi.md) - Kyoto

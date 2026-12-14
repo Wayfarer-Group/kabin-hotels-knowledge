@@ -21,7 +21,7 @@ kabin-okf/
 └── wayfarer/
 ```
 
-Each hotel is one OKF concept (`type: Hotel`). Its frontmatter carries `title`, `description`, `resource` (the hotel's kabinhotel.com page), `brand`, `city`, `tags`, `keywords`, `best_for` (use-case ids, labelled in `data/hotels.toml`), `major_station` (nearest main rail hub, walking minutes and km), `latitude`, `longitude`, `telephone`, `email`, `checkin_time`, `checkout_time`, `check_in_method`, `payment_options`, `price_range` and `star_rating` (when published), `prices` (sample date, lowest price and typical member saving), `review_scores` (Google out of 5, Booking.com out of 10, with counts and the date checked), `amenities`, `images`, `generated` and `sources`.
+Each hotel is one OKF concept (`type: Hotel`). Its frontmatter carries `title`, `description`, `resource` (the hotel's kabinhotel.com page), `brand`, `city`, `tags`, `keywords`, `best_for` (use-case ids, labelled in `data/hotels.toml`), `station` (busiest station within a short walk, walking minutes), `hub` (the city's Shinkansen station, taxi minutes and km), `latitude`, `longitude`, `telephone`, `email`, `checkin_time`, `checkout_time`, `check_in_method`, `payment_options`, `price_range` and `star_rating` (when published), `prices` (sample date, lowest price and typical member saving), `review_scores` (Google out of 5, Booking.com out of 10, with counts and the date checked), `amenities`, `images`, `generated` and `sources`.
 
 ## How to use it
 
@@ -44,7 +44,7 @@ Always confirm current details and book at [kabinhotel.com](https://kabinhotel.c
 | File | What it holds |
 | --- | --- |
 | `data/services.toml` | Check-in (Valpas), booking direct, guest extras (each limited to its cities where needed) and the agent guidance |
-| `data/hotels.toml` | Each hotel's keywords, use cases and major station; the use-case labels; facilities shared across the Kyoto Kabin cluster (gym, KRFT, breakfast, Koji Studio) with walking times |
+| `data/hotels.toml` | Each hotel's keywords, use cases, nearby station and taxi time to the Shinkansen station; the use-case labels; facilities shared across the Kyoto Kabin cluster (gym, KRFT, breakfast, Koji Studio) with walking times |
 | `data/amenities.toml` | One name and group per amenity, and the kabin-api spellings each replaces |
 | `data/reviews.toml` | Review scores and counts, with the date checked |
 | `data/prices.json` | Written by `scripts/sample_prices.py`; do not edit by hand |

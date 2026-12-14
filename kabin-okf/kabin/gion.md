@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["kabin", "kyoto", "gion"]
 keywords: ["Gion", "Minamiza", "Kawaramachi", "Yasaka Shrine", "Kamo River", "tiki bar", "family room", "rooms for 4 to 5"]
 best_for: ["families", "groups", "sightseeing", "nightlife", "on-site-bar"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 34, "km": 2.7}
+station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 5}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 14, "km": 3.0}
 latitude: 35.002995366705335
 longitude: 135.77291236064062
 telephone: "+819063531877"
@@ -27,7 +28,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6329-89-ambre.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/know-krft-tiki-1.webp"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/gion-new-3.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/gion/", title: "KABIN Gion official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/30/details/"}
@@ -51,8 +52,8 @@ Kabin Gion is located in the center of the city, that's where many famous Kyoto 
 # Location
 
 - **Address:** 18-12 Yamatocho, Higashiyama Ward, Kyoto, 605-0802, Japan
-- **Nearest station:** 5 min. from Kawaramachi Station
-- **Major station:** Kyoto Station, a 34-minute walk (2.7 km)
+- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 5 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 14 minutes (3.0 km)
 - **Coordinates:** 35.002995366705335, 135.77291236064062
 - **Map:** https://maps.app.goo.gl/mYYXhBE85oR2TcLC8
 

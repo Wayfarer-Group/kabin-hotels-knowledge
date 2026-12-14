@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
 keywords: ["Kawaramachi Station", "3 minutes from the station", "local food market", "garden lounge", "queen bed"]
 best_for: ["solo", "couples", "budget", "remote-work", "fitness"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 28, "km": 2.3}
+station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 3}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 14, "km": 2.7}
 latitude: 35.00192405095499
 longitude: 135.7655799022641
 telephone: "+817024333253"
@@ -32,7 +33,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6845-15-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6852-20-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6854-22-a.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/machi/", title: "KABIN Machi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/29/details/"}
@@ -56,8 +57,8 @@ Kabin Machi is the spot closest to downtown Kyoto and the station.  It's right i
 # Location
 
 - **Address:** 298 Tawarayacho, Shimogyo Ward, Kyoto, 600-8042, Japan
-- **Nearest station:** 3 min. from Kawaramachi Station
-- **Major station:** Kyoto Station, a 28-minute walk (2.3 km)
+- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 3 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 14 minutes (2.7 km)
 - **Coordinates:** 35.00192405095499, 135.7655799022641
 - **Map:** https://maps.app.goo.gl/6JXFxTJXFdvSuQMf6
 

@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
 keywords: ["Kawaramachi", "downtown Kyoto", "lounge", "Koji Studio", "event space", "queen bed", "king bed"]
 best_for: ["solo", "couples", "remote-work", "budget", "fitness"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 27, "km": 2.2}
+station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 10, "km": 2.1}
 latitude: 35.00035969206387
 longitude: 135.7647633402488
 telephone: "+819063531868"
@@ -29,7 +30,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-3685.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4208-min.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/remastered-4192.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/koji/", title: "KABIN Koji official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/26/details/"}
@@ -53,8 +54,8 @@ Kabin Koji is a short walk from downtown Kyoto.  You can book out Koji Studio fo
 # Location
 
 - **Address:** 152 Sujiyacho, Shimogyo Ward, Kyoto, 600-8061, Japan
-- **Nearest station:** 6 min. from Kawaramachi Station
-- **Major station:** Kyoto Station, a 27-minute walk (2.2 km)
+- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 6 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 10 minutes (2.1 km)
 - **Coordinates:** 35.00035969206387, 135.7647633402488
 - **Map:** https://goo.gl/maps/YTjNZxVJBc6Uio15A
 

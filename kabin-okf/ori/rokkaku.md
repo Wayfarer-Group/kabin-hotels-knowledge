@@ -8,7 +8,8 @@ city: "Kyoto"
 tags: ["ori", "kyoto", "horikawa"]
 keywords: ["Nijo Castle", "Shijo Omiya", "Horikawa", "apartment hotel Kyoto", "kitchenette", "terrace", "tatami", "flower arrangement"]
 best_for: ["families", "groups", "long-stay", "quiet", "tatami"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 36, "km": 2.9}
+station: {"name": "Omiya Station (Hankyu)", "walk_minutes": 10}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 13, "km": 3.0}
 latitude: 35.0067993025179
 longitude: 135.75262050807535
 telephone: "+81755855000"
@@ -28,7 +29,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ori-r-exterior-half-1.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ori-r-entrance-wall.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ori-r-vending-machine-1.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/rokkaku/", title: "ORI Rokkaku official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/5/details/"}
@@ -53,7 +54,8 @@ Low key neighborhood very close to the popular Nijo Castle, ORI Rokkaku is a qui
 
 - **Address:** 306 Echigotsukinukecho, Nakagyo Ward, Kyoto, 604-8252, Japan
 - **Nearest station:** 10 min. from Shijo Omiya Station
-- **Major station:** Kyoto Station, a 36-minute walk (2.9 km)
+- **Busiest nearby station:** Omiya Station (Hankyu), 10 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 13 minutes (3.0 km)
 - **Coordinates:** 35.0067993025179, 135.75262050807535
 - **Map:** https://maps.app.goo.gl/QC9FUbuWWiXSWMTS8
 

@@ -7,8 +7,9 @@ brand: "Wayfarer"
 city: "Kyoto"
 tags: ["wayfarer", "kyoto", "kawaramachi"]
 keywords: ["Kiyomizu-Gojo", "Gojo", "Kiyomizu-dera", "Gion", "Kamo River", "machiya", "tatami room", "KRFT coffee nearby"]
-best_for: ["couples", "families", "tatami", "sightseeing", "budget"]
-major_station: {"name": "Kyoto Station", "walk_minutes": 21, "km": 1.7}
+best_for: ["couples", "families", "tatami", "sightseeing", "budget", "fitness"]
+station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 12}
+hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 11, "km": 2.3}
 latitude: 34.9971141279152
 longitude: 135.7655339096557
 telephone: "+81757446481"
@@ -28,7 +29,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/448a52882a3111ef8260d50d13fad757.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-ext-ambre-5.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/dscf0876.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T05:33:12Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T05:47:00Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/gojo/", title: "WAYFARER Gojo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/38/details/"}
@@ -46,6 +47,7 @@ Located in a vibrant and historically rich district, Wayfarer Gojo is surrounded
 - Japanese-style tatami rooms
 - Temples and sightseeing on foot
 - Budget-conscious stays
+- Gym in the hotel or a short walk away
 
 **Keywords:** Kiyomizu-Gojo, Gojo, Kiyomizu-dera, Gion, Kamo River, machiya, tatami room, KRFT coffee nearby
 
@@ -53,7 +55,8 @@ Located in a vibrant and historically rich district, Wayfarer Gojo is surrounded
 
 - **Address:** 550 Shimourokogatachō, Shimogyo Ward, Kyoto, 600-8059, Japan
 - **Nearest station:** 6 min. from Kiyomizu Gojo Station
-- **Major station:** Kyoto Station, a 21-minute walk (1.7 km)
+- **Busiest nearby station:** Kyoto-Kawaramachi Station (Hankyu), 12 minutes on foot
+- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 11 minutes (2.3 km)
 - **Coordinates:** 34.9971141279152, 135.7655339096557
 - **Map:** https://maps.app.goo.gl/XVXVtXJREZ6K9R6b7
 

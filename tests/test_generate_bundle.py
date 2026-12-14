@@ -140,7 +140,7 @@ class TestBuild(unittest.TestCase):
     def test_location_and_stay_body(self):
         _, body = split(self.files['kabin/koji.md'])
         self.assertIn('- **Address:** 152 Sujiyacho, Shimogyo Ward, Kyoto, 600-8061, Japan\n', body)
-        self.assertIn('- **Nearest station:** 6 min. from Kawaramachi Station\n', body)
+        self.assertIn('- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 6 minutes on foot\n', body)
         self.assertIn('- **Reception:** 1 PM to 10 PM\n', body)
         self.assertIn('- **Price range:** ¥8,000 - ¥40,000 per night, low to high season (indicative)\n', body)
         self.assertIn('- **Check-in:** from 15:00, online with Valpas digital check-in\n', body)
@@ -318,7 +318,14 @@ class TestBuild(unittest.TestCase):
         self.assertIn('- Breakfast (GRZE) at KABIN Kyoto, a 1-minute walk\n', koji)
         self.assertNotIn('\n- Gym\n', koji)                       # kabin-api's bare name is replaced
         self.assertNotIn('Gym at', taka)                             # the gym is on site at Taka
-        self.assertIn('**Major station:** Kyoto Station, a 27-minute walk (2.2 km)', koji)
+        self.assertIn('- **Nearest station:** Kyoto-Kawaramachi Station (Hankyu), 6 minutes on foot\n', koji)
+        self.assertEqual(koji.count('Nearest station'), 1)
+        self.assertIn('- **By taxi:** Kyoto Station (Shinkansen; Haruka trains to Kansai Airport), about 10 minutes (2.1 km)', koji)
+
+    def test_kabin_api_station_without_curated_one(self):
+        files = build(fixture_get, {}, NOW, curated={**CURATED, 'hotels': {}})
+        self.assertIn('- **Nearest station:** 6 min. from Kawaramachi Station\n', files['kabin/koji.md'])
+        self.assertNotIn('By taxi', files['kabin/koji.md'])
 
     def test_extras_by_city(self):
         self.assertIn('Kimono rental', self.files['kabin/koji.md'])
@@ -333,7 +340,7 @@ class TestBuild(unittest.TestCase):
             '/hotels/kabin/koji/': {'landmark': '', 'reception_schedule': None, 'areas': [], 'amenities': [],
                                     'reservation_amenities': {'other': [], 'on_request': []}, 'policy': [],
                                     'reservation_products': []},
-        }), {}, NOW, curated={**CURATED, 'shared': []})
+        }), {}, NOW, curated={**CURATED, 'shared': [], 'hotels': {}})
         front, body = split(files['kabin/koji.md'])
         self.assertNotIn('images', front)
         for absent in ('Nearest station', 'Reception', '# On request', '# Amenities', '# Shared', '# Neighborhood'):

@@ -14,6 +14,13 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 import generate_bundle as gb  # noqa: E402
 
+# The curated files in data/, with a fixed price sample so the tests do not follow the weekly refresh.
+CURATED = gb.load_curated(gb.DATA, prices=FIXTURES / 'prices.json')
+
+
+def build(get, existing, now, curated=CURATED):
+    return gb.build(get, existing, now, curated)
+
 NOW = '2026-12-05T02:00:00Z'
 LATER = '2026-12-06T02:00:00Z'
 
@@ -80,7 +87,7 @@ class TestText(unittest.TestCase):
 
 class TestBuild(unittest.TestCase):
     def setUp(self):
-        self.files = gb.build(fixture_get, {}, NOW)
+        self.files = build(fixture_get, {}, NOW)
 
     def test_lists_only_web_sold_hotels(self):
         concepts = sorted(p for p in self.files if not p.endswith(('index.md', 'log.md')))
@@ -135,7 +142,8 @@ class TestBuild(unittest.TestCase):
         self.assertIn('- **Address:** 152 Sujiyacho, Shimogyo Ward, Kyoto, 600-8061, Japan\n', body)
         self.assertIn('- **Nearest station:** 6 min. from Kawaramachi Station\n', body)
         self.assertIn('- **Reception:** 1 PM to 10 PM\n', body)
-        self.assertIn('- **Price range:** ¥8,000 - ¥40,000 per night (indicative)\n', body)
+        self.assertIn('- **Price range:** ¥8,000 - ¥40,000 per night, low to high season (indicative)\n', body)
+        self.assertIn('- **Check-in:** from 15:00, online with Valpas digital check-in\n', body)
         self.assertIn('# Neighborhood - Kawaramachi\n', body)
 
     def test_address_without_street_or_with_city_already_in_it(self):
@@ -148,15 +156,86 @@ class TestBuild(unittest.TestCase):
         _, body = split(self.files['kabin/koji.md'])
         self.assertIn('- **Essential 20Q** - 20 m², up to 2 guests, beds: Queen. A room for two travelers', body)
 
-    def test_amenities_split_by_kind_and_on_request_not_listed_as_standard(self):
-        _, koji = split(self.files['kabin/koji.md'])
-        self.assertIn('# Amenities\n\n- Workspace\n', koji)
-        self.assertIn('# Shared facilities nearby\n\n- Self-service Luggage Storage\n', koji)
-        self.assertIn('# On request\n\n- Humidifier\n', koji)
+    def test_amenities_grouped_renamed_and_not_repeated(self):
+        front, koji = split(self.files['kabin/koji.md'])
+        self.assertIn('## In the room\n\n- Free Wi-Fi\n- Air Conditioning\n', koji)
+        self.assertIn('## At the hotel\n\n- Coin Laundry\n- Workspace\n', koji)  # Coin Laundry from the laundry policy
+        self.assertIn('## Shared facilities at nearby sister hotels\n\n- Self-Service Luggage Storage\n', koji)
+        self.assertIn('## On request\n\n- Safe\n- Humidifier\n', koji)
+        self.assertIn('Free Wi-Fi', front['amenities'])
         _, shiro = split(self.files['kabin/shiro.md'])
-        amenities = shiro.split('# Amenities\n')[1].split('\n# ')[0]
-        self.assertNotIn('Baby Bed', amenities)
-        self.assertIn('- Baby Bed\n', shiro.split('# On request\n')[1])
+        on_site = shiro.split('# Amenities\n')[1].split('## On request')[0]
+        self.assertNotIn('Baby Cot', on_site)  # on the hotel page's list, but kabin-api files it as on request
+        self.assertIn('- Baby Cot\n', shiro.split('## On request\n')[1])
+        self.assertEqual(on_site.count('- Free Wi-Fi\n'), 1)  # "Free Wi-Fi" and "Wi-Fi" are one amenity
+        self.assertNotIn('Online Check-In', shiro.split('# Amenities\n')[1])  # check-in has its own section
+
+    def test_amenity_spellings_and_order_are_the_same_everywhere(self):
+        get = patched(**{'/hotels/kabin/koji/': {
+            'amenities': [{'name': 'Workspace'}],
+            'reservation_amenities': {'amenity': [{'name': 'Toiletries'}, {'name': 'Connect to Wi-Fi'}],
+                                      'other': [], 'on_request': [{'name': 'Ironing Set'}, {'name': 'Baby Bed'}]}}})
+        _, body = split(build(get, {}, NOW)['kabin/koji.md'])
+        self.assertIn('## In the room\n\n- Free Wi-Fi\n- Toiletries\n', body)
+        self.assertIn('## On request\n\n- Iron & Ironing Board\n- Baby Cot\n', body)
+
+    def test_unknown_amenity_passes_through(self):
+        get = patched(**{'/hotels/kabin/koji/': {'amenities': [{'name': 'Sauna'}]}})
+        self.assertIn('- Sauna\n', split(build(get, {}, NOW)['kabin/koji.md'])[1].split('## At the hotel')[1])
+
+    def test_keywords_use_cases_and_services(self):
+        front, body = split(self.files['kabin/koji.md'])
+        self.assertIn('remote-work', front['best_for'])
+        self.assertIn('Koji Studio', front['keywords'])
+        self.assertEqual(front['check_in_method'], 'Valpas digital check-in')
+        self.assertEqual(front['payment_options'], ['pay now', 'pay at the hotel'])
+        self.assertIn('# Best for\n\n- Solo travelers\n', body)
+        for heading in ('# Check-in with Valpas\n', '# Booking direct\n', '# Guest extras\n', '# Policies\n',
+                        '## Cancellation\n', '# Add-ons and perks when booking direct\n'):
+            self.assertIn(heading, body)
+        self.assertIn('Varco', body)
+        self.assertIn('- **Early Check-In** (¥1,500): ', body)
+
+    def test_hotel_without_curated_entry_is_still_published(self):
+        curated = dict(CURATED, hotels={}, reviews={}, prices={})
+        front, body = split(build(fixture_get, {}, NOW, curated)['kabin/koji.md'])
+        for absent in ('keywords', 'best_for', 'review_scores', 'prices'):
+            self.assertNotIn(absent, front)
+        for absent in ('# Best for', '# Guest reviews', '# Prices by month'):
+            self.assertNotIn(absent, body)
+        self.assertIn('# Check-in with Valpas', body)
+
+    def test_unknown_use_case_stops_the_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            for name in ('services.toml', 'amenities.toml', 'reviews.toml'):
+                (data / name).write_text((gb.DATA / name).read_text(encoding='utf-8'), encoding='utf-8')
+            (data / 'hotels.toml').write_text('[use_cases]\nsolo = "Solo"\n[hotels.26]\nbest_for = ["spa"]\n')
+            with self.assertRaises(SystemExit):
+                gb.load_curated(data)
+
+    def test_review_scores(self):
+        front, body = split(self.files['kabin/koji.md'])
+        self.assertEqual(front['review_scores']['google']['out_of'], 5)
+        self.assertEqual(front['review_scores']['booking_com']['out_of'], 10)
+        self.assertIn('# Guest reviews\n\nAs checked on ', body)
+        self.assertNotIn('booking.com/hotel', body)  # scores only; booking links go to kabinhotel.com
+
+    def test_price_table(self):
+        front, body = split(self.files['kabin/koji.md'])
+        self.assertEqual(front['prices'], {'sampled': '2026-12-14', 'from_public': 15300, 'from_member': 9400,
+                                           'member_saving_percent': 39})
+        self.assertIn('| Jan 2027 | ¥15,300 | ¥9,400 | ¥20,000 | ¥12,000 |\n', body)
+        self.assertIn('| Feb 2027 | - | - | ¥18,000 | - |\n', body)
+        self.assertIn('the member price was typically 39% below the public price', body)
+        self.assertNotIn('# Prices by month', split(self.files['kabin/taka.md'])[1])  # no sample for Taka
+
+    def test_root_index_for_agents_and_use_cases(self):
+        root = self.files['index.md']
+        self.assertIn('# For AI agents\n\n**Live prices and booking:**', root)
+        self.assertIn('# At every hotel\n\n- **Check-in:** Valpas digital check-in.', root)
+        self.assertIn('## Solo travelers\n\n* [KABIN Koji](kabin/koji.md) - Kyoto\n', root)
+        self.assertNotIn('## Gym\n\n\n', root)
 
     def test_indexes_link_every_concept(self):
         root = self.files['index.md']
@@ -164,11 +243,11 @@ class TestBuild(unittest.TestCase):
         self.assertEqual(front, {'okf_version': '0.2'})
         self.assertIn('* [KABIN Shiro, Regale Collection](kabin/shiro.md) - Osaka. ', root)
         self.assertIn('* [ORI Ikebukuro](ori/ikebukuro.md) - Tokyo. ', root)
-        self.assertIn('* [KABIN Koji](koji.md) - Kyoto. Kabin Koji is a short walk from downtown Kyoto.\n',
+        self.assertIn('* [KABIN Koji](koji.md) - Kyoto. Kabin Koji is a short walk from downtown Kyoto. Keywords: ',
                       self.files['kabin/index.md'])
 
     def test_rerun_with_no_api_change_is_identical(self):
-        again = gb.build(fixture_get, self.files, LATER)
+        again = build(fixture_get, self.files, LATER)
         self.assertEqual(again, self.files)
 
     def test_changed_concept_gets_new_timestamp_and_log_entry(self):
@@ -178,7 +257,7 @@ class TestBuild(unittest.TestCase):
                 data['checkout_time'] = '10:00'
             return data
 
-        again = gb.build(changed_get, self.files, LATER)
+        again = build(changed_get, self.files, LATER)
         self.assertEqual(split(again['kabin/koji.md'])[0]['generated']['at'], LATER)
         self.assertEqual(split(again['kabin/taka.md'])[0]['generated']['at'], NOW)
         self.assertIn('## 2026-12-06\n* **Updated**: [KABIN Koji](/kabin/koji.md)\n', again['log.md'])
@@ -186,7 +265,7 @@ class TestBuild(unittest.TestCase):
     def test_log_keeps_history_and_records_removals(self):
         existing = dict(self.files, **{'log.md': '# Bundle Update Log\n\n## 2026-06-17\n* **Initialization**: old.\n',
                                        'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'})
-        again = gb.build(fixture_get, existing, LATER)
+        again = build(fixture_get, existing, LATER)
         self.assertNotIn('wayfarer/shin.md', again)
         self.assertEqual(again['log.md'], '# Bundle Update Log\n\n## 2026-12-06\n'
                          '* **Removed**: WAYFARER Shin (`wayfarer/shin.md`)\n\n'
@@ -213,8 +292,8 @@ class TestBuild(unittest.TestCase):
                 del existing['log.md']
             else:
                 existing['log.md'] = start
-            first = gb.build(fixture_get, dict(existing, **{'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'}), LATER)
-            second = gb.build(fixture_get, dict(first, **{'ori/kyoto.md': '---\ntype: Hotel\ntitle: ORI Kyoto\n---\n'}), LATER)
+            first = build(fixture_get, dict(existing, **{'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'}), LATER)
+            second = build(fixture_get, dict(first, **{'ori/kyoto.md': '---\ntype: Hotel\ntitle: ORI Kyoto\n---\n'}), LATER)
             self.assertNotIn('\n\n\n', first['log.md'], start)
             log = second['log.md']
             self.assertEqual(log.count('## 2026-12-06'), 1, start)
@@ -229,7 +308,7 @@ class TestBuild(unittest.TestCase):
     def test_index_only_change_is_not_logged(self):
         guide = fixture_get('/checkout/brand-guide/')
         guide['brands'][1]['description'] = 'Changed.'
-        again = gb.build(patched(**{'/checkout/brand-guide/': guide}), self.files, LATER)
+        again = build(patched(**{'/checkout/brand-guide/': guide}), self.files, LATER)
         self.assertNotEqual(again['kabin/index.md'], self.files['kabin/index.md'])
         self.assertEqual(again['log.md'], self.files['log.md'])
 
@@ -237,10 +316,11 @@ class TestBuild(unittest.TestCase):
         details = fixture_get('/hotels/26/details/')
         details['rooms'][0].update(size_sqm=None, capacity=None, bed_type=None)
         details['images'] = []
-        files = gb.build(patched(**{
+        files = build(patched(**{
             '/hotels/26/details/': details,
             '/hotels/kabin/koji/': {'landmark': '', 'reception_schedule': None, 'areas': [], 'amenities': [],
-                                    'reservation_amenities': {'other': [], 'on_request': []}},
+                                    'reservation_amenities': {'other': [], 'on_request': []}, 'policy': [],
+                                    'reservation_products': []},
         }), {}, NOW)
         front, body = split(files['kabin/koji.md'])
         self.assertNotIn('images', front)
@@ -251,51 +331,51 @@ class TestBuild(unittest.TestCase):
     def test_room_description_on_one_line(self):
         details = fixture_get('/hotels/26/details/')
         details['rooms'][0]['description'] = 'Two  lines\nhere.'
-        _, body = split(gb.build(patched(**{'/hotels/26/details/': details}), {}, NOW)['kabin/koji.md'])
+        _, body = split(build(patched(**{'/hotels/26/details/': details}), {}, NOW)['kabin/koji.md'])
         self.assertIn('beds: Queen. Two lines here.\n', body)
 
     def test_address_skips_empty_postal_code(self):
-        _, body = split(gb.build(patched(**{'/hotels/26/details/': {'postal_code': None}}), {}, NOW)['kabin/koji.md'])
+        _, body = split(build(patched(**{'/hotels/26/details/': {'postal_code': None}}), {}, NOW)['kabin/koji.md'])
         self.assertIn('- **Address:** 152 Sujiyacho, Shimogyo Ward, Kyoto, Japan\n', body)
 
     def test_missing_required_field_stops_the_run(self):
         for field, value in (('latitude', None), ('phone', ''), ('email', None), ('maps_url', '')):
             with self.assertRaises(SystemExit, msg=field):
-                gb.build(patched(**{'/hotels/26/details/': {field: value}}), {}, NOW)
+                build(patched(**{'/hotels/26/details/': {field: value}}), {}, NOW)
 
     def test_hotel_record_for_another_hotel_stops_the_run(self):
         with self.assertRaises(SystemExit):
-            gb.build(patched(**{'/hotels/kabin/koji/': {'id': 28}}), {}, NOW)
+            build(patched(**{'/hotels/kabin/koji/': {'id': 28}}), {}, NOW)
 
     def test_details_brand_not_matching_guide_brand_stops_the_run(self):
         with self.assertRaises(SystemExit):
-            gb.build(patched(**{'/hotels/26/details/': {'brand': 'ORI', 'name': 'ORI Koji'}}), {}, NOW)
+            build(patched(**{'/hotels/26/details/': {'brand': 'ORI', 'name': 'ORI Koji'}}), {}, NOW)
 
     def test_two_hotels_on_one_file_stops_the_run(self):
         with self.assertRaises(SystemExit):  # Taka renamed to Koji: Koji's record answers with Koji's id
-            gb.build(patched(**{'/hotels/28/details/': {'name': 'KABIN Koji'}}), {}, NOW)
+            build(patched(**{'/hotels/28/details/': {'name': 'KABIN Koji'}}), {}, NOW)
 
     def test_hotel_without_rooms_stops_the_run(self):
         # The daily Action pushes without review, so an API answer that lost a hotel's rooms must not be published.
         with self.assertRaises(SystemExit):
-            gb.build(patched(**{'/hotels/26/details/': {'rooms': []}}), {}, NOW)
+            build(patched(**{'/hotels/26/details/': {'rooms': []}}), {}, NOW)
         with self.assertRaises(SystemExit):
-            gb.build(patched(**{'/hotels/26/details/': {'rooms': {}}}), {}, NOW)
+            build(patched(**{'/hotels/26/details/': {'rooms': {}}}), {}, NOW)
 
     def test_unsafe_or_empty_hotel_name_stops_the_run(self):
         for name in ('KABIN ../x', 'KABIN', 'KABIN Ko.ji'):
             with self.assertRaises(SystemExit, msg=name):
-                gb.build(patched(**{'/hotels/26/details/': {'name': name}}), {}, NOW)
+                build(patched(**{'/hotels/26/details/': {'name': name}}), {}, NOW)
 
     def test_hand_written_log_without_blank_line_after_title(self):
         existing = dict(self.files, **{'log.md': '# Bundle Update Log\n## 2026-12-06\n* Hand-written entry.\n',
                                        'wayfarer/shin.md': '---\ntype: Hotel\ntitle: WAYFARER Shin\n---\n'})
-        self.assertEqual(gb.build(fixture_get, existing, LATER)['log.md'],
+        self.assertEqual(build(fixture_get, existing, LATER)['log.md'],
                          '# Bundle Update Log\n\n## 2026-12-06\n* **Removed**: WAYFARER Shin (`wayfarer/shin.md`)\n'
                          '* Hand-written entry.\n')
 
     def test_carriage_returns_and_control_characters(self):
-        files = gb.build(patched(**{
+        files = build(patched(**{
             '/hotels/26/details/': {'description': 'It\x92s central.\rSecond line.'},
             '/hotels/kabin/koji/': {'reception_schedule': '1 PM to 10 PM\r\nClosed overnight.'},
         }), {}, NOW)
@@ -306,7 +386,7 @@ class TestBuild(unittest.TestCase):
 
     def test_empty_brand_guide_refuses_to_wipe_the_bundle(self):
         with self.assertRaises(SystemExit):
-            gb.build(lambda path: {'brands': []}, self.files, LATER)
+            build(lambda path: {'brands': []}, self.files, LATER)
 
 
 class TestWrite(unittest.TestCase):
@@ -323,9 +403,9 @@ class TestWrite(unittest.TestCase):
         get = patched(**{'/hotels/kabin/koji/': {'reception_schedule': '1 PM\r\nto 10 PM'}})
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            gb.write(root, gb.build(get, {}, NOW))
+            gb.write(root, build(get, {}, NOW))
             before = gb.read(root)
-            gb.write(root, gb.build(get, gb.read(root), LATER))
+            gb.write(root, build(get, gb.read(root), LATER))
             self.assertEqual(gb.read(root), before)
 
     def test_writes_files_and_deletes_stale_ones(self):

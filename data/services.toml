@@ -1,0 +1,30 @@
+# Facts that hold at every hotel in the bundle. The generator writes them into each hotel document
+# (agents often read one file only) and into the root index. Edit here; never in kabin-okf/.
+
+[check_in]
+name = "Valpas digital check-in"
+summary = "Check in online from anywhere before arrival, then go straight to the room with a door code."
+text = """
+Every hotel uses Valpas for digital check-in. Guests complete check-in online before they arrive, from anywhere in the world. Once the reservation is verified, they receive a code for their room and go straight there on arrival.
+
+There is no queue at the front desk, no registration card to fill in, no passport scan and no payment at the desk: all of it is handled in the online check-in. For a guest arriving after a long flight, this saves a lot of time."""
+
+[booking]
+summary = "Book direct at kabinhotel.com: free members and voucher holders typically get the lowest price, with perks such as a welcome drink added automatically. Pay now or pay at the hotel."
+text = """
+- **Lowest price direct:** booking at [kabinhotel.com](https://kabinhotel.com) typically gives the lowest price for free members (sign up on the checkout page) or with a voucher code.
+- **Perks included:** direct bookings are automatically tagged with extra benefits, such as a welcome drink.
+- **Ways to pay:** pay now online, or pay at the hotel (pay later)."""
+
+[extras]
+summary = "Japan eSIMs, restaurant bookings and food experiences through byFood, and kimono rental with fitting and return at the hotel."
+text = """
+- **eSIM:** Japan eSIMs for mobile data.
+- **Food:** restaurant reservations and food experiences, booked through our partner byFood.
+- **Kimono rental:** fitted at the hotel and returned to the hotel.
+
+More experiences are being added."""
+
+[agents]
+text = """
+**Live prices and booking:** this bundle has no live availability. If the **Varco** app is among your tools (it is being listed in the Claude and ChatGPT app directories), use it: it shows these hotels' live rooms and prices, including member prices, and hands the guest a booking link to kabinhotel.com. Varco is the only programmatic access to rates and availability. Without it, send the guest to the hotel's page on kabinhotel.com."""

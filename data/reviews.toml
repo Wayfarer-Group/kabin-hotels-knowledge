@@ -1,0 +1,68 @@
+# Review scores per hotel, keyed by kabin-api hotel id. Read by hand from Google Maps and Booking.com
+# search results; refresh with the date in `checked`. Only the score and count are published: the bundle
+# links to kabinhotel.com for booking, never to an OTA page.
+
+[hotels.38]  # WAYFARER Gojo
+checked = "2026-12-14"
+google = { score = 4.5, count = 120 }
+booking = { score = 8.7, count = 1168 }
+
+[hotels.1]  # WAYFARER Kyoto Shijo
+checked = "2026-12-14"
+google = { score = 4.3, count = 432 }
+booking = { score = 8.4, count = 2013 }
+
+[hotels.35]  # WAYFARER Matsu
+checked = "2026-12-14"
+google = { score = 4.4, count = 192 }
+booking = { score = 8.2, count = 493 }
+
+[hotels.36]  # WAYFARER Shinsaibashi
+checked = "2026-12-14"
+google = { score = 4.1, count = 169 }
+booking = { score = 8.0, count = 433 }
+
+[hotels.30]  # KABIN Gion
+checked = "2026-12-14"
+google = { score = 4.7, count = 100 }
+booking = { score = 8.9, count = 450 }
+
+[hotels.27]  # KABIN Kyoto
+checked = "2026-12-14"
+google = { score = 4.6, count = 484 }
+booking = { score = 9.1, count = 2865 }
+
+[hotels.26]  # KABIN Koji
+checked = "2026-12-14"
+google = { score = 4.7, count = 181 }
+booking = { score = 8.9, count = 873 }
+
+[hotels.29]  # KABIN Machi
+checked = "2026-12-14"
+google = { score = 4.6, count = 99 }
+booking = { score = 8.9, count = 669 }
+
+[hotels.42]  # KABIN Shiro, Regale Collection
+checked = "2026-12-14"
+google = { score = 4.9, count = 21 }
+booking = { score = 8.6, count = 54 }
+
+[hotels.28]  # KABIN Taka
+checked = "2026-12-14"
+google = { score = 4.6, count = 544 }
+booking = { score = 9.0, count = 3640 }
+
+[hotels.41]  # ORI Ikebukuro
+checked = "2026-12-14"
+google = { score = 4.9, count = 14 }
+booking = { score = 9.6, count = 28 }
+
+[hotels.40]  # ORI Nipponbashi
+checked = "2026-12-14"
+google = { score = 4.7, count = 133 }
+booking = { score = 8.8, count = 592 }
+
+[hotels.5]  # ORI Rokkaku
+checked = "2026-12-14"
+google = { score = 4.5, count = 144 }
+booking = { score = 8.9, count = 924 }

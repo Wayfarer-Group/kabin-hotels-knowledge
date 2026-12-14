@@ -1,0 +1,75 @@
+# Keywords and use cases per hotel, keyed by kabin-api hotel id. DRAFT: to be agreed with Winston.
+#
+# best_for takes use-case ids from [use_cases]; the root index groups hotels by them, so an unknown id stops
+# the run. keywords are the words a traveller (or an agent) would search with: places, landmarks, room
+# features. A hotel missing here is still published, just without these sections.
+
+[use_cases]
+solo = "Solo travelers"
+couples = "Couples"
+families = "Families with children"
+groups = "Groups of 5 or more"
+long-stay = "Long stays (kitchen and laundry)"
+remote-work = "Working while traveling"
+budget = "Budget-conscious stays"
+tatami = "Japanese-style tatami rooms"
+accessible = "Accessible room"
+nightlife = "Nightlife, bars and food"
+sightseeing = "Temples and sightseeing on foot"
+quiet = "Quiet neighborhood"
+day-trips = "Base for day trips"
+pop-culture = "Anime, games and electronics"
+on-site-bar = "Bar or café in the building"
+fitness = "Gym"
+
+[hotels.38]  # WAYFARER Gojo, Kyoto
+best_for = ["couples", "families", "tatami", "sightseeing", "budget"]
+keywords = ["Kiyomizu-Gojo", "Gojo", "Kiyomizu-dera", "Gion", "Kamo River", "machiya", "tatami room", "KRFT coffee nearby"]
+
+[hotels.1]  # WAYFARER Kyoto Shijo, Kyoto
+best_for = ["couples", "families", "groups", "tatami", "budget"]
+keywords = ["Shijo", "Karasuma", "downtown Kyoto", "tatami room", "suite for 5", "family room", "flower arrangement"]
+
+[hotels.35]  # WAYFARER Matsu, Osaka
+best_for = ["solo", "couples", "budget", "nightlife"]
+keywords = ["Matsuyamachi", "Nagahoribashi", "Shinsaibashi", "Dotonbori", "single room", "budget hotel Osaka"]
+
+[hotels.36]  # WAYFARER Shinsaibashi, Osaka
+best_for = ["solo", "couples", "groups", "budget", "nightlife", "remote-work"]
+keywords = ["Shinsaibashi", "Dotonbori", "Namba", "Den Den Town", "Nagahoribashi", "room with four single beds", "balcony", "tatami"]
+
+[hotels.30]  # KABIN Gion, Kyoto
+best_for = ["families", "groups", "sightseeing", "nightlife", "on-site-bar"]
+keywords = ["Gion", "Minamiza", "Kawaramachi", "Yasaka Shrine", "Kamo River", "tiki bar", "family room", "rooms for 4 to 5"]
+
+[hotels.27]  # KABIN Kyoto, Kyoto
+best_for = ["couples", "remote-work", "nightlife", "on-site-bar"]
+keywords = ["Kawaramachi", "downtown Kyoto", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
+
+[hotels.26]  # KABIN Koji, Kyoto
+best_for = ["solo", "couples", "remote-work", "budget"]
+keywords = ["Kawaramachi", "downtown Kyoto", "lounge", "Koji Studio", "event space", "queen bed", "king bed"]
+
+[hotels.29]  # KABIN Machi, Kyoto
+best_for = ["solo", "couples", "budget", "remote-work", "fitness"]
+keywords = ["Kawaramachi Station", "3 minutes from the station", "local food market", "garden lounge", "gym", "queen bed"]
+
+[hotels.42]  # KABIN Shiro, Regale Collection, Osaka
+best_for = ["families", "groups", "long-stay", "accessible", "tatami", "quiet", "day-trips"]
+keywords = ["Osaka Castle", "Temmabashi", "Tanimachi", "apartment hotel", "kitchenette", "washing machine", "rooms for up to 8", "Kyoto and Nara day trips", "Okawa River"]
+
+[hotels.28]  # KABIN Taka, Kyoto
+best_for = ["couples", "remote-work", "fitness", "nightlife"]
+keywords = ["Kawaramachi", "downtown Kyoto", "gym", "workspace", "coin laundry", "king bed", "kitchenette room"]
+
+[hotels.41]  # ORI Ikebukuro, Tokyo
+best_for = ["families", "long-stay", "remote-work", "pop-culture"]
+keywords = ["Ikebukuro", "Ikebukuro Station", "Sunshine City", "Otome Road", "Shinjuku", "apartment hotel Tokyo", "washer-dryer", "kitchenette", "one room per floor", "floor-to-ceiling windows"]
+
+[hotels.40]  # ORI Nipponbashi, Osaka
+best_for = ["families", "groups", "long-stay", "pop-culture", "nightlife"]
+keywords = ["Nipponbashi", "Den Den Town", "Namba", "Dotonbori", "Ninja Suite", "room for 7", "apartment hotel Osaka", "kitchen", "washing machine"]
+
+[hotels.5]  # ORI Rokkaku, Kyoto
+best_for = ["families", "groups", "long-stay", "quiet", "tatami"]
+keywords = ["Nijo Castle", "Shijo Omiya", "Horikawa", "apartment hotel Kyoto", "kitchenette", "terrace", "tatami", "flower arrangement"]

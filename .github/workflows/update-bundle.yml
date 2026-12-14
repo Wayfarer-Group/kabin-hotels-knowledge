@@ -1,6 +1,7 @@
 name: Update bundle
 
-# Regenerates kabin-okf/ from kabin-api once a day and pushes to main when anything in it changed.
+# Regenerates kabin-okf/ from kabin-api and data/ once a day and pushes to main when anything in it changed.
+# On Mondays (JST), and on a manual run, it first re-samples the monthly prices into data/prices.json.
 # Any failure fails the job, and GitHub emails whoever last changed the cron line: the API is down,
 # a hotel is missing a required field or disagrees with the brand guide, or a hotel would be removed.
 # A removal needs a person: check the brand guide, then run the script locally with --allow-removals.
@@ -21,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -30,19 +31,27 @@ jobs:
           enable-cache: false
       - name: Test the generator
         run: uv run --no-project --with pyyaml==6.0.4 python -m unittest discover -s tests
+      - name: Re-sample prices (Mondays JST and manual runs)
+        # A hotel whose search fails keeps its previous sample; the script only fails if the brand guide does.
+        run: |
+          if [ "$(TZ=Asia/Tokyo date +%u)" = 1 ] || [ ! -f data/prices.json ] || [ '${{ github.event_name }}' = workflow_dispatch ]; then
+            uv run --no-project python scripts/sample_prices.py
+          else
+            echo 'Not Monday: keeping data/prices.json.'
+          fi
       - name: Regenerate the bundle
         run: uv run --no-project python scripts/generate_bundle.py
       - name: Push the bundle if it changed
         # Only from main: a manual run on another branch is a dry run (tests and generator, no push).
         if: github.ref == 'refs/heads/main'
         run: |
-          changes=$(git status --porcelain -- kabin-okf)
+          changes=$(git status --porcelain -- kabin-okf data/prices.json)
           if [ -z "$changes" ]; then
             echo 'No change.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A -- kabin-okf
+          git add -A -- kabin-okf data/prices.json
           git commit -m 'Regenerate the bundle from kabin-api'
           git push origin HEAD:main

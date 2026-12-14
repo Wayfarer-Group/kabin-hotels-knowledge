@@ -1,0 +1,33 @@
+{
+ "hotels": {
+  "26": {
+   "sampled": "2026-12-14",
+   "months": {
+    "2027-01": {
+     "weeknight": {
+      "night": "2027-01-13",
+      "public": 15304,
+      "member": 9437
+     },
+     "saturday": {
+      "night": "2027-01-09",
+      "public": 20000,
+      "member": 12000
+     }
+    },
+    "2027-02": {
+     "weeknight": {
+      "night": "2027-02-10",
+      "public": null,
+      "member": null
+     },
+     "saturday": {
+      "night": "2027-02-13",
+      "public": 18049,
+      "member": null
+     }
+    }
+   }
+  }
+ }
+}

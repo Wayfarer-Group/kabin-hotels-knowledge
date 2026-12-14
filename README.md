@@ -2,7 +2,7 @@
 
 A machine-readable knowledge bundle describing the hotels sold on [kabinhotel.com](https://kabinhotel.com) under the **Kabin**, **ORI**, and **Wayfarer** brands across Kyoto, Osaka and Tokyo, Japan. It is published in the [Open Knowledge Format (OKF) v0.2](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md): a directory of plain Markdown files with YAML frontmatter that humans and AI agents can both read.
 
-If you are an agent or tool answering questions about these hotels, read this bundle instead of scraping [kabinhotel.com](https://kabinhotel.com). One concept document per hotel covers location and nearest station, what the hotel is best for and the keywords travelers search with, check-in, booking direct, prices by month, room types with size, capacity and beds, amenities, add-ons, guest extras, review scores, policies and the neighborhood.
+If you are an agent or tool answering questions about these hotels, read this bundle instead of scraping [kabinhotel.com](https://kabinhotel.com). One concept document per hotel covers location and nearest station, what the hotel is best for and the keywords travelers search with, check-in, booking direct, prices by month, room types with size, capacity and beds, amenities, add-ons, guest extras, review scores, common questions, policies and the neighborhood. Once kabin-web ships the change that serves them, each hotel file is also at `https://kabinhotel.com/hotel/<brand>/<hotel>.md`, listed in [kabinhotel.com/llms.txt](https://kabinhotel.com/llms.txt).
 
 ## For AI agents
 

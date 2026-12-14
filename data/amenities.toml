@@ -216,7 +216,7 @@ group = "building"
 aliases = ["KRFT Tiki"]
 
 [[amenity]]
-name = "Koji Studio (event space)"
+name = "Koji Studio (shared kitchen and workspace, bookable for events)"
 group = "building"
 aliases = ["Koji Studio"]
 

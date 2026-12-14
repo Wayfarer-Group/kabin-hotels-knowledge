@@ -29,7 +29,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/448a52882a3111ef8260d50d13fad757.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-ext-ambre-5.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/dscf0876.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/gojo/", title: "WAYFARER Gojo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/38/details/"}
@@ -160,6 +160,29 @@ As checked on 2026-12-14.
 
 - **Google:** 4.5 out of 5 from 120 reviews
 - **Booking.com:** 8.7 out of 10 from 1,168 reviews
+
+# Common questions
+
+**How do I get there?**
+WAYFARER Gojo is 12 minutes on foot from Kyoto-Kawaramachi Station (Hankyu), and about 11 minutes by taxi from Kyoto Station (Shinkansen; Haruka trains to Kansai Airport).
+
+**How many people can share a room?**
+Up to 5 guests, in the Tatami 40D (40 m², beds: Double (1), Twin (1) + Futon (2)).
+
+**Is there a gym?**
+Yes: Gym at KABIN Taka, a 5-minute walk.
+
+**Is breakfast available?**
+Yes: Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk.
+
+**How does check-in work?**
+Check in online from anywhere before arrival, then go straight to the room with a door code.
+
+**Why book direct rather than through a travel site?**
+Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically (in Kyoto, a free nitro tea at KRFT COFFEE), and you can pay now or at the hotel.
+
+**Can I cancel for free?**
+Flexible rate: Free cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged. Committed rate (non-refundable): This rate is discounted and cannot be refunded if you cancel.
 
 # Policies
 

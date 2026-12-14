@@ -6,7 +6,7 @@ resource: "https://kabinhotel.com/hotel/kabin/kyoto/"
 brand: "Kabin"
 city: "Kyoto"
 tags: ["kabin", "kyoto", "kawaramachi"]
-keywords: ["Kawaramachi", "downtown Kyoto", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
+keywords: ["Kawaramachi", "downtown Kyoto", "near Gion", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
 best_for: ["couples", "remote-work", "nightlife", "on-site-bar", "fitness"]
 station: {"name": "Kyoto-Kawaramachi Station (Hankyu)", "walk_minutes": 6}
 hub: {"name": "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", "taxi_minutes": 9, "km": 2.0}
@@ -22,7 +22,7 @@ price_range: "¥10,000 - ¥90,000"
 prices: {"sampled": "2026-12-14", "from_public": 21100, "from_member": 14200, "member_saving_percent": 33}
 star_rating: 4
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.6, "out_of": 5, "count": 484}, "booking_com": {"score": 9.1, "out_of": 10, "count": 2865}}
-amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Coin Laundry", "Workspace", "Breakfast", "KRFT Bar & Coffee", "Self-Service Luggage Storage", "Gym at KABIN Taka, a 2-minute walk", "Koji Studio (event space) at KABIN Koji, a 1-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
+amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Coin Laundry", "Workspace", "Breakfast", "KRFT Bar & Coffee", "Self-Service Luggage Storage", "Gym at KABIN Taka, a 2-minute walk", "Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 1-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
 images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/1-kkyo-residence-30tr-three-beds-and-kitchenette.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/2-kkyo-residence-30tr-kitchenette.jpeg"
@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}
@@ -55,7 +55,7 @@ Kabin Kyoto has something for everyone.  Right between the two main downtown sta
 - Bar or café in the building
 - Gym in the hotel or a short walk away
 
-**Keywords:** Kawaramachi, downtown Kyoto, Shinkyogoku, Teramachi, Kamo River, KRFT bar, breakfast, 24-hour reception, king bed
+**Keywords:** Kawaramachi, downtown Kyoto, near Gion, Shinkyogoku, Teramachi, Kamo River, KRFT bar, breakfast, 24-hour reception, king bed
 
 # Location
 
@@ -145,7 +145,7 @@ Names follow Kabin's size/layout coding: the number is the approximate size in s
 
 - Self-Service Luggage Storage
 - Gym at KABIN Taka, a 2-minute walk
-- Koji Studio (event space) at KABIN Koji, a 1-minute walk
+- Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 1-minute walk
 
 ## On request
 
@@ -174,6 +174,32 @@ As checked on 2026-12-14.
 
 - **Google:** 4.6 out of 5 from 484 reviews
 - **Booking.com:** 9.1 out of 10 from 2,865 reviews
+
+# Common questions
+
+**How do I get there?**
+KABIN Kyoto is 6 minutes on foot from Kyoto-Kawaramachi Station (Hankyu), and about 9 minutes by taxi from Kyoto Station (Shinkansen; Haruka trains to Kansai Airport).
+
+**How many people can share a room?**
+Up to 3 guests, in the Studio 30TR (30 m², beds: Twin (2) + Extra Twin (1)).
+
+**Is there a kitchen or a washing machine?**
+In the building: Coin Laundry.
+
+**Is there a gym?**
+Yes: Gym at KABIN Taka, a 2-minute walk.
+
+**Is breakfast available?**
+Yes: Breakfast.
+
+**How does check-in work?**
+Check in online from anywhere before arrival, then go straight to the room with a door code.
+
+**Why book direct rather than through a travel site?**
+Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically (in Kyoto, a free nitro tea at KRFT COFFEE), and you can pay now or at the hotel.
+
+**Can I cancel for free?**
+Flexible rate: Free cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged. Committed rate (non-refundable): This rate is discounted and cannot be refunded if you cancel.
 
 # Policies
 

@@ -28,7 +28,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-07.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ambre-edited-11.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/exterior-ambre-5.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/kyoto-shijo/", title: "WAYFARER Kyoto Shijo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/1/details/"}
@@ -157,6 +157,26 @@ As checked on 2026-12-14.
 
 - **Google:** 4.3 out of 5 from 432 reviews
 - **Booking.com:** 8.4 out of 10 from 2,013 reviews
+
+# Common questions
+
+**How do I get there?**
+WAYFARER Kyoto Shijo is 9 minutes on foot from Shijo / Karasuma Station (subway, Hankyu), and about 10 minutes by taxi from Kyoto Station (Shinkansen; Haruka trains to Kansai Airport).
+
+**How many people can share a room?**
+Up to 5 guests, in the Suite 55G (55 m², beds: Twin (4) + Extra Futon (1)).
+
+**Is there a kitchen or a washing machine?**
+In the building: Coin Laundry.
+
+**How does check-in work?**
+Check in online from anywhere before arrival, then go straight to the room with a door code.
+
+**Why book direct rather than through a travel site?**
+Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically (in Kyoto, a free nitro tea at KRFT COFFEE), and you can pay now or at the hotel.
+
+**Can I cancel for free?**
+Flexible rate: Free cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged. Committed rate (non-refundable): This rate is discounted and cannot be refunded if you cancel.
 
 # Policies
 

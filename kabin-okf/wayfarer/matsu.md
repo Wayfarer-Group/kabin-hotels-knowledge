@@ -34,7 +34,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/4-wmatsu-essential-15d-bed-and-mirror.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/5-wmatsu-studio-25d-coffee-table-and-sofa.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/6-wmatsu-all-rooms-bathroom.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/matsu/", title: "WAYFARER Matsu official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/35/details/"}
@@ -153,6 +153,23 @@ As checked on 2026-12-14.
 
 - **Google:** 4.4 out of 5 from 192 reviews
 - **Booking.com:** 8.2 out of 10 from 493 reviews
+
+# Common questions
+
+**How do I get there?**
+WAYFARER Matsu is 8 minutes on foot from Nagahoribashi Station (subway), and about 20 minutes by taxi from Shin-Osaka Station (Shinkansen).
+
+**How many people can share a room?**
+Up to 4 guests, in the Studio 25D (25 m², beds: Double (2)).
+
+**How does check-in work?**
+Check in online from anywhere before arrival, then go straight to the room with a door code.
+
+**Why book direct rather than through a travel site?**
+Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically, and you can pay now or at the hotel.
+
+**Can I cancel for free?**
+Flexible rate: Free cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged. Committed rate (non-refundable): This rate is discounted and cannot be refunded if you cancel.
 
 # Policies
 

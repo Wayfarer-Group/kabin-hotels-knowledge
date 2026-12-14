@@ -327,6 +327,17 @@ class TestBuild(unittest.TestCase):
         self.assertIn('- **Nearest station:** 6 min. from Kawaramachi Station\n', files['kabin/koji.md'])
         self.assertNotIn('By taxi', files['kabin/koji.md'])
 
+    def test_common_questions(self):
+        koji = self.files['kabin/koji.md']
+        section = koji[koji.index('# Common questions'):koji.index('# Policies')]
+        self.assertIn('**How do I get there?**\nKABIN Koji is 6 minutes on foot from Kyoto-Kawaramachi Station', section)
+        self.assertIn('**Is there a gym?**\nYes: Gym at KABIN Taka, a 2-minute walk.', section)
+        self.assertIn('**How does check-in work?**', section)
+        self.assertIn('**Can I cancel for free?**\nFlexible rate: ', section)
+        self.assertIn('(in Kyoto, ', section)
+        ikebukuro = self.files['ori/ikebukuro.md']
+        self.assertNotIn('(in Kyoto, ', ikebukuro[ikebukuro.index('# Common questions'):])
+
     def test_extras_by_city(self):
         self.assertIn('Kimono rental', self.files['kabin/koji.md'])
         self.assertNotIn('Kimono rental', self.files['ori/ikebukuro.md'])

@@ -22,7 +22,7 @@ price_range: "¥8,000 - ¥40,000"
 prices: {"sampled": "2026-12-14", "from_public": 12800, "from_member": 8600, "member_saving_percent": 33}
 star_rating: 3
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.6, "out_of": 5, "count": 99}, "booking_com": {"score": 8.9, "out_of": 10, "count": 669}}
-amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Coin Laundry", "Workspace", "Gym", "Luggage Storage", "Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk", "KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk", "Koji Studio (event space) at KABIN Koji, a 3-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
+amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Coin Laundry", "Workspace", "Gym", "Luggage Storage", "Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk", "KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk", "Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 3-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
 images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6842-12-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6153-38-ambre.png"
@@ -33,7 +33,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6845-15-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6852-20-a.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/img_6854-22-a.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/machi/", title: "KABIN Machi official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/29/details/"}
@@ -135,7 +135,7 @@ Names follow Kabin's size/layout coding: the number is the approximate size in s
 - Luggage Storage
 - Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk
 - KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk
-- Koji Studio (event space) at KABIN Koji, a 3-minute walk
+- Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 3-minute walk
 
 ## On request
 
@@ -164,6 +164,32 @@ As checked on 2026-12-14.
 
 - **Google:** 4.6 out of 5 from 99 reviews
 - **Booking.com:** 8.9 out of 10 from 669 reviews
+
+# Common questions
+
+**How do I get there?**
+KABIN Machi is 3 minutes on foot from Kyoto-Kawaramachi Station (Hankyu), and about 14 minutes by taxi from Kyoto Station (Shinkansen; Haruka trains to Kansai Airport).
+
+**How many people can share a room?**
+Up to 2 guests, in the Essential 20Q (20 m², beds: Queen).
+
+**Is there a kitchen or a washing machine?**
+In the building: Coin Laundry.
+
+**Is there a gym?**
+Yes: Gym.
+
+**Is breakfast available?**
+Yes: Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk.
+
+**How does check-in work?**
+Check in online from anywhere before arrival, then go straight to the room with a door code.
+
+**Why book direct rather than through a travel site?**
+Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically (in Kyoto, a free nitro tea at KRFT COFFEE), and you can pay now or at the hotel.
+
+**Can I cancel for free?**
+Flexible rate: Free cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged. Committed rate (non-refundable): This rate is discounted and cannot be refunded if you cancel.
 
 # Policies
 

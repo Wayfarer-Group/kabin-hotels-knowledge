@@ -255,6 +255,56 @@ def price_section(sample, price_range):
     return '\n'.join(lines), summary
 
 
+def common_questions(details, mine, groups, policies, services):
+    """Questions guests ask an assistant, answered in one or two sentences from facts already on the page.
+
+    Each answer only states what the data shows, so a missing fact drops its question rather than
+    turning into a guess. Cancellation repeats the hotel's own policy wording.
+    """
+    name = details['name']
+    amenities = [n for names in groups.values() for n in names]
+    qa = []
+    station, hub = mine.get('station'), mine.get('hub')
+    if station or hub:
+        parts = []
+        if station:
+            parts.append(f'{name} is {station["walk_minutes"]} minutes on foot from {station["name"]}')
+        if hub:
+            parts.append(f'about {hub["taxi_minutes"]} minutes by taxi from {hub["name"]}')
+        qa.append(('How do I get there?', ', and '.join(parts) + '.'))
+    rooms = [r for r in details['rooms'] if r.get('capacity')]
+    if rooms:
+        largest = max(rooms, key=lambda r: (r['capacity'], r.get('size_sqm') or 0))
+        facts = ', '.join(f for f in (f'{largest["size_sqm"]} m²' if largest.get('size_sqm') else None,
+                                      f'beds: {largest["bed_type"]}' if largest.get('bed_type') else None) if f)
+        qa.append(('How many people can share a room?',
+                   f'Up to {largest["capacity"]} guests, in the {largest["name"]}' + (f' ({facts}).' if facts else '.')))
+    where = {'room': 'In the room', 'building': 'In the building', 'nearby': 'Nearby', 'request': 'On request'}
+    found = [(where[group], [n for n in names if n in ('Kitchenette', 'Stove', 'Cookware', 'Microwave')
+                             or 'Wash' in n or 'Laundry' in n]) for group, names in groups.items()]
+    found = [f'{label}: {", ".join(names)}.' for label, names in found if names]
+    if found:
+        qa.append(('Is there a kitchen or a washing machine?', ' '.join(found)))
+    for label, word in (('Is there a gym?', 'Gym'), ('Is breakfast available?', 'Breakfast')):
+        found = [n for n in amenities if n.startswith(word)]
+        if found:
+            qa.append((label, 'Yes: ' + '; '.join(found) + '.'))
+    qa.append(('How does check-in work?', services['check_in']['summary']))
+    booking = services['booking']['summary']
+    if details['city'] != 'Kyoto':
+        booking = re.sub(r' \(in Kyoto[^)]*\)', '', booking)
+    qa.append(('Why book direct rather than through a travel site?', booking))
+    cancellation = policies.get('Cancellation')
+    if cancellation:
+        flexible = re.search(r'Flexible rate:\s*(.+)', cancellation)
+        committed = re.search(r'Committed rate[^:]*:\s*(.+)', cancellation)
+        answer = ' '.join(f'{label} {m.group(1).strip()}' for label, m in
+                          (('Flexible rate:', flexible), ('Committed rate (non-refundable):', committed)) if m)
+        if answer:
+            qa.append(('Can I cancel for free?', answer))
+    return '\n\n'.join(f'**{question}**\n{answer}' for question, answer in qa)
+
+
 def concept(hotel_id, details, web, generated_at, curated):
     page = SITE + hotel_page_path(details['brand'], details['name'])
     web_path = hotel_page_path(details['brand'], details['name']).replace('/hotel/', '/hotels/', 1)
@@ -388,6 +438,7 @@ def concept(hotel_id, details, web, generated_at, curated):
             lines.append(f'- **Booking.com:** {reviews["booking"]["score"]} out of 10 from '
                          f'{reviews["booking"]["count"]:,} reviews')
         sections.append(f'# Guest reviews\n\nAs checked on {reviews["checked"]}.\n\n' + '\n'.join(lines))
+    sections.append('# Common questions\n\n' + common_questions(details, mine, groups, policies, services))
     shown = [(name, text) for name, text in policies.items() if name != 'Check-in and check-out']
     if shown:
         sections.append('# Policies\n\n' + '\n\n'.join(f'## {name}\n\n{paragraphs(text)}' for name, text in shown))

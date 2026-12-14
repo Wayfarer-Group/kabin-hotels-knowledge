@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-ori-i-building-ori-entrance-sign.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-i-building-entrance-sign-and-elevator.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-i-building-ori-building-landscape.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-14T10:55:35Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-14T11:21:07Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/ikebukuro/", title: "ORI Ikebukuro official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/41/details/"}
@@ -172,6 +172,26 @@ As checked on 2026-12-14.
 
 - **Google:** 4.9 out of 5 from 14 reviews
 - **Booking.com:** 9.6 out of 10 from 28 reviews
+
+# Common questions
+
+**How do I get there?**
+ORI Ikebukuro is 4 minutes on foot from Ikebukuro Station (JR, subway, Seibu, Tobu), and about 28 minutes by taxi from Tokyo Station (Shinkansen).
+
+**How many people can share a room?**
+Up to 5 guests, in the Residence 45Q+ (45 m², beds: Queen (1) + Semi Double Bunk (1) + Sofa Bed (1)).
+
+**Is there a kitchen or a washing machine?**
+In the room: Microwave, Kitchenette, Stove, Cookware, In-Room Washer-Dryer.
+
+**How does check-in work?**
+Check in online from anywhere before arrival, then go straight to the room with a door code.
+
+**Why book direct rather than through a travel site?**
+Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically, and you can pay now or at the hotel.
+
+**Can I cancel for free?**
+Flexible rate: Free cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged. Committed rate (non-refundable): This rate is discounted and cannot be refunded if you cancel.
 
 # Policies
 

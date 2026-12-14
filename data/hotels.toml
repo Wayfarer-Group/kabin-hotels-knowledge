@@ -63,13 +63,13 @@ hub = {name = "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", tax
 
 [hotels.27]  # KABIN Kyoto, Kyoto
 best_for = ["couples", "remote-work", "nightlife", "on-site-bar", "fitness"]
-keywords = ["Kawaramachi", "downtown Kyoto", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
+keywords = ["Kawaramachi", "downtown Kyoto", "near Gion", "Shinkyogoku", "Teramachi", "Kamo River", "KRFT bar", "breakfast", "24-hour reception", "king bed"]
 station = {name = "Kyoto-Kawaramachi Station (Hankyu)", walk_minutes = 6, replaces_nearest = true}
 hub = {name = "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", taxi_minutes = 9, km = 2.0}
 
 [hotels.26]  # KABIN Koji, Kyoto
 best_for = ["solo", "couples", "remote-work", "budget", "fitness"]
-keywords = ["Kawaramachi", "downtown Kyoto", "lounge", "Koji Studio", "event space", "queen bed", "king bed"]
+keywords = ["Kawaramachi", "downtown Kyoto", "near Gion", "lounge", "Koji Studio", "shared kitchen", "event space", "queen bed", "king bed"]
 station = {name = "Kyoto-Kawaramachi Station (Hankyu)", walk_minutes = 6, replaces_nearest = true}
 hub = {name = "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", taxi_minutes = 10, km = 2.1}
 
@@ -87,7 +87,7 @@ hub = {name = "Shin-Osaka Station (Shinkansen)", taxi_minutes = 18, km = 6.7}
 
 [hotels.28]  # KABIN Taka, Kyoto
 best_for = ["couples", "remote-work", "fitness", "nightlife"]
-keywords = ["Kawaramachi", "downtown Kyoto", "gym", "workspace", "coin laundry", "king bed", "kitchenette room"]
+keywords = ["Kawaramachi", "downtown Kyoto", "near Gion", "gym", "workspace", "coin laundry", "king bed", "kitchenette room"]
 station = {name = "Kyoto-Kawaramachi Station (Hankyu)", walk_minutes = 6, replaces_nearest = true}
 hub = {name = "Kyoto Station (Shinkansen; Haruka trains to Kansai Airport)", taxi_minutes = 12, km = 2.5}
 
@@ -126,6 +126,6 @@ at = "KABIN Kyoto"
 walk_minutes = {26 = 1, 29 = 4, 28 = 2, 38 = 4}
 
 [[shared]]
-amenity = "Koji Studio (event space)"
+amenity = "Koji Studio (shared kitchen and workspace, bookable for events)"
 at = "KABIN Koji"
 walk_minutes = {27 = 1, 29 = 3, 28 = 2}

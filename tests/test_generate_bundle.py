@@ -312,6 +312,18 @@ class TestBuild(unittest.TestCase):
         self.assertNotEqual(again['kabin/index.md'], self.files['kabin/index.md'])
         self.assertEqual(again['log.md'], self.files['log.md'])
 
+    def test_shared_facilities_named_with_walk(self):
+        koji, taka = self.files['kabin/koji.md'], self.files['kabin/taka.md']
+        self.assertIn('- Gym at KABIN Taka, a 2-minute walk\n', koji)
+        self.assertIn('- Breakfast (GRZE) at KABIN Kyoto, a 1-minute walk\n', koji)
+        self.assertNotIn('\n- Gym\n', koji)                       # kabin-api's bare name is replaced
+        self.assertNotIn('Gym at', taka)                             # the gym is on site at Taka
+        self.assertIn('**Major station:** Kyoto Station, a 27-minute walk (2.2 km)', koji)
+
+    def test_extras_by_city(self):
+        self.assertIn('Kimono rental', self.files['kabin/koji.md'])
+        self.assertNotIn('Kimono rental', self.files['ori/ikebukuro.md'])
+
     def test_optional_fields_absent(self):
         details = fixture_get('/hotels/26/details/')
         details['rooms'][0].update(size_sqm=None, capacity=None, bed_type=None)
@@ -321,7 +333,7 @@ class TestBuild(unittest.TestCase):
             '/hotels/kabin/koji/': {'landmark': '', 'reception_schedule': None, 'areas': [], 'amenities': [],
                                     'reservation_amenities': {'other': [], 'on_request': []}, 'policy': [],
                                     'reservation_products': []},
-        }), {}, NOW)
+        }), {}, NOW, curated={**CURATED, 'shared': []})
         front, body = split(files['kabin/koji.md'])
         self.assertNotIn('images', front)
         for absent in ('Nearest station', 'Reception', '# On request', '# Amenities', '# Shared', '# Neighborhood'):

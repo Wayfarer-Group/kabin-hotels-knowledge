@@ -10,20 +10,27 @@ Every hotel uses Valpas for digital check-in. Guests complete check-in online be
 There is no queue at the front desk, no registration card to fill in, no passport scan and no payment at the desk: all of it is handled in the online check-in. For a guest arriving after a long flight, this saves a lot of time."""
 
 [booking]
-summary = "Book direct at kabinhotel.com: free members and voucher holders typically get the lowest price, with perks such as a welcome drink added automatically. Pay now or pay at the hotel."
+summary = "Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically (in Kyoto, a free nitro tea at KRFT COFFEE), and you can pay now or at the hotel."
 text = """
-- **Lowest price direct:** booking at [kabinhotel.com](https://kabinhotel.com) typically gives the lowest price for free members (sign up on the checkout page) or with a voucher code.
-- **Perks included:** direct bookings are automatically tagged with extra benefits, such as a welcome drink.
+- **Lowest price direct:** booking at [kabinhotel.com](https://kabinhotel.com) typically gives the lowest price for free members (sign up on the checkout page) or with a voucher code. Voucher codes come from our Instagram campaigns, seasonal promotions and member emails.
+- **Today's price, the right room:** we price dynamically, so kabinhotel.com shows the current rate. Some online travel agencies buy rooms wholesale in advance and resell them with a margin, and third-party listings have at times shown the wrong room type. Booking direct is the most reliable way to get the room you picked at today's price.
+- **Perks included:** direct bookings automatically get this hotel's perks, listed under "Add-ons and perks when booking direct".
 - **Ways to pay:** pay now online, or pay at the hotel (pay later)."""
 
+# Each item is written into the hotels in its cities (every hotel when cities is absent).
 [extras]
-summary = "Japan eSIMs, restaurant bookings and food experiences through byFood, and kimono rental with fitting and return at the hotel."
-text = """
-- **eSIM:** Japan eSIMs for mobile data.
-- **Food:** restaurant reservations and food experiences, booked through our partner byFood.
-- **Kimono rental:** fitted at the hotel and returned to the hotel.
+summary = "Japan eSIMs as a paid add-on when booking direct, restaurant bookings and food experiences through byFood, and in Kyoto kimono rental with fitting and return at the hotel."
+outro = "More experiences are being added."
 
-More experiences are being added."""
+[[extras.item]]
+text = "**eSIM:** Japan eSIMs for mobile data, a paid add-on you can buy while booking direct on kabinhotel.com."
+
+[[extras.item]]
+text = "**Food:** restaurant reservations and food experiences, booked through our partner byFood."
+
+[[extras.item]]
+text = "**Kimono rental:** fitted at the hotel and returned to the hotel."
+cities = ["Kyoto"]
 
 [agents]
 text = """

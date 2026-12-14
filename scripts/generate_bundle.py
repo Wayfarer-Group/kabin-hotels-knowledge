@@ -115,6 +115,10 @@ def load_curated(data=DATA, prices=None):
             sys.exit(f'amenities.toml: {item["name"]} is in unknown group {item["group"]}.')
         for alias in item['aliases']:
             aliases[alias.casefold()] = item
+    names = {item['name'] for item in amenities['amenity']}
+    for shared in hotels.get('shared', []):
+        if shared['amenity'] not in names:
+            sys.exit(f'hotels.toml: shared facility {shared["amenity"]} is not an amenity name in amenities.toml.')
     for hotel_id, hotel in hotels.get('hotels', {}).items():
         unknown = [u for u in hotel.get('best_for', []) if u not in hotels['use_cases']]
         if unknown:
@@ -125,6 +129,7 @@ def load_curated(data=DATA, prices=None):
         'aliases': aliases,
         'use_cases': hotels['use_cases'],
         'hotels': hotels.get('hotels', {}),
+        'shared': hotels.get('shared', []),
         'reviews': toml('reviews.toml').get('hotels', {}),
         'prices': json.loads(prices_path.read_text(encoding='utf-8')).get('hotels', {}) if prices_path.exists() else {},
     }
@@ -179,6 +184,26 @@ def amenity_groups(web, policies, aliases, groups):
             out[group].append(name)
     order = {item['name']: item['order'] for item in aliases.values()}
     return {group: sorted(names, key=lambda n: order.get(n, len(order))) for group, names in out.items() if names}
+
+
+def shared_facilities(groups, hotel_id, shared, order):
+    """Name the sister hotel and the walk for each facility in hotels.toml's [[shared]] this hotel's guests use."""
+    out = {group: list(names) for group, names in groups.items()}
+    for item in shared:
+        minutes = item['walk_minutes'].get(str(hotel_id))
+        if minutes is None or any(item['amenity'] in out.get(g, []) for g in ('room', 'building')):
+            continue
+        for group in ('nearby', 'request'):
+            if item['amenity'] in out.get(group, []):
+                out[group].remove(item['amenity'])
+        out.setdefault('nearby', []).append(f'{item.get("label", item["amenity"])} at {item["at"]}, '
+                                            f'a {minutes}-minute walk')
+    return {group: out[group] for group in order if out.get(group)}
+
+
+def extras_text(extras, city):
+    items = [f'- {item["text"]}' for item in extras['item'] if city in item.get('cities', [city])]
+    return '\n'.join(items) + ('\n\n' + extras['outro'] if extras.get('outro') else '')
 
 
 def price_section(sample, price_range):
@@ -239,7 +264,8 @@ def concept(hotel_id, details, web, generated_at, curated):
     mine = curated['hotels'].get(str(hotel_id), {})
     reviews = curated['reviews'].get(str(hotel_id))
     policies = {p['name']: p['content'] for p in web.get('policy') or [] if p.get('content')}
-    groups = amenity_groups(web, policies, curated['aliases'], curated['groups'])
+    groups = shared_facilities(amenity_groups(web, policies, curated['aliases'], curated['groups']),
+                               hotel_id, curated['shared'], curated['groups'])
     prices, price_summary = price_section(curated['prices'].get(str(hotel_id)), details.get('price_range'))
     best_for = [curated['use_cases'][u] for u in mine.get('best_for', [])]
 
@@ -256,6 +282,8 @@ def concept(hotel_id, details, web, generated_at, curated):
         front.append(f'keywords: {q(mine["keywords"])}')
     if mine.get('best_for'):
         front.append(f'best_for: {q(mine["best_for"])}')
+    if mine.get('major_station'):
+        front.append(f'major_station: {q(mine["major_station"])}')
     front += [
         f'latitude: {details["latitude"]}',
         f'longitude: {details["longitude"]}',
@@ -294,6 +322,9 @@ def concept(hotel_id, details, web, generated_at, curated):
     location = [f'- **Address:** {address(details)}']
     if landmark:
         location.append(f'- **Nearest station:** {landmark}')
+    major = mine.get('major_station')
+    if major:
+        location.append(f'- **Major station:** {major["name"]}, a {major["walk_minutes"]}-minute walk ({major["km"]} km)')
     location += [f'- **Coordinates:** {details["latitude"]}, {details["longitude"]}', f'- **Map:** {details["maps_url"]}']
 
     stay = [f'- **Check-in:** from {details["checkin_time"]}, online with {services["check_in"]["name"]}',
@@ -344,7 +375,7 @@ def concept(hotel_id, details, web, generated_at, curated):
         products.append(f'- **{name}** ({cost}): {one_line(product.get("description"))}')
     if products:
         sections.append('# Add-ons and perks when booking direct\n\n' + '\n'.join(products))
-    sections.append('# Guest extras\n\n' + block(services['extras']['text']))
+    sections.append('# Guest extras\n\n' + extras_text(services['extras'], details['city']))
     if reviews:
         lines = []
         if reviews.get('google'):

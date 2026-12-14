@@ -17,8 +17,8 @@ Each concept's `generated.at` is when its content last changed. Room types, pric
 # At every hotel
 
 - **Check-in:** Valpas digital check-in. Check in online from anywhere before arrival, then go straight to the room with a door code.
-- **Booking:** Book direct at kabinhotel.com: free members and voucher holders typically get the lowest price, with perks such as a welcome drink added automatically. Pay now or pay at the hotel.
-- **Extras:** Japan eSIMs, restaurant bookings and food experiences through byFood, and kimono rental with fitting and return at the hotel.
+- **Booking:** Book direct at kabinhotel.com for today's price and the exact room you choose: free members and voucher holders typically get the lowest price, perks are added automatically (in Kyoto, a free nitro tea at KRFT COFFEE), and you can pay now or at the hotel.
+- **Extras:** Japan eSIMs as a paid add-on when booking direct, restaurant bookings and food experiences through byFood, and in Kyoto kimono rental with fitting and return at the hotel.
 
 # Find a hotel by use case
 
@@ -128,8 +128,10 @@ Each concept's `generated.at` is when its content last changed. Room types, pric
 * [KABIN Gion](kabin/gion.md) - Kyoto
 * [KABIN Kyoto](kabin/kyoto.md) - Kyoto
 
-## Gym
+## Gym in the hotel or a short walk away
 
+* [KABIN Kyoto](kabin/kyoto.md) - Kyoto
+* [KABIN Koji](kabin/koji.md) - Kyoto
 * [KABIN Machi](kabin/machi.md) - Kyoto
 * [KABIN Taka](kabin/taka.md) - Kyoto
 
@@ -151,7 +153,7 @@ Our flagship brand for experience-driven travelers. Boutique hotels with real pe
 * [KABIN Gion](kabin/gion.md) - Kyoto. Kabin Gion is located in the center of the city, that's where many famous Kyoto temples are, perfect if you have a family or a large crew. Keywords: Gion, Minamiza, Kawaramachi, Yasaka Shrine, Kamo River, tiki bar, family room, rooms for 4 to 5.
 * [KABIN Kyoto](kabin/kyoto.md) - Kyoto. Kabin Kyoto has something for everyone. Keywords: Kawaramachi, downtown Kyoto, Shinkyogoku, Teramachi, Kamo River, KRFT bar, breakfast, 24-hour reception, king bed.
 * [KABIN Koji](kabin/koji.md) - Kyoto. Kabin Koji is a short walk from downtown Kyoto. Keywords: Kawaramachi, downtown Kyoto, lounge, Koji Studio, event space, queen bed, king bed.
-* [KABIN Machi](kabin/machi.md) - Kyoto. Kabin Machi is the spot closest to downtown Kyoto and the station. Keywords: Kawaramachi Station, 3 minutes from the station, local food market, garden lounge, gym, queen bed.
+* [KABIN Machi](kabin/machi.md) - Kyoto. Kabin Machi is the spot closest to downtown Kyoto and the station. Keywords: Kawaramachi Station, 3 minutes from the station, local food market, garden lounge, queen bed.
 * [KABIN Shiro, Regale Collection](kabin/shiro.md) - Osaka. Kabin Shiro is a central Osaka stay, minus the crowds: as connected as Dotonbori, but quieter. Keywords: Osaka Castle, Temmabashi, Tanimachi, apartment hotel, kitchenette, washing machine, rooms for up to 8, Kyoto and Nara day trips, Okawa River.
 * [KABIN Taka](kabin/taka.md) - Kyoto. Kabin Taka is in central Kyoto, right where the action is. Keywords: Kawaramachi, downtown Kyoto, gym, workspace, coin laundry, king bed, kitchenette room.
 
@@ -159,8 +161,8 @@ Our flagship brand for experience-driven travelers. Boutique hotels with real pe
 
 Apartment-style hospitality for families, groups, and longer stays. Some of the largest rooms in the area — with kitchens, laundry, and real space to spread out. The sweet spot between a hotel and an Airbnb, with none of the drawbacks of either.
 
-* [ORI Ikebukuro](ori/ikebukuro.md) - Tokyo. ORI Ikebukuro is made for travelers who need space. Keywords: Ikebukuro, Ikebukuro Station, Sunshine City, Otome Road, Shinjuku, apartment hotel Tokyo, washer-dryer, kitchenette, one room per floor, floor-to-ceiling windows.
-* [ORI Nipponbashi](ori/nipponbashi.md) - Osaka. ORI Nipponbashi is where you can live it up with your crew in Osaka. Keywords: Nipponbashi, Den Den Town, Namba, Dotonbori, Ninja Suite, room for 7, apartment hotel Osaka, kitchen, washing machine.
+* [ORI Ikebukuro](ori/ikebukuro.md) - Tokyo. ORI Ikebukuro is made for travelers who need space. Keywords: Ikebukuro, Ikebukuro Station, Sunshine City, Otome Road, Shinjuku, apartment-style hotel, washer-dryer, kitchenette, one room per floor, floor-to-ceiling windows.
+* [ORI Nipponbashi](ori/nipponbashi.md) - Osaka. ORI Nipponbashi is where you can live it up with your crew in Osaka. Keywords: Nipponbashi, Den Den Town, Namba, Dotonbori, Ninja Suite, room for 7, apartment-style hotel Osaka, kitchen, washing machine.
 * [ORI Rokkaku](ori/rokkaku.md) - Kyoto. Low key neighborhood very close to the popular Nijo Castle, ORI Rokkaku is a quieter space to chill with your friends and family. Keywords: Nijo Castle, Shijo Omiya, Horikawa, apartment hotel Kyoto, kitchenette, terrace, tatami, flower arrangement.
 
 # Notes

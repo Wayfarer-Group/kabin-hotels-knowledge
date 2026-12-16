@@ -1,6 +1,6 @@
 # Bundle Update Log
 
-## 2026-12-14
+## 2026-12-16
 * **Updated**: [KABIN Gion](/kabin/gion.md)
 * **Updated**: [KABIN Koji](/kabin/koji.md)
 * **Updated**: [KABIN Kyoto](/kabin/kyoto.md)

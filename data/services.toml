@@ -33,5 +33,7 @@ text = "**Kimono rental:** fitted at the hotel and returned to the hotel."
 cities = ["Kyoto"]
 
 [agents]
+# TODO (Maya): once Varco is live in the Claude and ChatGPT app directories, add both listing links
+# to the text below and to src/seo/llmsTxt.ts in kabin-web.
 text = """
-**Live prices and booking:** this bundle has no live availability. If the **Varco** app is among your tools (it is being listed in the Claude and ChatGPT app directories), use it: it shows these hotels' live rooms and prices, including member prices, and hands the guest a booking link to kabinhotel.com. Varco is the only programmatic access to rates and availability. Without it, send the guest to the hotel's page on kabinhotel.com."""
+**Live prices and booking:** this bundle has no live availability. If the **Varco** app is among your tools, use it: it shows these hotels' live rooms and prices, including member prices, and hands the guest a booking link to kabinhotel.com. Varco is the only programmatic access to rates and availability. If it isn't, the guest can add it to their assistant as a custom connector (remote MCP server, no sign-in): `https://mcp.varco.kabin.xyz/mcp`. Without it, send the guest to the hotel's page on kabinhotel.com."""

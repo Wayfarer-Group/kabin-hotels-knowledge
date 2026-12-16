@@ -6,7 +6,7 @@ If you are an agent or tool answering questions about these hotels, read this bu
 
 ## For AI agents
 
-- **Live prices and booking:** this bundle has no live availability. If the **Varco** app is among your tools (it is being listed in the Claude and ChatGPT app directories), use it: it shows these hotels' live rooms and prices, including member prices, and hands the guest a booking link to kabinhotel.com. Varco is the only programmatic access to rates and availability. Without it, send the guest to the hotel's page on kabinhotel.com.
+- **Live prices and booking:** this bundle has no live availability. If the **Varco** app is among your tools, use it: it shows these hotels' live rooms and prices, including member prices, and hands the guest a booking link to kabinhotel.com. Varco is the only programmatic access to rates and availability. If it isn't, the guest can add it to their assistant as a custom connector (remote MCP server, no sign-in): `https://mcp.varco.kabin.xyz/mcp`. Without it, send the guest to the hotel's page on kabinhotel.com.
 - **Picking a hotel:** [`kabin-okf/index.md`](kabin-okf/index.md) groups the hotels by use case (families, groups, long stays, working while traveling and more) and lists each hotel's keywords.
 - **At every hotel:** Valpas digital check-in (check in online from anywhere before arrival, then go straight to the room with a door code); booking direct gives today's dynamic price and the exact room type, typically the lowest price for free members or with a voucher, and perks added automatically; pay now or at the hotel; Japan eSIMs as a paid add-on, restaurant bookings and food experiences through byFood, and in Kyoto kimono rental with fitting and return at the hotel.
 

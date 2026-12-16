@@ -23,12 +23,91 @@
   }
  ],
  "reservation_amenities": {
-  "other": [
+  "goody": [],
+  "amenity": [
    {
-    "name": "KRFT Bar & Coffee"
+    "id": 19,
+    "hotel_id": 28,
+    "name": "Wi-Fi",
+    "description": "At Kabin, internetislife (hint: internetislife)",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/wifi.jpeg",
+    "location_url": "https://maps.app.goo.gl/QKWLTY7BMyro6vrV6",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-taka.png",
+    "category": "amenity",
+    "ordering": 0,
+    "created": "2023-10-03 08:25:16",
+    "web": true,
+    "mobile": true
    },
    {
-    "name": "Koji Studio"
+    "id": 78,
+    "hotel_id": 28,
+    "name": "Personal AC Unit",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/isaac-matthew-qwn8x3d1k3i-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/QKWLTY7BMyro6vrV6",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-taka.png",
+    "category": "amenity",
+    "ordering": 9,
+    "created": "2023-12-14 05:17:43",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 79,
+    "hotel_id": 28,
+    "name": "Electric Kettle",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/paul-esch-laurent-tvevhhwcfhm-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/QKWLTY7BMyro6vrV6",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-taka.png",
+    "category": "amenity",
+    "ordering": 10,
+    "created": "2023-12-14 05:18:07",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 80,
+    "hotel_id": 28,
+    "name": "Toiletries",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/remastered-amenities.jpeg",
+    "location_url": "https://maps.app.goo.gl/QKWLTY7BMyro6vrV6",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-taka.png",
+    "category": "amenity",
+    "ordering": 11,
+    "created": "2023-12-14 05:18:26",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 81,
+    "hotel_id": 28,
+    "name": "Refrigerator",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/latrach-med-jamil-eb6hmehglky-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/QKWLTY7BMyro6vrV6",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-taka.png",
+    "category": "amenity",
+    "ordering": 12,
+    "created": "2023-12-14 05:18:46",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 82,
+    "hotel_id": 28,
+    "name": "Safe",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/nicolas-hippert-j4etn9gqhzi-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/QKWLTY7BMyro6vrV6",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-taka.png",
+    "category": "amenity",
+    "ordering": 13,
+    "created": "2023-12-14 05:19:06",
+    "web": true,
+    "mobile": true
    }
   ],
   "on_request": [
@@ -44,6 +123,92 @@
    {
     "name": "Cooking Set"
    }
+  ],
+  "other": [
+   {
+    "name": "KRFT Bar & Coffee"
+   },
+   {
+    "name": "Koji Studio"
+   }
   ]
- }
+ },
+ "policy": [
+  {
+   "name": "Check-in and check-out",
+   "content": "Check-in is from 3:00pm and check-out is by 11:00am."
+  },
+  {
+   "name": "Cancellation",
+   "content": "Flexible rate:\nFree cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged.\n\nCommitted rate (non-refundable):\nThis rate is discounted and cannot be refunded if you cancel.\n\nBookings through other websites:\nBookings made through a travel agency or booking site follow that site's cancellation policy. Please check with the site you booked through."
+  },
+  {
+   "name": "Children",
+   "content": "Children of all ages are welcome. Children under 4 stay free of charge.\n\nThe number of guests in a room may not exceed the legal maximum."
+  },
+  {
+   "name": "Smoking",
+   "content": "Smoking is only allowed in the smoking room on the 1st floor.\n\nIf you smoke (including e-cigarettes) in your room or in the hallways, a cleaning fee of at least ¥30,000 will be charged."
+  },
+  {
+   "name": "Cleaning",
+   "content": "Stays of 4 nights or more include one free mid-stay cleaning, plus one more for every additional 3 nights. Extra cleaning is available for a fee.\n\nFresh towels are available free of charge on every floor and in the lobby."
+  },
+  {
+   "name": "Laundry",
+   "content": "Coin-operated washing machines are on floors 3–5 and can be used by all guests."
+  },
+  {
+   "name": "Items to borrow",
+   "content": "Humidifiers, chargers, baby cots and other items can be borrowed from reception based on availability."
+  },
+  {
+   "name": "Large items left behind",
+   "content": "If large items such as broken suitcases or backpacks are left in the room after check-out, a disposal fee will be charged."
+  }
+ ],
+ "reservation_products": [
+  {
+   "id": 274,
+   "name": "Early Check-In",
+   "description": "Arriving early? We can arrange for an early check-in so you can quickly freshen up and explore the city! You can check-in starting from 1 pm.\r\n*Subject to availability",
+   "instructions": "After confirmation, early check-in starts from 1:00 pm.",
+   "charging_rule": "Once",
+   "purchase_rule": "OncePerRoom",
+   "unit": "Room",
+   "image_url": "https://du9oqmc7krhwc.cloudfront.net/products/0e9254fa785c11ee9231657f489d69bc.jpeg",
+   "approval": true,
+   "price": "1500.00",
+   "price_currency": "JPY",
+   "is_breakfast": false
+  },
+  {
+   "id": 276,
+   "name": "Late Check Out",
+   "description": "Want to sleep in? We offer a special rate for a late check out until 1 pm. \r\n*Subject to availability",
+   "instructions": "Wait for our confirmation and then the room is yours until 1:00 pm.",
+   "charging_rule": "Once",
+   "purchase_rule": "OncePerRoom",
+   "unit": "Room",
+   "image_url": "https://du9oqmc7krhwc.cloudfront.net/products/191f24ac785c11ee9231657f489d69bc.jpeg",
+   "approval": true,
+   "price": "3000.00",
+   "price_currency": "JPY",
+   "is_breakfast": false
+  },
+  {
+   "id": 658,
+   "name": "Free glass of nitro tea at KRFT COFFEE",
+   "description": "All travelers who book a Kyoto stay through Kabin’s website receive one free glass of nitro-brewed Japanese tea at KRFT COFFEE, inside Kabin Kyoto*.\nThis benefit is available to all Kabin travelers in Kyoto, regardless of which of our hotels you’re staying at.",
+   "instructions": "",
+   "charging_rule": "Once",
+   "purchase_rule": "PerNonInfantGuestPerStay",
+   "unit": "glass",
+   "image_url": null,
+   "approval": false,
+   "price": "0.00",
+   "price_currency": "JPY",
+   "is_breakfast": false
+  }
+ ]
 }

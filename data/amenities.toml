@@ -1,0 +1,262 @@
+# One name per amenity across every hotel. kabin-api spells the same thing several ways ("Wi-fi", "Wi-Fi",
+# "Connect to Wi-Fi", "Free Wi-Fi") and files it under different lists. Each entry gives the name the bundle
+# prints, the group it belongs to, and the kabin-api spellings it replaces.
+#
+# Groups: room (in every room or the hotel's rooms), building (on site), nearby (a sister hotel's facility
+# guests can use), request (ask the front desk). An amenity kabin-api lists both on site and on request is
+# printed on site only. A name that is not listed here passes through unchanged, in the group kabin-api
+# gave it: add it here when it shows up.
+#
+# drop = true: not printed as an amenity because the bundle says it elsewhere (check-in has its own section).
+
+[groups]
+room = "In the room"
+building = "At the hotel"
+nearby = "Shared facilities at nearby sister hotels"
+request = "On request"
+
+[[amenity]]
+name = "Free Wi-Fi"
+group = "room"
+aliases = ["Wi-fi", "Wi-Fi", "Connect to Wi-Fi", "Free Wi-Fi"]
+
+[[amenity]]
+name = "Air Conditioning"
+group = "room"
+aliases = ["Personal AC Unit", "Air Conditioning"]
+
+[[amenity]]
+name = "Heating"
+group = "room"
+aliases = ["Heating"]
+
+[[amenity]]
+name = "Toiletries"
+group = "room"
+aliases = ["Toiletries", "Eco-Refillable Toiletries"]
+
+[[amenity]]
+name = "Hair Dryer"
+group = "room"
+aliases = ["Hair Dryer"]
+
+[[amenity]]
+name = "Electric Kettle"
+group = "room"
+aliases = ["Electric Kettle"]
+
+[[amenity]]
+name = "Refrigerator"
+group = "room"
+aliases = ["Refrigerator"]
+
+[[amenity]]
+name = "Microwave"
+group = "room"
+aliases = ["Microwave"]
+
+[[amenity]]
+name = "Kitchenette"
+group = "room"
+aliases = ["Kitchenette"]
+
+[[amenity]]
+name = "Stove"
+group = "room"
+aliases = ["Stove", "2-Burner Stove"]
+
+[[amenity]]
+name = "Cookware"
+group = "room"
+aliases = ["Cookware", "Cooking Set"]
+
+[[amenity]]
+name = "Dishes & Utensils"
+group = "room"
+aliases = ["Dishes & Utensils"]
+
+[[amenity]]
+name = "Dining Table"
+group = "room"
+aliases = ["Table & Seating"]
+
+[[amenity]]
+name = "In-Room Washer-Dryer"
+group = "room"
+aliases = ["In-Unit Washer-Dryer"]
+
+[[amenity]]
+name = "In-Room Washing Machine"
+group = "room"
+aliases = ["Washing Machine"]
+
+[[amenity]]
+name = "Smart TV"
+group = "room"
+aliases = ["Smart TV"]
+
+[[amenity]]
+name = "Smart Toilet"
+group = "room"
+aliases = ["Smart Toilet"]
+
+[[amenity]]
+name = "Rainfall Shower"
+group = "room"
+aliases = ["Rainfall Shower"]
+
+[[amenity]]
+name = "Western Beds"
+group = "room"
+aliases = ["Western Beds"]
+
+[[amenity]]
+name = "Sofa Bed"
+group = "room"
+aliases = ["Sofa Bed"]
+
+[[amenity]]
+name = "Clothing Rack"
+group = "room"
+aliases = ["Clothing Rack"]
+
+[[amenity]]
+name = "Full-Length Mirror"
+group = "room"
+aliases = ["Full-Body Mirror"]
+
+[[amenity]]
+name = "Blackout Curtains"
+group = "room"
+aliases = ["Blackout Curtains"]
+
+[[amenity]]
+name = "Automated Curtains"
+group = "room"
+aliases = ["Automated Curtains"]
+
+[[amenity]]
+name = "Floor-to-Ceiling Windows"
+group = "room"
+aliases = ["Floor-To-Ceiling Windows"]
+
+[[amenity]]
+name = "City View"
+group = "room"
+aliases = ["City View"]
+
+[[amenity]]
+name = "Safe"
+group = "room"
+aliases = ["Safe"]
+
+[[amenity]]
+name = "Apartment-Style Rooms"
+group = "building"
+aliases = ["Apartment-Style Rooms"]
+
+[[amenity]]
+name = "One Room per Floor"
+group = "building"
+aliases = ["One Room per Floor"]
+
+[[amenity]]
+name = "No Adjoining Rooms"
+group = "building"
+aliases = ["No Adjoining Rooms"]
+
+[[amenity]]
+name = "Front Desk"
+group = "building"
+aliases = ["Front Desk Service", "Front-Desk Support"]
+
+[[amenity]]
+name = "Luggage Storage"
+group = "building"
+aliases = ["Luggage Storage"]
+
+[[amenity]]
+name = "Self-Service Luggage Storage"
+group = "building"
+aliases = ["Self-service Luggage Storage"]
+
+[[amenity]]
+name = "Coin Laundry"
+group = "building"
+aliases = ["Coin Laundry"]
+
+[[amenity]]
+name = "Guest Laundry Room"
+group = "building"
+aliases = ["Guest Laundry Room"]
+
+[[amenity]]
+name = "Workspace"
+group = "building"
+aliases = ["Workspace"]
+
+[[amenity]]
+name = "Gym"
+group = "building"
+aliases = ["Gym"]
+
+[[amenity]]
+name = "Breakfast"
+group = "building"
+aliases = ["Breakfast"]
+
+[[amenity]]
+name = "KRFT Bar & Coffee"
+group = "building"
+aliases = ["KRFT Bar & Coffee"]
+
+[[amenity]]
+name = "KRFT Tiki Bar"
+group = "building"
+aliases = ["KRFT Tiki"]
+
+[[amenity]]
+name = "Koji Studio (shared kitchen and workspace, bookable for events)"
+group = "building"
+aliases = ["Koji Studio"]
+
+[[amenity]]
+name = "Long-Stay Rates"
+group = "building"
+aliases = ["Long-Term Stay Rates"]
+
+[[amenity]]
+name = "Online Check-In"
+group = "building"
+aliases = ["Online Check-In"]
+drop = true
+
+[[amenity]]
+name = "Humidifier"
+group = "request"
+aliases = ["Humidifier"]
+
+[[amenity]]
+name = "Iron & Ironing Board"
+group = "request"
+aliases = ["Ironing Set", "Iron & Ironing Board"]
+
+[[amenity]]
+name = "Baby Cot"
+group = "request"
+aliases = ["Baby Bed"]
+
+[[amenity]]
+name = "Baby Bathtub"
+group = "request"
+aliases = ["Baby Bathtub"]
+
+[[amenity]]
+name = "Baby Chair"
+group = "request"
+aliases = ["Baby Chair"]
+
+[[amenity]]
+name = "Baby Dinnerware"
+group = "request"
+aliases = ["Baby Dinnerware"]

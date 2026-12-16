@@ -44,7 +44,359 @@
   }
  ],
  "reservation_amenities": {
-  "other": [],
+  "goody": [],
+  "amenity": [
+   {
+    "id": 206,
+    "hotel_id": 41,
+    "name": "No Adjoining Rooms",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/dscf4555.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 1,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 207,
+    "hotel_id": 41,
+    "name": "Floor-To-Ceiling Windows",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/photo-1702724755376-fbefbedf4fd0.png",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 2,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 201,
+    "hotel_id": 41,
+    "name": "In-Unit Washer-Dryer",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/premium_photo-1664372899525-d99a419fd21a.avifs",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 3,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 202,
+    "hotel_id": 41,
+    "name": "2-Burner Stove",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/premium_photo-1718735910395-94a28fbc9f6b.avifs",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 4,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 230,
+    "hotel_id": 41,
+    "name": "Microwave",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/gettyimages-1499450431-83fef6b.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 5,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 203,
+    "hotel_id": 41,
+    "name": "Refrigerator",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/latrach-med-jamil-eb6hmehglky-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 6,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 204,
+    "hotel_id": 41,
+    "name": "Electric Kettle",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/paul-esch-laurent-tvevhhwcfhm-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 7,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 208,
+    "hotel_id": 41,
+    "name": "Cookware",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/justus-menke-rspq9p2vtte-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 8,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 209,
+    "hotel_id": 41,
+    "name": "Dishes & Utensils",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/premium_photo-1714702846361-286897ba112a.avifs",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 9,
+    "created": "2026-06-23 04:39:51",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 205,
+    "hotel_id": 41,
+    "name": "Table & Seating",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/photo-1531576856932-f93f21defbc1.avifs",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 10,
+    "created": "2026-06-23 04:39:50",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 231,
+    "hotel_id": 41,
+    "name": "Smart TV",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/692da8e73c644d68250f129d_pure-digital-smart-tv-setup-southampton-1_kzolsq.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 11,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 232,
+    "hotel_id": 41,
+    "name": "City View",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/p-c-htuwx12p9ee-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 12,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 233,
+    "hotel_id": 41,
+    "name": "Automated Curtains",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/untitled-design.png",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 13,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 234,
+    "hotel_id": 41,
+    "name": "Blackout Curtains",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/huang-211-0hweo1kpzzw-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 14,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 235,
+    "hotel_id": 41,
+    "name": "Western Beds",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/bed.png",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 15,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 236,
+    "hotel_id": 41,
+    "name": "Sofa Bed",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/premium_photo-1664284793188-deed0532de3c.avifs",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 16,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 210,
+    "hotel_id": 41,
+    "name": "Smart Toilet",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/smart-toilet.png",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 18,
+    "created": "2026-06-23 04:39:51",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 211,
+    "hotel_id": 41,
+    "name": "Rainfall Shower",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/rainfall-shower.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 19,
+    "created": "2026-06-23 04:39:51",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 213,
+    "hotel_id": 41,
+    "name": "Hair Dryer",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/istockphoto-2276558394-612x612.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 20,
+    "created": "2026-06-23 04:39:51",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 214,
+    "hotel_id": 41,
+    "name": "Eco-Refillable Toiletries",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/remastered-amenities.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 21,
+    "created": "2026-06-23 04:39:51",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 215,
+    "hotel_id": 41,
+    "name": "Free Wi-Fi",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/wifi.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": null,
+    "category": "amenity",
+    "ordering": 25,
+    "created": "2026-06-23 04:39:51",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 240,
+    "hotel_id": 41,
+    "name": "Online Check-In",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/kabin-app-mockup-travel-hd-resized-copy.png",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 26,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 241,
+    "hotel_id": 41,
+    "name": "Long-Term Stay Rates",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/photo-1700004058880-f3d97630c19a.avifs",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 27,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 242,
+    "hotel_id": 41,
+    "name": "Luggage Storage",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/triyansh-gill-nhfbrl_bfxi-unsplash.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 28,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   },
+   {
+    "id": 243,
+    "hotel_id": 41,
+    "name": "Front-Desk Support",
+    "description": "",
+    "image": "https://du9oqmc7krhwc.cloudfront.net/amenities/dscf4370-2.jpeg",
+    "location_url": "https://maps.app.goo.gl/5aJBDXkuHFxQ3vp9A",
+    "map_image": "https://du9oqmc7krhwc.cloudfront.net/hotels/screenshot-2026-06-08-at-35224pm.png",
+    "category": "amenity",
+    "ordering": 29,
+    "created": "2026-06-25 04:08:03",
+    "web": true,
+    "mobile": true
+   }
+  ],
   "on_request": [
    {
     "name": "Baby Bed"
@@ -52,6 +404,57 @@
    {
     "name": "Humidifier"
    }
-  ]
- }
+  ],
+  "other": []
+ },
+ "policy": [
+  {
+   "name": "Check-in and check-out",
+   "content": "Check-in is from 3:00pm and check-out is by 11:00am."
+  },
+  {
+   "name": "Cancellation",
+   "content": "Flexible rate:\nFree cancellation until 72 hours before 00:00 (Japan time) on your arrival date. If you cancel after that or do not show up, the full price of your stay will be charged.\n\nCommitted rate (non-refundable):\nThis rate is discounted and cannot be refunded if you cancel.\n\nBookings through other websites:\nBookings made through a travel agency or booking site follow that site's cancellation policy. Please check with the site you booked through."
+  },
+  {
+   "name": "Children",
+   "content": "Children of all ages are welcome. Children under 4 stay free of charge.\n\nThe number of guests in a room may not exceed the legal maximum."
+  },
+  {
+   "name": "Smoking",
+   "content": "The entire hotel is non-smoking.\n\nIf you smoke (including e-cigarettes) in your room or in the hallways, a cleaning fee of at least ¥30,000 will be charged."
+  },
+  {
+   "name": "Cleaning",
+   "content": "Stays of 4 nights or more include one free mid-stay cleaning, plus one more for every additional 3 nights. Extra cleaning is available for a fee.\n\nFresh towels are available free of charge from the amenity rack on the 1st floor."
+  },
+  {
+   "name": "Laundry",
+   "content": "Every room has its own washer-dryer."
+  },
+  {
+   "name": "Items to borrow",
+   "content": "Humidifiers, chargers, baby cots and other items can be borrowed from reception based on availability."
+  },
+  {
+   "name": "Large items left behind",
+   "content": "If large items such as broken suitcases or backpacks are left in the room after check-out, a disposal fee will be charged."
+  }
+ ],
+ "reservation_products": [
+  {
+   "id": 674,
+   "name": "Early Check-In",
+   "description": "Arriving early? We can arrange for an early check-in so you can quickly freshen up and explore the city! You can check-in starting from 1 p.m. \n*Subject to availability",
+   "instructions": "",
+   "charging_rule": "Once",
+   "purchase_rule": "OncePerStay",
+   "unit": "",
+   "image_url": "https://du9oqmc7krhwc.cloudfront.net/products/ea68e7f8752711f188861ff7ac172755.jpeg",
+   "approval": true,
+   "price": "1500.00",
+   "price_currency": "JPY",
+   "is_breakfast": false
+  }
+ ]
 }

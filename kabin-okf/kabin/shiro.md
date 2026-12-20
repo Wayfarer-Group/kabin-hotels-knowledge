@@ -18,7 +18,7 @@ checkin_time: "15:00"
 checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
-prices: {"sampled": "2026-12-14", "from_public": 17600, "from_member": 15000, "member_saving_percent": 15}
+prices: {"sampled": "2026-12-21", "from_public": 10500, "from_member": 8700, "member_saving_percent": 17}
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.9, "out_of": 5, "count": 21}, "booking_com": {"score": 8.6, "out_of": 10, "count": 54}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Heating", "Toiletries", "Hair Dryer", "Electric Kettle", "Refrigerator", "Kitchenette", "Stove", "Cookware", "Dishes & Utensils", "Dining Table", "Smart TV", "Smart Toilet", "Western Beds", "Clothing Rack", "Full-Length Mirror", "Safe", "Humidifier", "Front Desk", "Luggage Storage", "Guest Laundry Room", "Long-Stay Rates", "Iron & Ironing Board", "Baby Cot", "Baby Bathtub", "Baby Chair", "Baby Dinnerware"]
 images:
@@ -35,7 +35,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-shiro-lobby-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-shiro-hotel-exterior-daytime.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-shiro-long-shot-of-hotel-exterior.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-16T07:38:59Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/shiro/", title: "KABIN Shiro, Regale Collection official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/42/details/"}
@@ -93,24 +93,24 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-14. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥23,600 | ¥16,600 | ¥23,200 | ¥19,800 |
-| Jan 2027 | ¥19,000 | ¥16,200 | ¥25,900 | ¥22,100 |
-| Feb 2027 | ¥18,600 | ¥15,900 | ¥22,800 | ¥19,500 |
-| Mar 2027 | ¥23,100 | ¥19,700 | ¥31,200 | ¥26,600 |
-| Apr 2027 | ¥32,200 | ¥27,500 | ¥46,400 | ¥39,600 |
-| May 2027 | ¥24,800 | ¥21,200 | ¥33,200 | ¥28,300 |
-| Jun 2027 | ¥26,600 | ¥22,700 | ¥32,500 | ¥27,800 |
-| Jul 2027 | ¥31,000 | ¥26,500 | ¥35,800 | ¥30,600 |
-| Aug 2027 | ¥29,900 | ¥25,500 | ¥38,200 | ¥32,600 |
-| Sep 2027 | ¥36,500 | ¥31,100 | ¥36,300 | ¥31,000 |
-| Oct 2027 | ¥50,800 | ¥43,300 | ¥36,600 | ¥31,200 |
-| Nov 2027 | ¥17,600 | ¥15,000 | ¥42,200 | ¥36,000 |
+| Dec 2026 | ¥14,200 | ¥9,600 | ¥33,800 | ¥27,900 |
+| Jan 2027 | ¥10,500 | ¥8,700 | ¥15,600 | ¥12,900 |
+| Feb 2027 | ¥11,300 | ¥9,400 | ¥13,500 | ¥11,200 |
+| Mar 2027 | ¥10,500 | ¥8,700 | ¥26,700 | ¥22,100 |
+| Apr 2027 | ¥13,700 | ¥11,300 | ¥19,600 | ¥16,200 |
+| May 2027 | ¥13,800 | ¥11,400 | ¥18,200 | ¥15,000 |
+| Jun 2027 | ¥26,600 | ¥21,900 | ¥32,500 | ¥26,900 |
+| Jul 2027 | ¥13,400 | ¥11,000 | ¥35,800 | ¥29,600 |
+| Aug 2027 | ¥13,300 | ¥11,000 | ¥16,400 | ¥13,500 |
+| Sep 2027 | ¥36,500 | ¥30,100 | ¥36,300 | ¥30,000 |
+| Oct 2027 | ¥50,800 | ¥41,900 | ¥36,600 | ¥30,200 |
+| Nov 2027 | ¥10,500 | ¥8,700 | ¥18,000 | ¥14,900 |
 
-Across these nights the member price was typically 15% below the public price.
+Across these nights the member price was typically 17% below the public price.
 
 # Room Types
 

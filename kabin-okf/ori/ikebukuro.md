@@ -18,7 +18,7 @@ checkin_time: "15:00"
 checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
-prices: {"sampled": "2026-12-14", "from_public": 43300, "from_member": 36800, "member_saving_percent": 15}
+prices: {"sampled": "2026-12-21", "from_public": 43300, "from_member": 36800, "member_saving_percent": 15}
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.9, "out_of": 5, "count": 14}, "booking_com": {"score": 9.6, "out_of": 10, "count": 28}}
 amenities: ["Free Wi-Fi", "Toiletries", "Hair Dryer", "Electric Kettle", "Refrigerator", "Microwave", "Kitchenette", "Stove", "Cookware", "Dishes & Utensils", "Dining Table", "In-Room Washer-Dryer", "Smart TV", "Smart Toilet", "Rainfall Shower", "Western Beds", "Sofa Bed", "Blackout Curtains", "Automated Curtains", "Floor-to-Ceiling Windows", "City View", "Apartment-Style Rooms", "One Room per Floor", "No Adjoining Rooms", "Front Desk", "Luggage Storage", "Long-Stay Rates", "Humidifier", "Baby Cot"]
 images:
@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-ori-i-building-ori-entrance-sign.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-ori-i-building-entrance-sign-and-elevator.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-ori-i-building-ori-building-landscape.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-16T07:38:59Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/ikebukuro/", title: "ORI Ikebukuro official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/41/details/"}
@@ -89,11 +89,11 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-14. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥101,200 | ¥86,000 | ¥101,800 | ¥86,600 |
+| Dec 2026 | ¥72,200 | ¥61,400 | ¥109,200 | ¥92,800 |
 | Jan 2027 | ¥59,600 | ¥50,600 | ¥116,100 | ¥98,700 |
 | Feb 2027 | ¥72,900 | ¥61,900 | ¥78,400 | ¥66,600 |
 | Mar 2027 | ¥127,700 | ¥108,500 | ¥87,600 | ¥74,500 |
@@ -105,6 +105,8 @@ Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com o
 | Sep 2027 | ¥59,100 | ¥50,200 | ¥63,800 | ¥54,300 |
 | Oct 2027 | ¥59,100 | ¥50,200 | ¥63,800 | ¥54,300 |
 | Nov 2027 | ¥43,300 | ¥36,800 | ¥51,500 | ¥43,800 |
+
+Some nights need a minimum stay; their prices are per night of a 3-night stay.
 
 Across these nights the member price was typically 15% below the public price.
 

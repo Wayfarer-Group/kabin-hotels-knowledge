@@ -19,7 +19,7 @@ checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
 price_range: "¥10,000 - ¥90,000"
-prices: {"sampled": "2026-12-14", "from_public": 21300, "from_member": 14300, "member_saving_percent": 33}
+prices: {"sampled": "2026-12-21", "from_public": 21300, "from_member": 14300, "member_saving_percent": 33}
 star_rating: 4
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.6, "out_of": 5, "count": 544}, "booking_com": {"score": 9.0, "out_of": 10, "count": 3640}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Safe", "Luggage Storage", "Coin Laundry", "Workspace", "Gym", "Breakfast (GRZE) at KABIN Kyoto, a 2-minute walk", "KRFT Bar & Coffee at KABIN Kyoto, a 2-minute walk", "Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 2-minute walk", "Cookware", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
@@ -32,7 +32,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-01.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/fd-cs-ambre-08.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/kabin-taka-external-img_6863-30-ambre.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-16T07:38:59Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/taka/", title: "KABIN Taka official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/28/details/"}
@@ -86,22 +86,22 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-14. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥10,000 - ¥90,000.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥10,000 - ¥90,000.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥28,200 | ¥18,900 | ¥21,300 | ¥14,300 |
-| Jan 2027 | ¥23,500 | ¥15,800 | ¥40,000 | ¥26,900 |
-| Feb 2027 | ¥28,100 | ¥18,900 | ¥38,800 | ¥26,100 |
-| Mar 2027 | ¥32,100 | ¥21,600 | ¥45,100 | ¥30,400 |
-| Apr 2027 | ¥63,300 | ¥42,600 | ¥88,400 | ¥59,500 |
-| May 2027 | ¥49,700 | ¥33,500 | ¥50,300 | ¥33,900 |
-| Jun 2027 | ¥28,500 | ¥19,200 | ¥34,300 | ¥23,100 |
-| Jul 2027 | ¥31,500 | ¥21,200 | ¥28,400 | ¥19,100 |
-| Aug 2027 | ¥30,000 | ¥20,200 | ¥31,400 | ¥21,100 |
-| Sep 2027 | ¥24,700 | ¥16,600 | ¥29,900 | ¥20,100 |
-| Oct 2027 | ¥42,800 | ¥28,800 | ¥56,300 | ¥37,900 |
-| Nov 2027 | ¥47,000 | ¥31,600 | ¥53,400 | ¥36,000 |
+| Dec 2026 | ¥33,600 | ¥22,600 | ¥30,700 | ¥20,600 |
+| Jan 2027 | ¥21,300 | ¥14,300 | ¥40,000 | ¥26,900 |
+| Feb 2027 | ¥28,100 | ¥18,900 | ¥29,100 | ¥19,600 |
+| Mar 2027 | ¥36,400 | ¥24,500 | ¥42,700 | ¥28,700 |
+| Apr 2027 | ¥65,300 | ¥44,000 | ¥106,800 | ¥71,900 |
+| May 2027 | ¥51,700 | ¥34,800 | ¥51,600 | ¥34,700 |
+| Jun 2027 | ¥28,400 | ¥19,100 | ¥34,400 | ¥23,100 |
+| Jul 2027 | ¥31,500 | ¥21,200 | ¥28,700 | ¥19,300 |
+| Aug 2027 | ¥29,500 | ¥19,900 | ¥31,800 | ¥21,400 |
+| Sep 2027 | ¥25,400 | ¥17,100 | ¥30,600 | ¥20,600 |
+| Oct 2027 | ¥42,800 | ¥28,800 | ¥57,900 | ¥39,000 |
+| Nov 2027 | ¥47,000 | ¥31,600 | ¥58,100 | ¥39,100 |
 
 Across these nights the member price was typically 33% below the public price.
 

@@ -19,7 +19,7 @@ checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
 price_range: "¥10,000 - ¥90,000"
-prices: {"sampled": "2026-12-14", "from_public": 21100, "from_member": 14200, "member_saving_percent": 33}
+prices: {"sampled": "2026-12-21", "from_public": 18000, "from_member": 12100, "member_saving_percent": 33}
 star_rating: 4
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.6, "out_of": 5, "count": 484}, "booking_com": {"score": 9.1, "out_of": 10, "count": 2865}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Coin Laundry", "Workspace", "Breakfast", "KRFT Bar & Coffee", "Self-Service Luggage Storage", "Gym at KABIN Taka, a 2-minute walk", "Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 1-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-16T07:38:59Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}
@@ -91,22 +91,22 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-14. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥10,000 - ¥90,000.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥10,000 - ¥90,000.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥26,000 | ¥17,500 | ¥26,800 | ¥18,000 |
-| Jan 2027 | ¥21,100 | ¥14,200 | ¥29,000 | ¥19,500 |
-| Feb 2027 | ¥24,100 | ¥16,200 | ¥35,500 | ¥23,900 |
-| Mar 2027 | ¥31,100 | ¥20,900 | ¥42,000 | ¥28,300 |
-| Apr 2027 | ¥55,600 | ¥37,400 | ¥77,000 | ¥51,800 |
-| May 2027 | ¥47,200 | ¥31,800 | ¥50,100 | ¥33,800 |
-| Jun 2027 | ¥27,300 | ¥18,400 | ¥33,800 | ¥22,700 |
-| Jul 2027 | ¥28,000 | ¥18,800 | ¥26,900 | ¥18,100 |
-| Aug 2027 | ¥26,700 | ¥17,900 | ¥29,500 | ¥19,900 |
-| Sep 2027 | ¥22,900 | ¥15,400 | ¥29,900 | ¥20,100 |
-| Oct 2027 | ¥51,500 | ¥34,600 | ¥52,500 | ¥35,300 |
-| Nov 2027 | ¥47,000 | ¥31,600 | ¥53,400 | ¥36,000 |
+| Dec 2026 | ¥18,000 | ¥12,100 | ¥52,500 | ¥35,300 |
+| Jan 2027 | ¥18,900 | ¥12,700 | ¥28,000 | ¥18,900 |
+| Feb 2027 | ¥22,000 | ¥14,800 | ¥29,900 | ¥20,200 |
+| Mar 2027 | ¥30,800 | ¥20,700 | ¥39,700 | ¥26,800 |
+| Apr 2027 | ¥58,000 | ¥39,000 | ¥101,400 | ¥68,300 |
+| May 2027 | ¥49,200 | ¥33,100 | ¥51,500 | ¥34,700 |
+| Jun 2027 | ¥27,300 | ¥18,400 | ¥32,400 | ¥21,800 |
+| Jul 2027 | ¥27,900 | ¥18,800 | ¥27,300 | ¥18,400 |
+| Aug 2027 | ¥26,000 | ¥17,500 | ¥30,100 | ¥20,300 |
+| Sep 2027 | ¥23,400 | ¥15,800 | ¥28,500 | ¥19,200 |
+| Oct 2027 | ¥46,200 | ¥31,100 | ¥54,800 | ¥36,900 |
+| Nov 2027 | ¥42,700 | ¥28,800 | ¥52,900 | ¥35,600 |
 
 Across these nights the member price was typically 33% below the public price.
 

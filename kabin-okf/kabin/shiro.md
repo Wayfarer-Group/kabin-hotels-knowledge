@@ -18,7 +18,7 @@ checkin_time: "15:00"
 checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
-prices: {"sampled": "2026-12-21", "from_public": 10500, "from_member": 8700, "member_saving_percent": 17}
+prices: {"sampled": "2026-12-28", "from_public": 10500, "from_member": 8700, "member_saving_percent": 17}
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.9, "out_of": 5, "count": 21}, "booking_com": {"score": 8.6, "out_of": 10, "count": 54}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Heating", "Toiletries", "Hair Dryer", "Electric Kettle", "Refrigerator", "Kitchenette", "Stove", "Cookware", "Dishes & Utensils", "Dining Table", "Smart TV", "Smart Toilet", "Western Beds", "Clothing Rack", "Full-Length Mirror", "Safe", "Humidifier", "Front Desk", "Luggage Storage", "Guest Laundry Room", "Long-Stay Rates", "Iron & Ironing Board", "Baby Cot", "Baby Bathtub", "Baby Chair", "Baby Dinnerware"]
 images:
@@ -35,7 +35,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-shiro-lobby-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-shiro-hotel-exterior-daytime.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/13-shiro-long-shot-of-hotel-exterior.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-27T21:33:49Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/shiro/", title: "KABIN Shiro, Regale Collection official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/42/details/"}
@@ -93,13 +93,13 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-28. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥14,200 | ¥9,600 | ¥33,800 | ¥27,900 |
-| Jan 2027 | ¥10,500 | ¥8,700 | ¥15,600 | ¥12,900 |
-| Feb 2027 | ¥11,300 | ¥9,400 | ¥13,500 | ¥11,200 |
+| Dec 2026 | ¥53,300 | ¥36,000 | - | - |
+| Jan 2027 | ¥10,500 | ¥8,700 | ¥14,800 | ¥12,200 |
+| Feb 2027 | ¥11,100 | ¥9,200 | ¥16,500 | ¥13,600 |
 | Mar 2027 | ¥10,500 | ¥8,700 | ¥26,700 | ¥22,100 |
 | Apr 2027 | ¥13,700 | ¥11,300 | ¥19,600 | ¥16,200 |
 | May 2027 | ¥13,800 | ¥11,400 | ¥18,200 | ¥15,000 |

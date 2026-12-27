@@ -19,7 +19,7 @@ checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
 price_range: "¥9,000 - ¥90,000"
-prices: {"sampled": "2026-12-21", "from_public": 10500, "from_member": 7100, "member_saving_percent": 33}
+prices: {"sampled": "2026-12-28", "from_public": 13000, "from_member": 8800, "member_saving_percent": 33}
 star_rating: 3
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.5, "out_of": 5, "count": 144}, "booking_com": {"score": 8.9, "out_of": 10, "count": 924}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Safe", "Luggage Storage", "Coin Laundry", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
@@ -29,7 +29,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ori-r-exterior-half-1.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ori-r-entrance-wall.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/ori-r-vending-machine-1.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-27T21:33:49Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/ori/rokkaku/", title: "ORI Rokkaku official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/5/details/"}
@@ -85,22 +85,22 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥9,000 - ¥90,000.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-28. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥9,000 - ¥90,000.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥13,300 | ¥9,000 | ¥32,800 | ¥22,100 |
-| Jan 2027 | ¥10,500 | ¥7,100 | ¥18,300 | ¥12,300 |
-| Feb 2027 | ¥15,900 | ¥10,700 | ¥18,300 | ¥12,300 |
-| Mar 2027 | ¥18,800 | ¥12,600 | ¥37,300 | ¥25,100 |
-| Apr 2027 | ¥38,000 | ¥25,600 | ¥54,500 | ¥36,700 |
-| May 2027 | ¥21,400 | ¥14,400 | ¥20,100 | ¥13,500 |
-| Jun 2027 | ¥13,300 | ¥8,900 | ¥19,100 | ¥12,900 |
-| Jul 2027 | ¥16,600 | ¥11,200 | ¥23,900 | ¥16,100 |
-| Aug 2027 | ¥23,100 | ¥15,600 | ¥25,900 | ¥17,400 |
+| Dec 2026 | ¥44,500 | ¥30,000 | - | - |
+| Jan 2027 | ¥14,500 | ¥9,800 | ¥15,400 | ¥10,400 |
+| Feb 2027 | ¥15,600 | ¥10,500 | ¥21,400 | ¥14,400 |
+| Mar 2027 | ¥19,600 | ¥13,200 | ¥36,000 | ¥24,200 |
+| Apr 2027 | ¥40,200 | ¥27,000 | ¥57,400 | ¥38,600 |
+| May 2027 | ¥20,600 | ¥13,900 | ¥19,500 | ¥13,200 |
+| Jun 2027 | ¥13,000 | ¥8,800 | ¥19,400 | ¥13,000 |
+| Jul 2027 | ¥17,200 | ¥11,500 | ¥24,100 | ¥16,200 |
+| Aug 2027 | ¥22,100 | ¥14,900 | ¥24,900 | ¥16,800 |
 | Sep 2027 | ¥13,200 | ¥8,900 | ¥18,100 | ¥12,200 |
-| Oct 2027 | ¥32,400 | ¥21,800 | ¥48,800 | ¥32,800 |
-| Nov 2027 | ¥38,500 | ¥25,900 | ¥49,700 | ¥33,500 |
+| Oct 2027 | ¥33,100 | ¥22,300 | ¥48,400 | ¥32,600 |
+| Nov 2027 | ¥38,500 | ¥25,900 | ¥44,700 | ¥30,100 |
 
 Across these nights the member price was typically 33% below the public price.
 

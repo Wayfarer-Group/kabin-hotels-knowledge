@@ -3,70 +3,65 @@
   "1": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 16671,
-      "night": "2026-12-26",
-      "public": 24768
-     },
      "weeknight": {
-      "member": 6745,
-      "night": "2026-12-23",
-      "public": 10027
+      "member": 12479,
+      "night": "2026-12-30",
+      "public": 18549
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 10967,
+      "member": 9401,
       "night": "2027-01-09",
-      "public": 16294
+      "public": 13967
      },
      "weeknight": {
-      "member": 7038,
+      "member": 6278,
       "night": "2027-01-13",
-      "public": 10456
+      "public": 9327
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 12300,
+      "member": 12461,
       "night": "2027-02-13",
-      "public": 18275
+      "public": 18513
      },
      "weeknight": {
-      "member": 7121,
+      "member": 6178,
       "night": "2027-02-10",
-      "public": 10580
+      "public": 9179
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 22681,
+      "member": 20425,
       "night": "2027-03-13",
-      "public": 33697
+      "public": 30346
      },
      "weeknight": {
-      "member": 11971,
+      "member": 10956,
       "night": "2027-03-10",
-      "public": 17786
+      "public": 16278
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 33803,
+      "member": 33539,
       "night": "2027-04-10",
-      "public": 50222
+      "public": 49830
      },
      "weeknight": {
-      "member": 20101,
+      "member": 20634,
       "night": "2027-04-14",
-      "public": 29865
+      "public": 30656
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 16006,
+      "member": 16400,
       "night": "2027-05-08",
-      "public": 23781
+      "public": 24365
      },
      "weeknight": {
       "member": 14507,
@@ -147,99 +142,94 @@
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "26": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 27397,
-      "night": "2026-12-26",
-      "public": 40704
-     },
      "weeknight": {
-      "member": 20727,
-      "night": "2026-12-23",
-      "public": 30811
+      "member": 29142,
+      "night": "2026-12-30",
+      "public": 43319
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 18772,
+      "member": 17926,
       "night": "2027-01-09",
-      "public": 27889
+      "public": 26633
      },
      "weeknight": {
-      "member": 13550,
+      "member": 14514,
       "night": "2027-01-13",
-      "public": 20132
+      "public": 21564
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 18542,
+      "member": 19275,
       "night": "2027-02-13",
-      "public": 27548
+      "public": 28637
      },
      "weeknight": {
-      "member": 14422,
+      "member": 14539,
       "night": "2027-02-10",
-      "public": 21427
+      "public": 21601
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 27401,
+      "member": 27498,
       "night": "2027-03-13",
-      "public": 40710
+      "public": 40854
      },
      "weeknight": {
-      "member": 20619,
+      "member": 21504,
       "night": "2027-03-10",
-      "public": 30634
+      "public": 31949
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 68464,
+      "member": 67500,
       "night": "2027-04-10",
-      "public": 101718
+      "public": 100286
      },
      "weeknight": {
-      "member": 39594,
+      "member": 38841,
       "night": "2027-04-14",
-      "public": 58826
+      "public": 57706
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 22961,
+      "member": 22521,
       "night": "2027-05-08",
-      "public": 34114
+      "public": 33460
      },
      "weeknight": {
-      "member": 25323,
+      "member": 26284,
       "night": "2027-05-12",
-      "public": 37623
+      "public": 39051
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 20599,
+      "member": 21040,
       "night": "2027-06-12",
-      "public": 30604
+      "public": 31259
      },
      "weeknight": {
-      "member": 16080,
+      "member": 16206,
       "night": "2027-06-09",
-      "public": 23890
+      "public": 24078
      }
     },
     "2027-07": {
      "saturday": {
-      "member": 17148,
+      "member": 16830,
       "night": "2027-07-10",
-      "public": 25477
+      "public": 25005
      },
      "weeknight": {
       "member": 18802,
@@ -249,288 +239,278 @@
     },
     "2027-08": {
      "saturday": {
-      "member": 21016,
+      "member": 20649,
       "night": "2027-08-14",
-      "public": 31224
+      "public": 30678
      },
      "weeknight": {
-      "member": 18147,
+      "member": 17966,
       "night": "2027-08-11",
-      "public": 26961
+      "public": 26692
      }
     },
     "2027-09": {
      "saturday": {
-      "member": 17854,
+      "member": 17624,
       "night": "2027-09-11",
-      "public": 26525
+      "public": 26184
      },
      "weeknight": {
-      "member": 14714,
+      "member": 14554,
       "night": "2027-09-08",
-      "public": 21860
+      "public": 21624
      }
     },
     "2027-10": {
      "saturday": {
-      "member": 34995,
+      "member": 34027,
       "night": "2027-10-09",
-      "public": 51993
+      "public": 50554
      },
      "weeknight": {
-      "member": 25206,
+      "member": 26697,
       "night": "2027-10-13",
-      "public": 37449
+      "public": 39664
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 36921,
+      "member": 35364,
       "night": "2027-11-13",
-      "public": 54854
+      "public": 52541
      },
      "weeknight": {
-      "member": 29842,
+      "member": 27914,
       "night": "2027-11-10",
-      "public": 44337
+      "public": 41472
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "27": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 35342,
-      "night": "2026-12-26",
-      "public": 52508
-     },
      "weeknight": {
-      "member": 12090,
-      "night": "2026-12-23",
-      "public": 17972
+      "member": 23671,
+      "night": "2026-12-30",
+      "public": 35187
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 18869,
+      "member": 16237,
       "night": "2027-01-09",
-      "public": 28034
+      "public": 24124
      },
      "weeknight": {
-      "member": 12688,
+      "member": 13734,
       "night": "2027-01-13",
-      "public": 18851
+      "public": 20405
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 20153,
+      "member": 21907,
       "night": "2027-02-13",
-      "public": 29942
+      "public": 32547
      },
      "weeknight": {
-      "member": 14791,
+      "member": 14964,
       "night": "2027-02-10",
-      "public": 21975
+      "public": 22232
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 26752,
+      "member": 28688,
       "night": "2027-03-13",
-      "public": 39746
+      "public": 42622
      },
      "weeknight": {
-      "member": 20703,
+      "member": 21530,
       "night": "2027-03-10",
-      "public": 30759
+      "public": 31987
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 68269,
+      "member": 67217,
       "night": "2027-04-10",
-      "public": 101428
+      "public": 99865
      },
      "weeknight": {
-      "member": 39013,
+      "member": 38580,
       "night": "2027-04-14",
-      "public": 57962
+      "public": 57319
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 34683,
+      "member": 34035,
       "night": "2027-05-08",
-      "public": 51529
+      "public": 50566
      },
      "weeknight": {
-      "member": 33128,
+      "member": 33835,
       "night": "2027-05-12",
-      "public": 49219
+      "public": 50269
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 21803,
+      "member": 22450,
       "night": "2027-06-12",
-      "public": 32393
+      "public": 33354
      },
      "weeknight": {
-      "member": 18407,
+      "member": 17995,
       "night": "2027-06-09",
-      "public": 27347
+      "public": 26736
      }
     },
     "2027-07": {
      "saturday": {
-      "member": 18399,
+      "member": 18057,
       "night": "2027-07-10",
-      "public": 27336
+      "public": 26827
      },
      "weeknight": {
-      "member": 18766,
+      "member": 18291,
       "night": "2027-07-14",
-      "public": 27880
+      "public": 27175
      }
     },
     "2027-08": {
      "saturday": {
-      "member": 20262,
+      "member": 19908,
       "night": "2027-08-14",
-      "public": 30103
+      "public": 29578
      },
      "weeknight": {
-      "member": 17500,
+      "member": 17325,
       "night": "2027-08-11",
-      "public": 25999
+      "public": 25739
      }
     },
     "2027-09": {
      "saturday": {
-      "member": 19158,
+      "member": 18911,
       "night": "2027-09-11",
-      "public": 28464
+      "public": 28096
      },
      "weeknight": {
-      "member": 15779,
+      "member": 15607,
       "night": "2027-09-08",
-      "public": 23443
+      "public": 23188
      }
     },
     "2027-10": {
      "saturday": {
-      "member": 36909,
+      "member": 35886,
       "night": "2027-10-09",
-      "public": 54836
+      "public": 53316
      },
      "weeknight": {
-      "member": 31084,
+      "member": 35638,
       "night": "2027-10-13",
-      "public": 46182
+      "public": 52947
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 35574,
+      "member": 34075,
       "night": "2027-11-13",
-      "public": 52852
+      "public": 50626
      },
      "weeknight": {
-      "member": 28759,
+      "member": 26902,
       "night": "2027-11-10",
-      "public": 42728
+      "public": 39969
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "28": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 20642,
-      "night": "2026-12-26",
-      "public": 30668
-     },
      "weeknight": {
-      "member": 22623,
-      "night": "2026-12-23",
-      "public": 33629
+      "member": 26631,
+      "night": "2026-12-30",
+      "public": 39587
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 26942,
+      "member": 19903,
       "night": "2027-01-09",
-      "public": 40028
+      "public": 29570
      },
      "weeknight": {
-      "member": 14336,
+      "member": 15269,
       "night": "2027-01-13",
-      "public": 21299
+      "public": 22685
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 19582,
+      "member": 21009,
       "night": "2027-02-13",
-      "public": 29093
+      "public": 31214
      },
      "weeknight": {
-      "member": 18892,
+      "member": 16681,
       "night": "2027-02-10",
-      "public": 28068
+      "public": 24783
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 28744,
+      "member": 28846,
       "night": "2027-03-13",
-      "public": 42706
+      "public": 42857
      },
      "weeknight": {
-      "member": 24478,
+      "member": 25448,
       "night": "2027-03-10",
-      "public": 36368
+      "public": 37809
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 71868,
+      "member": 72433,
       "night": "2027-04-10",
-      "public": 106776
+      "public": 107615
      },
      "weeknight": {
-      "member": 43950,
+      "member": 41819,
       "night": "2027-04-14",
-      "public": 65297
+      "public": 62132
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 34724,
+      "member": 34650,
       "night": "2027-05-08",
-      "public": 51590
+      "public": 51481
      },
      "weeknight": {
-      "member": 34802,
+      "member": 36453,
       "night": "2027-05-12",
-      "public": 51705
+      "public": 54158
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 23140,
+      "member": 24123,
       "night": "2027-06-12",
-      "public": 34379
+      "public": 35839
      },
      "weeknight": {
-      "member": 19136,
+      "member": 19280,
       "night": "2027-06-09",
-      "public": 28431
+      "public": 28645
      }
     },
     "2027-07": {
@@ -540,9 +520,9 @@
       "public": 28724
      },
      "weeknight": {
-      "member": 21174,
+      "member": 21023,
       "night": "2027-07-14",
-      "public": 31459
+      "public": 31235
      }
     },
     "2027-08": {
@@ -571,55 +551,50 @@
     },
     "2027-10": {
      "saturday": {
-      "member": 38991,
+      "member": 38989,
       "night": "2027-10-09",
-      "public": 57930
+      "public": 57926
      },
      "weeknight": {
-      "member": 28840,
+      "member": 31149,
       "night": "2027-10-13",
-      "public": 42847
+      "public": 46278
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 39091,
+      "member": 38462,
       "night": "2027-11-13",
-      "public": 58078
+      "public": 57143
      },
      "weeknight": {
-      "member": 31631,
+      "member": 30300,
       "night": "2027-11-10",
-      "public": 46994
+      "public": 45016
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "29": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 17212,
-      "night": "2026-12-26",
-      "public": 25573
-     },
      "weeknight": {
-      "member": 11163,
-      "night": "2026-12-23",
-      "public": 16594
+      "member": null,
+      "night": "2026-12-30",
+      "public": null
      }
     },
     "2027-01": {
      "saturday": {
-      "member": null,
+      "member": 18463,
       "night": "2027-01-09",
-      "public": null
+      "public": 27430
      },
      "weeknight": {
-      "member": 8235,
+      "member": 8167,
       "night": "2027-01-13",
-      "public": 12235
+      "public": 12134
      }
     },
     "2027-02": {
@@ -629,9 +604,9 @@
       "public": 34499
      },
      "weeknight": {
-      "member": 9008,
+      "member": 8998,
       "night": "2027-02-10",
-      "public": 13383
+      "public": 13368
      }
     },
     "2027-03": {
@@ -641,28 +616,28 @@
       "public": null
      },
      "weeknight": {
-      "member": 14544,
+      "member": 14800,
       "night": "2027-03-10",
-      "public": 21609
+      "public": 21988
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 55400,
+      "member": 63320,
       "night": "2027-04-10",
-      "public": 82309
+      "public": 94075
      },
      "weeknight": {
-      "member": 30399,
+      "member": 28825,
       "night": "2027-04-14",
-      "public": 45164
+      "public": 42826
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 21359,
+      "member": 21514,
       "night": "2027-05-08",
-      "public": 31734
+      "public": 31964
      },
      "weeknight": {
       "member": 25192,
@@ -672,98 +647,93 @@
     },
     "2027-06": {
      "saturday": {
-      "member": 13256,
+      "member": 14244,
       "night": "2027-06-12",
-      "public": 19695
+      "public": 21162
      },
      "weeknight": {
-      "member": 10569,
+      "member": 10385,
       "night": "2027-06-09",
-      "public": 15703
+      "public": 15429
      }
     },
     "2027-07": {
      "saturday": {
-      "member": 13490,
+      "member": 12927,
       "night": "2027-07-10",
-      "public": 20042
+      "public": 19205
      },
      "weeknight": {
-      "member": 16007,
+      "member": 15463,
       "night": "2027-07-14",
-      "public": 23782
+      "public": 22974
      }
     },
     "2027-08": {
      "saturday": {
-      "member": 18081,
+      "member": 17448,
       "night": "2027-08-14",
-      "public": 26863
+      "public": 25923
      },
      "weeknight": {
-      "member": 13380,
+      "member": 13101,
       "night": "2027-08-11",
-      "public": 19879
+      "public": 19464
      }
     },
     "2027-09": {
      "saturday": {
-      "member": 14422,
+      "member": 14000,
       "night": "2027-09-11",
-      "public": 21427
+      "public": 20800
      },
      "weeknight": {
-      "member": 10120,
+      "member": 9846,
       "night": "2027-09-08",
-      "public": 15035
+      "public": 14628
      }
     },
     "2027-10": {
      "saturday": {
-      "member": 31840,
+      "member": 28777,
       "night": "2027-10-09",
-      "public": 47305
+      "public": 42754
      },
      "weeknight": {
-      "member": 19593,
+      "member": 18704,
       "night": "2027-10-13",
-      "public": 29110
+      "public": 27789
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 31346,
+      "member": null,
       "night": "2027-11-13",
-      "public": 46572
+      "public": null
      },
      "weeknight": {
-      "member": 23652,
+      "member": 20353,
       "night": "2027-11-10",
-      "public": 35140
+      "public": 30238
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "30": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 33519,
-      "night": "2026-12-26",
-      "public": 49800
-     },
      "weeknight": {
-      "member": 14193,
-      "night": "2026-12-23",
-      "public": 21098
+      "member": 43267,
+      "night": "2026-12-30",
+      "public": 64316
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 25670,
+      "member": 22828,
       "night": "2027-01-09",
-      "public": 38139
+      "public": 33916
      },
      "weeknight": {
       "member": 28692,
@@ -785,9 +755,9 @@
     },
     "2027-03": {
      "saturday": {
-      "member": 28155,
+      "member": 28318,
       "night": "2027-03-13",
-      "public": 41830
+      "public": 42073
      },
      "weeknight": {
       "member": null,
@@ -802,16 +772,16 @@
       "public": null
      },
      "weeknight": {
-      "member": 46413,
+      "member": 47908,
       "night": "2027-04-14",
-      "public": 68956
+      "public": 71177
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 28499,
+      "member": 28617,
       "night": "2027-05-08",
-      "public": 42341
+      "public": 42517
      },
      "weeknight": {
       "member": 43375,
@@ -857,14 +827,14 @@
     },
     "2027-09": {
      "saturday": {
-      "member": 23976,
+      "member": 22502,
       "night": "2027-09-11",
-      "public": 35622
+      "public": 33431
      },
      "weeknight": {
-      "member": 17002,
+      "member": 15827,
       "night": "2027-09-08",
-      "public": 25261
+      "public": 23515
      }
     },
     "2027-10": {
@@ -892,68 +862,63 @@
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "35": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 30370,
-      "night": "2026-12-26",
-      "public": 45120
-     },
      "weeknight": {
-      "member": 7973,
-      "night": "2026-12-23",
-      "public": 11851
+      "member": 14222,
+      "night": "2026-12-30",
+      "public": 21140
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 14663,
+      "member": 14512,
       "night": "2027-01-09",
-      "public": 21785
+      "public": 21561
      },
      "weeknight": {
-      "member": 7512,
+      "member": 7156,
       "night": "2027-01-13",
-      "public": 11161
+      "public": 10632
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 10395,
+      "member": 14945,
       "night": "2027-02-13",
-      "public": 15444
+      "public": 22204
      },
      "weeknight": {
-      "member": 11765,
+      "member": 11554,
       "night": "2027-02-10",
-      "public": 17480
+      "public": 17166
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 14748,
+      "member": 14034,
       "night": "2027-03-13",
-      "public": 21912
+      "public": 20851
      },
      "weeknight": {
-      "member": 8145,
+      "member": 7950,
       "night": "2027-03-10",
-      "public": 12101
+      "public": 11812
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 14667,
+      "member": 14716,
       "night": "2027-04-10",
-      "public": 21791
+      "public": 21863
      },
      "weeknight": {
-      "member": 9904,
+      "member": 9643,
       "night": "2027-04-14",
-      "public": 14714
+      "public": 14327
      }
     },
     "2027-05": {
@@ -963,16 +928,16 @@
       "public": 19836
      },
      "weeknight": {
-      "member": 10332,
+      "member": 10185,
       "night": "2027-05-12",
-      "public": 15351
+      "public": 15133
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 11740,
+      "member": 11565,
       "night": "2027-06-12",
-      "public": 17442
+      "public": 17182
      },
      "weeknight": {
       "member": 9382,
@@ -987,9 +952,9 @@
       "public": 20107
      },
      "weeknight": {
-      "member": 9860,
+      "member": 9746,
       "night": "2027-07-14",
-      "public": 14649
+      "public": 14480
      }
     },
     "2027-08": {
@@ -999,9 +964,9 @@
       "public": 22241
      },
      "weeknight": {
-      "member": 12815,
+      "member": 12840,
       "night": "2027-08-11",
-      "public": 19040
+      "public": 19077
      }
     },
     "2027-09": {
@@ -1011,9 +976,9 @@
       "public": 21299
      },
      "weeknight": {
-      "member": 10997,
+      "member": 10862,
       "night": "2027-09-08",
-      "public": 16338
+      "public": 16138
      }
     },
     "2027-10": {
@@ -1023,16 +988,16 @@
       "public": 30571
      },
      "weeknight": {
-      "member": 14087,
+      "member": 13511,
       "night": "2027-10-13",
-      "public": 20929
+      "public": 20074
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 22595,
+      "member": 22011,
       "night": "2027-11-13",
-      "public": 33569
+      "public": 32702
      },
      "weeknight": {
       "member": 13999,
@@ -1041,104 +1006,99 @@
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "36": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 20999,
-      "night": "2026-12-26",
-      "public": 31198
-     },
      "weeknight": {
-      "member": 6863,
-      "night": "2026-12-23",
-      "public": 10201
+      "member": null,
+      "night": "2026-12-30",
+      "public": null
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 13125,
+      "member": 11915,
       "night": "2027-01-09",
-      "public": 19499
+      "public": 17702
      },
      "weeknight": {
-      "member": 8015,
+      "member": 6256,
       "night": "2027-01-13",
-      "public": 11908
+      "public": 9295
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 13389,
+      "member": 14500,
       "night": "2027-02-13",
-      "public": 19892
+      "public": 21543
      },
      "weeknight": {
-      "member": 7022,
+      "member": 6805,
       "night": "2027-02-10",
-      "public": 10432
+      "public": 10110
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 13055,
+      "member": 13715,
       "night": "2027-03-13",
-      "public": 19397
+      "public": 20377
      },
      "weeknight": {
-      "member": 7825,
+      "member": 7803,
       "night": "2027-03-10",
-      "public": 11626
+      "public": 11592
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 18345,
+      "member": 18410,
       "night": "2027-04-10",
-      "public": 27255
+      "public": 27353
      },
      "weeknight": {
-      "member": 11894,
+      "member": 11543,
       "night": "2027-04-14",
-      "public": 17672
+      "public": 17149
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 13788,
+      "member": 13456,
       "night": "2027-05-08",
-      "public": 20485
+      "public": 19992
      },
      "weeknight": {
-      "member": 10905,
+      "member": 10740,
       "night": "2027-05-12",
-      "public": 16202
+      "public": 15957
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 11329,
+      "member": 11157,
       "night": "2027-06-12",
-      "public": 16832
+      "public": 16576
      },
      "weeknight": {
-      "member": 8607,
+      "member": 8479,
       "night": "2027-06-09",
-      "public": 12787
+      "public": 12598
      }
     },
     "2027-07": {
      "saturday": {
-      "member": 12278,
+      "member": 12293,
       "night": "2027-07-10",
-      "public": 18242
+      "public": 18263
      },
      "weeknight": {
-      "member": 9119,
+      "member": 9011,
       "night": "2027-07-14",
-      "public": 13548
+      "public": 13387
      }
     },
     "2027-08": {
@@ -1148,9 +1108,9 @@
       "public": 20160
      },
      "weeknight": {
-      "member": 11461,
+      "member": 11483,
       "night": "2027-08-11",
-      "public": 17027
+      "public": 17061
      }
     },
     "2027-09": {
@@ -1160,9 +1120,9 @@
       "public": 19171
      },
      "weeknight": {
-      "member": 9774,
+      "member": 9652,
       "night": "2027-09-08",
-      "public": 14522
+      "public": 14341
      }
     },
     "2027-10": {
@@ -1179,9 +1139,9 @@
     },
     "2027-11": {
      "saturday": {
-      "member": 22028,
+      "member": 21425,
       "night": "2027-11-13",
-      "public": 32727
+      "public": 31831
      },
      "weeknight": {
       "member": 14016,
@@ -1190,343 +1150,325 @@
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "38": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 21094,
-      "night": "2026-12-26",
-      "public": 34353
-     },
      "weeknight": {
-      "member": 7768,
-      "night": "2026-12-23",
-      "public": 12597
+      "member": 19338,
+      "night": "2026-12-30",
+      "public": 28746
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 10333,
+      "member": 7735,
       "night": "2027-01-09",
-      "public": 16828
+      "public": 11492
      },
      "weeknight": {
-      "member": 8859,
+      "member": 7732,
       "night": "2027-01-13",
-      "public": 14428
+      "public": 11487
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 10832,
+      "member": 13085,
       "night": "2027-02-13",
-      "public": 17640
+      "public": 19441
      },
      "weeknight": {
-      "member": 8755,
+      "member": 6860,
       "night": "2027-02-10",
-      "public": 14258
+      "public": 10192
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 19574,
+      "member": 15190,
       "night": "2027-03-13",
-      "public": 31878
+      "public": 22568
      },
      "weeknight": {
-      "member": 15201,
+      "member": 14735,
       "night": "2027-03-10",
-      "public": 24755
+      "public": 21892
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 54998,
+      "member": 52842,
       "night": "2027-04-10",
-      "public": 89568
+      "public": 78508
      },
      "weeknight": {
-      "member": 36181,
+      "member": 32878,
       "night": "2027-04-14",
-      "public": 58923
+      "public": 48847
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 19907,
+      "member": 19380,
       "night": "2027-05-08",
-      "public": 32420
+      "public": 28793
      },
      "weeknight": {
-      "member": 19399,
+      "member": 18793,
       "night": "2027-05-12",
-      "public": 31593
+      "public": 27920
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 17281,
+      "member": 16890,
       "night": "2027-06-12",
-      "public": 28143
+      "public": 25093
      },
      "weeknight": {
-      "member": 14188,
+      "member": 14342,
       "night": "2027-06-09",
-      "public": 23106
+      "public": 21308
      }
     },
     "2027-07": {
      "saturday": {
       "member": 18311,
       "night": "2027-07-10",
-      "public": 29821
+      "public": 27205
      },
      "weeknight": {
-      "member": 16830,
+      "member": 16667,
       "night": "2027-07-14",
-      "public": 27408
+      "public": 24762
      }
     },
     "2027-08": {
      "saturday": {
-      "member": 16975,
+      "member": 16557,
       "night": "2027-08-14",
-      "public": 27645
+      "public": 24599
      },
      "weeknight": {
-      "member": 14095,
+      "member": 13909,
       "night": "2027-08-11",
-      "public": 22955
+      "public": 20665
      }
     },
     "2027-09": {
      "saturday": {
-      "member": 19540,
+      "member": 19618,
       "night": "2027-09-11",
-      "public": 31822
+      "public": 29147
      },
      "weeknight": {
-      "member": 15449,
+      "member": 15534,
       "night": "2027-09-08",
-      "public": 25160
+      "public": 23079
      }
     },
     "2027-10": {
      "saturday": {
-      "member": 37678,
+      "member": 40293,
       "night": "2027-10-09",
-      "public": 61362
+      "public": 59863
      },
      "weeknight": {
-      "member": 31863,
+      "member": 30024,
       "night": "2027-10-13",
-      "public": 51891
+      "public": 44607
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 45837,
+      "member": 44707,
       "night": "2027-11-13",
-      "public": 74649
+      "public": 66422
      },
      "weeknight": {
-      "member": 41948,
+      "member": 40159,
       "night": "2027-11-10",
-      "public": 68316
+      "public": 59665
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "40": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 18766,
-      "night": "2026-12-26",
-      "nights": 2,
-      "public": 27354
-     },
      "weeknight": {
-      "member": 11346,
-      "night": "2026-12-23",
-      "nights": 2,
-      "public": 16518
+      "member": null,
+      "night": "2026-12-30",
+      "public": null
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 15670,
+      "member": 17243,
       "night": "2027-01-09",
       "nights": 2,
-      "public": 22842
+      "public": 25135
      },
      "weeknight": {
-      "member": 9138,
+      "member": 8837,
       "night": "2027-01-13",
       "nights": 2,
-      "public": 13321
+      "public": 12882
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 13110,
+      "member": 13564,
       "night": "2027-02-13",
       "nights": 2,
-      "public": 19111
+      "public": 19772
      },
      "weeknight": {
-      "member": 13274,
+      "member": 12964,
       "night": "2027-02-10",
       "nights": 2,
-      "public": 19350
+      "public": 18898
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 15034,
+      "member": 14931,
       "night": "2027-03-13",
       "nights": 2,
-      "public": 21914
+      "public": 21765
      },
      "weeknight": {
-      "member": 12941,
+      "member": 12762,
       "night": "2027-03-10",
       "nights": 2,
-      "public": 18864
+      "public": 18602
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 22718,
+      "member": 20722,
       "night": "2027-04-10",
       "nights": 2,
-      "public": 33116
+      "public": 30206
      },
      "weeknight": {
-      "member": 20928,
+      "member": 18536,
       "night": "2027-04-14",
       "nights": 2,
-      "public": 30506
+      "public": 27020
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 17792,
+      "member": 15236,
       "night": "2027-05-08",
       "nights": 2,
-      "public": 25935
+      "public": 22209
      },
      "weeknight": {
-      "member": 17707,
+      "member": 15355,
       "night": "2027-05-12",
       "nights": 2,
-      "public": 25812
+      "public": 22383
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 12988,
+      "member": 11016,
       "night": "2027-06-12",
       "nights": 2,
-      "public": 18932
+      "public": 16058
      },
      "weeknight": {
-      "member": 13280,
+      "member": 11624,
       "night": "2027-06-09",
       "nights": 2,
-      "public": 19358
+      "public": 16944
      }
     },
     "2027-07": {
      "saturday": {
-      "member": 18922,
+      "member": 15906,
       "night": "2027-07-10",
       "nights": 2,
-      "public": 27584
+      "public": 23186
      },
      "weeknight": {
-      "member": 14684,
+      "member": 12506,
       "night": "2027-07-14",
       "nights": 2,
-      "public": 21404
+      "public": 18229
      }
     },
     "2027-08": {
      "saturday": {
-      "member": 20084,
+      "member": 16968,
       "night": "2027-08-14",
       "nights": 2,
-      "public": 29276
+      "public": 24735
      },
      "weeknight": {
-      "member": 15970,
+      "member": 13272,
       "night": "2027-08-11",
       "nights": 2,
-      "public": 23280
+      "public": 19346
      }
     },
     "2027-09": {
      "saturday": {
-      "member": 12574,
+      "member": 11066,
       "night": "2027-09-11",
       "nights": 2,
-      "public": 18328
+      "public": 16130
      },
      "weeknight": {
-      "member": 11756,
+      "member": 10412,
       "night": "2027-09-08",
       "nights": 2,
-      "public": 17138
+      "public": 15178
      }
     },
     "2027-10": {
      "saturday": {
-      "member": 27628,
+      "member": 22848,
       "night": "2027-10-09",
       "nights": 2,
-      "public": 40274
+      "public": 33306
      },
      "weeknight": {
-      "member": 23715,
+      "member": 20116,
       "night": "2027-10-13",
       "nights": 2,
-      "public": 34570
+      "public": 29322
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 20349,
+      "member": 16604,
       "night": "2027-11-13",
       "nights": 2,
-      "public": 29662
+      "public": 24204
      },
      "weeknight": {
-      "member": 18586,
+      "member": 15360,
       "night": "2027-11-10",
       "nights": 2,
-      "public": 27092
+      "public": 22391
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "41": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 92806,
-      "night": "2026-12-26",
-      "nights": 3,
-      "public": 109184
-     },
      "weeknight": {
-      "member": 61370,
-      "night": "2026-12-23",
-      "public": 72200
+      "member": 106420,
+      "night": "2026-12-30",
+      "public": 125200
      }
     },
     "2027-01": {
@@ -1651,38 +1593,33 @@
     },
     "2027-11": {
      "saturday": {
-      "member": 43767,
+      "member": 54264,
       "night": "2027-11-13",
-      "public": 51490
+      "public": 63840
      },
      "weeknight": {
-      "member": 36822,
+      "member": 50227,
       "night": "2027-11-10",
-      "public": 43320
+      "public": 59090
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "42": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 27915,
-      "night": "2026-12-26",
-      "public": 33830
-     },
      "weeknight": {
-      "member": 9635,
-      "night": "2026-12-23",
-      "public": 14245
+      "member": 36036,
+      "night": "2026-12-30",
+      "public": 53277
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 12856,
+      "member": 12223,
       "night": "2027-01-09",
-      "public": 15580
+      "public": 14813
      },
      "weeknight": {
       "member": 8686,
@@ -1692,14 +1629,14 @@
     },
     "2027-02": {
      "saturday": {
-      "member": 11161,
+      "member": 13639,
       "night": "2027-02-13",
-      "public": 13525
+      "public": 16529
      },
      "weeknight": {
-      "member": 9351,
+      "member": 9191,
       "night": "2027-02-10",
-      "public": 11332
+      "public": 11138
      }
     },
     "2027-03": {
@@ -1811,116 +1748,111 @@
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   },
   "5": {
    "months": {
     "2026-12": {
-     "saturday": {
-      "member": 22083,
-      "night": "2026-12-26",
-      "public": 32809
-     },
      "weeknight": {
-      "member": 8950,
-      "night": "2026-12-23",
-      "public": 13304
+      "member": 29960,
+      "night": "2026-12-30",
+      "public": 44535
      }
     },
     "2027-01": {
      "saturday": {
-      "member": 12298,
+      "member": 10381,
       "night": "2027-01-09",
-      "public": 18271
+      "public": 15423
      },
      "weeknight": {
-      "member": 7070,
+      "member": 9770,
       "night": "2027-01-13",
-      "public": 10504
+      "public": 14515
      }
     },
     "2027-02": {
      "saturday": {
-      "member": 12285,
+      "member": 14435,
       "night": "2027-02-13",
-      "public": 18252
+      "public": 21446
      },
      "weeknight": {
-      "member": 10676,
+      "member": 10488,
       "night": "2027-02-10",
-      "public": 15862
+      "public": 15583
      }
     },
     "2027-03": {
      "saturday": {
-      "member": 25076,
+      "member": 24220,
       "night": "2027-03-13",
-      "public": 37256
+      "public": 35985
      },
      "weeknight": {
-      "member": 12644,
+      "member": 13212,
       "night": "2027-03-10",
-      "public": 18786
+      "public": 19629
      }
     },
     "2027-04": {
      "saturday": {
-      "member": 36664,
+      "member": 38612,
       "night": "2027-04-10",
-      "public": 54473
+      "public": 57366
      },
      "weeknight": {
-      "member": 25601,
+      "member": 27048,
       "night": "2027-04-14",
-      "public": 38036
+      "public": 40186
      }
     },
     "2027-05": {
      "saturday": {
-      "member": 13538,
+      "member": 13151,
       "night": "2027-05-08",
-      "public": 20114
+      "public": 19538
      },
      "weeknight": {
-      "member": 14389,
+      "member": 13860,
       "night": "2027-05-12",
-      "public": 21378
+      "public": 20593
      }
     },
     "2027-06": {
      "saturday": {
-      "member": 12882,
+      "member": 13029,
       "night": "2027-06-12",
-      "public": 19139
+      "public": 19358
      },
      "weeknight": {
-      "member": 8929,
+      "member": 8772,
       "night": "2027-06-09",
-      "public": 13266
+      "public": 13032
      }
     },
     "2027-07": {
      "saturday": {
-      "member": 16104,
+      "member": 16246,
       "night": "2027-07-10",
-      "public": 23926
+      "public": 24136
      },
      "weeknight": {
-      "member": 11193,
+      "member": 11544,
       "night": "2027-07-14",
-      "public": 16629
+      "public": 17151
      }
     },
     "2027-08": {
      "saturday": {
-      "member": 17449,
+      "member": 16758,
       "night": "2027-08-14",
-      "public": 25924
+      "public": 24898
      },
      "weeknight": {
-      "member": 15560,
+      "member": 14884,
       "night": "2027-08-11",
-      "public": 23118
+      "public": 22114
      }
     },
     "2027-09": {
@@ -1937,21 +1869,21 @@
     },
     "2027-10": {
      "saturday": {
-      "member": 32820,
+      "member": 32564,
       "night": "2027-10-09",
-      "public": 48760
+      "public": 48381
      },
      "weeknight": {
-      "member": 21837,
+      "member": 22268,
       "night": "2027-10-13",
-      "public": 32444
+      "public": 33084
      }
     },
     "2027-11": {
      "saturday": {
-      "member": 33481,
+      "member": 30091,
       "night": "2027-11-13",
-      "public": 49743
+      "public": 44707
      },
      "weeknight": {
       "member": 25919,
@@ -1960,7 +1892,7 @@
      }
     }
    },
-   "sampled": "2026-12-21"
+   "sampled": "2026-12-28"
   }
  }
 }

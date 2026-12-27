@@ -19,7 +19,7 @@ checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
 price_range: "¥10,000 - ¥90,000"
-prices: {"sampled": "2026-12-21", "from_public": 18000, "from_member": 12100, "member_saving_percent": 33}
+prices: {"sampled": "2026-12-28", "from_public": 20400, "from_member": 13700, "member_saving_percent": 33}
 star_rating: 4
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.6, "out_of": 5, "count": 484}, "booking_com": {"score": 9.1, "out_of": 10, "count": 2865}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Coin Laundry", "Workspace", "Breakfast", "KRFT Bar & Coffee", "Self-Service Luggage Storage", "Gym at KABIN Taka, a 2-minute walk", "Koji Studio (shared kitchen and workspace, bookable for events) at KABIN Koji, a 1-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
@@ -36,7 +36,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/10-kkyo-common-areas-restaurant.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/11-kkyo-common-areas-seating-area.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/12-kkyo-common-areas-entrance.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-27T21:33:49Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/kabin/kyoto/", title: "KABIN Kyoto official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/27/details/"}
@@ -91,22 +91,22 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥10,000 - ¥90,000.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-28. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥10,000 - ¥90,000.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥18,000 | ¥12,100 | ¥52,500 | ¥35,300 |
-| Jan 2027 | ¥18,900 | ¥12,700 | ¥28,000 | ¥18,900 |
-| Feb 2027 | ¥22,000 | ¥14,800 | ¥29,900 | ¥20,200 |
-| Mar 2027 | ¥30,800 | ¥20,700 | ¥39,700 | ¥26,800 |
-| Apr 2027 | ¥58,000 | ¥39,000 | ¥101,400 | ¥68,300 |
-| May 2027 | ¥49,200 | ¥33,100 | ¥51,500 | ¥34,700 |
-| Jun 2027 | ¥27,300 | ¥18,400 | ¥32,400 | ¥21,800 |
-| Jul 2027 | ¥27,900 | ¥18,800 | ¥27,300 | ¥18,400 |
-| Aug 2027 | ¥26,000 | ¥17,500 | ¥30,100 | ¥20,300 |
-| Sep 2027 | ¥23,400 | ¥15,800 | ¥28,500 | ¥19,200 |
-| Oct 2027 | ¥46,200 | ¥31,100 | ¥54,800 | ¥36,900 |
-| Nov 2027 | ¥42,700 | ¥28,800 | ¥52,900 | ¥35,600 |
+| Dec 2026 | ¥35,200 | ¥23,700 | - | - |
+| Jan 2027 | ¥20,400 | ¥13,700 | ¥24,100 | ¥16,200 |
+| Feb 2027 | ¥22,200 | ¥15,000 | ¥32,500 | ¥21,900 |
+| Mar 2027 | ¥32,000 | ¥21,500 | ¥42,600 | ¥28,700 |
+| Apr 2027 | ¥57,300 | ¥38,600 | ¥99,900 | ¥67,200 |
+| May 2027 | ¥50,300 | ¥33,800 | ¥50,600 | ¥34,000 |
+| Jun 2027 | ¥26,700 | ¥18,000 | ¥33,400 | ¥22,400 |
+| Jul 2027 | ¥27,200 | ¥18,300 | ¥26,800 | ¥18,100 |
+| Aug 2027 | ¥25,700 | ¥17,300 | ¥29,600 | ¥19,900 |
+| Sep 2027 | ¥23,200 | ¥15,600 | ¥28,100 | ¥18,900 |
+| Oct 2027 | ¥52,900 | ¥35,600 | ¥53,300 | ¥35,900 |
+| Nov 2027 | ¥40,000 | ¥26,900 | ¥50,600 | ¥34,100 |
 
 Across these nights the member price was typically 33% below the public price.
 

@@ -19,7 +19,7 @@ checkout_time: "11:00"
 check_in_method: "Valpas digital check-in"
 payment_options: ["pay now", "pay at the hotel"]
 price_range: "¥6,000 - ¥60,000"
-prices: {"sampled": "2026-12-21", "from_public": 12600, "from_member": 7800, "member_saving_percent": 39}
+prices: {"sampled": "2026-12-28", "from_public": 10200, "from_member": 6900, "member_saving_percent": 33}
 star_rating: 3
 review_scores: {"checked": "2026-12-14", "google": {"score": 4.5, "out_of": 5, "count": 120}, "booking_com": {"score": 8.7, "out_of": 10, "count": 1168}}
 amenities: ["Free Wi-Fi", "Air Conditioning", "Toiletries", "Electric Kettle", "Refrigerator", "Luggage Storage", "Workspace", "Gym at KABIN Taka, a 5-minute walk", "Breakfast (GRZE) at KABIN Kyoto, a 4-minute walk", "KRFT Bar & Coffee at KABIN Kyoto, a 4-minute walk", "Safe", "Humidifier", "Iron & Ironing Board", "Baby Cot"]
@@ -29,7 +29,7 @@ images:
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/448a52882a3111ef8260d50d13fad757.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/lobby-ext-ambre-5.jpeg"
   - "https://du9oqmc7krhwc.cloudfront.net/hotels/dscf0876.jpeg"
-generated: {by: "process:generate-bundle", at: "2026-12-20T21:32:53Z"}
+generated: {by: "process:generate-bundle", at: "2026-12-27T21:33:49Z"}
 sources:
   - {id: page, resource: "https://kabinhotel.com/hotel/wayfarer/gojo/", title: "WAYFARER Gojo official page"}
   - {id: details-api, resource: "https://api.kabinhotel.xyz/hotels/38/details/"}
@@ -86,24 +86,24 @@ There is no queue at the front desk, no registration card to fill in, no passpor
 
 # Prices by month
 
-Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-21. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥6,000 - ¥60,000.
+Cheapest bookable room for 2 guests, one night, as sampled from kabinhotel.com on 2026-12-28. Weeknight is a Wednesday, Saturday is a Saturday, both on or after the 8th of the month. Prices are per room per night with consumption tax included; city tax is paid at check-in. Member prices need a free kabinhotel.com account. "-" means nothing was bookable for 2 that night. Prices follow the season and demand; the full-year range is ¥6,000 - ¥60,000.
 
 | Month | Weeknight | Weeknight, member | Saturday | Saturday, member |
 | --- | ---: | ---: | ---: | ---: |
-| Dec 2026 | ¥12,600 | ¥7,800 | ¥34,400 | ¥21,100 |
-| Jan 2027 | ¥14,400 | ¥8,900 | ¥16,800 | ¥10,300 |
-| Feb 2027 | ¥14,300 | ¥8,800 | ¥17,600 | ¥10,800 |
-| Mar 2027 | ¥24,800 | ¥15,200 | ¥31,900 | ¥19,600 |
-| Apr 2027 | ¥58,900 | ¥36,200 | ¥89,600 | ¥55,000 |
-| May 2027 | ¥31,600 | ¥19,400 | ¥32,400 | ¥19,900 |
-| Jun 2027 | ¥23,100 | ¥14,200 | ¥28,100 | ¥17,300 |
-| Jul 2027 | ¥27,400 | ¥16,800 | ¥29,800 | ¥18,300 |
-| Aug 2027 | ¥23,000 | ¥14,100 | ¥27,600 | ¥17,000 |
-| Sep 2027 | ¥25,200 | ¥15,400 | ¥31,800 | ¥19,500 |
-| Oct 2027 | ¥51,900 | ¥31,900 | ¥61,400 | ¥37,700 |
-| Nov 2027 | ¥68,300 | ¥41,900 | ¥74,600 | ¥45,800 |
+| Dec 2026 | ¥28,700 | ¥19,300 | - | - |
+| Jan 2027 | ¥11,500 | ¥7,700 | ¥11,500 | ¥7,700 |
+| Feb 2027 | ¥10,200 | ¥6,900 | ¥19,400 | ¥13,100 |
+| Mar 2027 | ¥21,900 | ¥14,700 | ¥22,600 | ¥15,200 |
+| Apr 2027 | ¥48,800 | ¥32,900 | ¥78,500 | ¥52,800 |
+| May 2027 | ¥27,900 | ¥18,800 | ¥28,800 | ¥19,400 |
+| Jun 2027 | ¥21,300 | ¥14,300 | ¥25,100 | ¥16,900 |
+| Jul 2027 | ¥24,800 | ¥16,700 | ¥27,200 | ¥18,300 |
+| Aug 2027 | ¥20,700 | ¥13,900 | ¥24,600 | ¥16,600 |
+| Sep 2027 | ¥23,100 | ¥15,500 | ¥29,100 | ¥19,600 |
+| Oct 2027 | ¥44,600 | ¥30,000 | ¥59,900 | ¥40,300 |
+| Nov 2027 | ¥59,700 | ¥40,200 | ¥66,400 | ¥44,700 |
 
-Across these nights the member price was typically 39% below the public price.
+Across these nights the member price was typically 33% below the public price.
 
 # Room Types
 
